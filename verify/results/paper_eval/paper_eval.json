@@ -256,6 +256,36 @@
     "recall": 0.7450980392156863,
     "tokens": 1679.5
    },
+   "SL-single": {
+    "score": 0.5775163398692811,
+    "ci": [
+     0.49679738562091497,
+     0.6569313725490196
+    ],
+    "precision": 0.4290849673202615,
+    "recall": 0.6764705882352942,
+    "tokens": 1219.421568627451
+   },
+   "SL-subset": {
+    "score": 0.6398039215686273,
+    "ci": [
+     0.5685539215686275,
+     0.70718954248366
+    ],
+    "precision": 0.43774509803921574,
+    "recall": 0.7745098039215687,
+    "tokens": 1981.950980392157
+   },
+   "SL-subset-28f": {
+    "score": 0.6274883286647992,
+    "ci": [
+     0.5569920634920634,
+     0.6951353874883286
+    ],
+    "precision": 0.40695611577964524,
+    "recall": 0.7745098039215687,
+    "tokens": 1799.7843137254902
+   },
    "base TA mode (n=3)": {
     "score": 0.5914379084967321,
     "ci": [
@@ -457,6 +487,36 @@
     "precision": 0.3076923076923077,
     "recall": 0.6153846153846154,
     "tokens": 2347.0
+   },
+   "SL-single": {
+    "score": 0.4743589743589744,
+    "ci": [
+     0.2692307692307692,
+     0.6743589743589743
+    ],
+    "precision": 0.26282051282051283,
+    "recall": 0.6153846153846154,
+    "tokens": 2296.4615384615386
+   },
+   "SL-subset": {
+    "score": 0.5512820512820513,
+    "ci": [
+     0.3487179487179487,
+     0.741025641025641
+    ],
+    "precision": 0.3397435897435897,
+    "recall": 0.6923076923076923,
+    "tokens": 2247.3076923076924
+   },
+   "SL-subset-28f": {
+    "score": 0.5846153846153845,
+    "ci": [
+     0.4025641025641026,
+     0.7512820512820512
+    ],
+    "precision": 0.3076923076923077,
+    "recall": 0.7692307692307693,
+    "tokens": 2672.846153846154
    },
    "base TA mode (n=3)": {
     "score": 0.5882051282051282,
@@ -660,6 +720,36 @@
     "recall": 0.7304347826086957,
     "tokens": 1754.9565217391305
    },
+   "SL-single": {
+    "score": 0.5658550724637682,
+    "ci": [
+     0.49060289855072464,
+     0.6387840579710143
+    ],
+    "precision": 0.41028985507246374,
+    "recall": 0.6695652173913044,
+    "tokens": 1341.1739130434783
+   },
+   "SL-subset": {
+    "score": 0.6297971014492754,
+    "ci": [
+     0.5612159420289855,
+     0.695772463768116
+    ],
+    "precision": 0.42666666666666664,
+    "recall": 0.7652173913043478,
+    "tokens": 2011.9478260869564
+   },
+   "SL-subset-28f": {
+    "score": 0.6226418219461697,
+    "ci": [
+     0.5573084886128364,
+     0.685623188405797
+    ],
+    "precision": 0.3957349896480331,
+    "recall": 0.7739130434782608,
+    "tokens": 1898.4782608695652
+   },
    "base TA mode (n=3)": {
     "score": 0.591072463768116,
     "ci": [
@@ -822,7 +912,7 @@
    }
   }
  },
- "at": "2026-11-26T18:43:21",
+ "at": "2026-12-02T13:16:24",
  "per_contract": {
   "always spec_0": {
    "paper__arithmetic__BECToken": [
@@ -18231,6 +18321,3903 @@
     1184,
     [
      "llm_ba_dasp"
+    ]
+   ]
+  },
+  "SL-single": {
+   "paper__arithmetic__BECToken": [
+    [
+     "access_control",
+     "other"
+    ],
+    1634,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__arithmetic__insecure_transfer": [
+    [
+     "integer_overflow"
+    ],
+    454,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_add": [
+    [
+     "integer_overflow"
+    ],
+    412,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_benign_1": [
+    [
+     "integer_overflow"
+    ],
+    419,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_minimal": [
+    [
+     "integer_overflow"
+    ],
+    417,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_mul": [
+    [
+     "integer_overflow"
+    ],
+    409,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_multitx_multifunc_feasible": [
+    [
+     "integer_overflow"
+    ],
+    813,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_multitx_onefunc_feasible": [
+    [
+     "integer_overflow"
+    ],
+    973,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__arithmetic__overflow_single_tx": [
+    [
+     "integer_overflow"
+    ],
+    683,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__arithmetic__tokensalechallenge": [
+    [
+     "access_control",
+     "denial_of_service"
+    ],
+    674,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__bad_randomness__blackjack": [
+    [
+     "bad_randomness",
+     "integer_overflow"
+    ],
+    2579,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__bad_randomness__etheraffle": [
+    [
+     "bad_randomness",
+     "front_running"
+    ],
+    1475,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__bad_randomness__guess_the_random_number": [
+    [
+     "access_control",
+     "bad_randomness"
+    ],
+    565,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__bad_randomness__lottery": [
+    [
+     "access_control",
+     "other"
+    ],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__bad_randomness__lucky_doubler": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2207,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__bad_randomness__old_blockhash": [
+    [
+     "other"
+    ],
+    826,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__bad_randomness__random_number_generator": [
+    [
+     "bad_randomness",
+     "integer_overflow",
+     "other"
+    ],
+    674,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__bad_randomness__smart_billions": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service"
+    ],
+    2458,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__bad_randomness__theRun": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    1760,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__bad_randomness__vulnerableBlockHashGame": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service"
+    ],
+    707,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__gasless_send__Axioms": [
+    [
+     "denial_of_service",
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    1653,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__CreditDepositBank_Attack": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    1819,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__ETHDropOpenAdd": [
+    [
+     "access_control",
+     "denial_of_service"
+    ],
+    1709,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__Etheramid_Attack": [
+    [
+     "integer_overflow",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    2362,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__gasless_send__Ethmoon": [
+    [
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    1793,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__HelpMeSave": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__gasless_send__HFConditionalTransfer": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    1092,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__IManagedToken": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    2246,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__gasless_send__MultiTokenNetwork": [
+    [
+     "access_control",
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    2405,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__gasless_send__Ownable": [
+    [
+     "access_control",
+     "denial_of_service",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    1566,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__gasless_send__QuarterMachine": [
+    [
+     "denial_of_service"
+    ],
+    1375,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__etherbank": [
+    [
+     "reentrancy"
+    ],
+    463,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__reentrancy__etherstore": [
+    [
+     "reentrancy"
+    ],
+    521,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__reentrancy__modifier_reentrancy": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    1641,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__reentrancy__reentrance": [
+    [
+     "reentrancy"
+    ],
+    481,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_bonus": [
+    [
+     "reentrancy"
+    ],
+    559,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_cross_function": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    798,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_dao": [
+    [
+     "reentrancy"
+    ],
+    461,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_insecure": [
+    [
+     "reentrancy"
+    ],
+    445,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_simple": [
+    [
+     "reentrancy"
+    ],
+    457,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__reentrancy__simple_dao": [
+    [
+     "reentrancy"
+    ],
+    440,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__safecontract__balancer": [
+    [
+     "access_control",
+     "other"
+    ],
+    1117,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__safecontract__ballot": [
+    [
+     "access_control",
+     "denial_of_service"
+    ],
+    871,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__safecontract__CareerOnToken": [
+    [
+     "other"
+    ],
+    744,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__safecontract__curve": [
+    [
+     "denial_of_service"
+    ],
+    1172,
+    [
+     "spec_5"
+    ]
+   ],
+   "paper__safecontract__PullPayment": [
+    [
+     "denial_of_service"
+    ],
+    2077,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__safecontract__StableDEX": [
+    [
+     "access_control",
+     "denial_of_service"
+    ],
+    1884,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__safecontract__SushiSwap": [
+    [],
+    1053,
+    [
+     "spec_5"
+    ]
+   ],
+   "paper__safecontract__Uniswap": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow",
+     "reentrancy",
+     "timestamp_dependence"
+    ],
+    3075,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__safecontract__WETH9": [
+    [
+     "other"
+    ],
+    742,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__safecontract__WrappedToken": [
+    [
+     "access_control"
+    ],
+    1777,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__time_manipulation__AZT": [
+    [
+     "other",
+     "timestamp_dependence"
+    ],
+    2512,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__time_manipulation__DocumentSigner": [
+    [
+     "access_control",
+     "timestamp_dependence"
+    ],
+    1044,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__time_manipulation__ether_lotto": [
+    [
+     "bad_randomness",
+     "integer_overflow"
+    ],
+    725,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__time_manipulation__governmental_survey": [
+    [
+     "access_control",
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1367,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__time_manipulation__HotDollarsToken": [
+    [
+     "timestamp_dependence"
+    ],
+    2138,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__time_manipulation__lottopollo": [
+    [
+     "bad_randomness",
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    1200,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__time_manipulation__roulette": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service"
+    ],
+    642,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__time_manipulation__TAMContract": [
+    [],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__time_manipulation__timed_crowdsale": [
+    [],
+    322,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__time_manipulation__TTC": [
+    [
+     "integer_overflow",
+     "reentrancy",
+     "timestamp_dependence"
+    ],
+    2435,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__BitCash": [
+    [
+     "access_control",
+     "other"
+    ],
+    3159,
+    [
+     "spec_4"
+    ]
+   ],
+   "paper__TOD__CareerOnToken": [
+    [],
+    2218,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__DocumentSigner": [
+    [
+     "denial_of_service"
+    ],
+    1546,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__ERC223Token": [
+    [
+     "reentrancy"
+    ],
+    2262,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__eth_tx_order_dependence_minimal": [
+    [
+     "reentrancy"
+    ],
+    689,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__FindThisHash": [
+    [],
+    362,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__TOD__ForTheBlockchain": [
+    [
+     "other"
+    ],
+    2923,
+    [
+     "spec_4"
+    ]
+   ],
+   "paper__TOD__HotDollarsToken": [
+    [],
+    2230,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__odds_and_evens": [
+    [
+     "denial_of_service",
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    1425,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__TOD__ProofOfExistence": [
+    [
+     "reentrancy",
+     "timestamp_dependence"
+    ],
+    2511,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__tx_origin__AsseteGram": [
+    [
+     "access_control",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2026,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__tx_origin__BitCash": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    1753,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__tx_origin__CareerOnToken": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    1958,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__tx_origin__DocumentSinger": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    1182,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__tx_origin__HotDollarsToken": [
+    [
+     "access_control",
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1890,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__tx_origin__MD": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    1754,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__tx_origin__mycontract": [
+    [
+     "access_control",
+     "reentrancy"
+    ],
+    632,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__tx_origin__phishable": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    673,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__tx_origin__ProofofExistence": [
+    [
+     "access_control",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2882,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__tx_origin__TAMC": [
+    [
+     "access_control",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1414,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unchecked_send__0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859": [
+    [
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    811,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unchecked_send__0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    980,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unchecked_send__0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c": [
+    [
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    985,
+    [
+     "spec_5"
+    ]
+   ],
+   "paper__unchecked_send__0xf2570186500a46986f3139f65afedc2afe4f445d": [
+    [
+     "denial_of_service"
+    ],
+    754,
+    [
+     "spec_5"
+    ]
+   ],
+   "paper__unchecked_send__0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    962,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unchecked_send__etherpot_lotto": [
+    [
+     "integer_overflow",
+     "other",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2951,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__unchecked_send__king_of_the_ether_throne": [
+    [
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    1389,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unchecked_send__lotto": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    1072,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unchecked_send__mishandled": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    432,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__unchecked_send__unchecked_return_value": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    812,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__BeaconProxy": [
+    [],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__unsafe_delegatecall__Delegation": [
+    [
+     "denial_of_service"
+    ],
+    842,
+    [
+     "spec_5"
+    ]
+   ],
+   "paper__unsafe_delegatecall__ERC1967Proxy": [
+    [],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__unsafe_delegatecall__FibonacciBalance": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1523,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__multi_delegatecall": [
+    [
+     "access_control"
+    ],
+    666,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__unsafe_delegatecall__owner_example": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    838,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_delegatecall__proxy": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    555,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__unsafe_delegatecall__storage_abuse": [
+    [
+     "access_control"
+    ],
+    594,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__unsafe_delegatecall__storage_example": [
+    [
+     "access_control"
+    ],
+    580,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__unsafe_delegatecall__wallet_delegatecall": [
+    [],
+    2198,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__BankOfEther": [
+    [
+     "access_control"
+    ],
+    651,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__bug_1": [
+    [
+     "access_control"
+    ],
+    2059,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__bug_2": [
+    [
+     "access_control",
+     "integer_overflow",
+     "timestamp_dependence"
+    ],
+    2510,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__bug_3": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    935,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__ERC20Basic": [
+    [],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__unsafe_suicide__EthRoulette": [
+    [],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__unsafe_suicide__parity_wallet_bug_2": [
+    [
+     "access_control",
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2706,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__simple_suicide": [
+    [
+     "access_control"
+    ],
+    460,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__SuicideMultiTxFeasible": [
+    [
+     "access_control"
+    ],
+    706,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__unsafe_suicide__SuicideMultiTxInfeasible": [
+    [],
+    647,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__unsafe_suicide__wallet_sucide": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2464,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2018-14085": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    2758,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__cve__CVE-2018-14087": [
+    [
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    1978,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2018-14089": [
+    [
+     "access_control",
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2323,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2018-17111": [
+    [
+     "access_control"
+    ],
+    1168,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2018-17987": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    2060,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2018-18425": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    3184,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__cve__CVE-2019-15079": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2609,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__cve__CVE-2021-3004": [
+    [
+     "reentrancy"
+    ],
+    2035,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2021-33403": [
+    [
+     "integer_overflow",
+     "other"
+    ],
+    2083,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2021-34270": [
+    [
+     "access_control",
+     "integer_overflow",
+     "other"
+    ],
+    2830,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__cve__CVE-2021-34272": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    4386,
+    [
+     "llm_qwen_ba"
+    ]
+   ],
+   "paper__cve__CVE-2021-34273": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    1595,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__cve__CVE-2023-26488": [
+    [
+     "access_control"
+    ],
+    845,
+    [
+     "llm_qwen_ba"
+    ]
+   ]
+  },
+  "SL-subset": {
+   "paper__arithmetic__BECToken": [
+    [
+     "front_running",
+     "integer_overflow"
+    ],
+    4015,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__arithmetic__insecure_transfer": [
+    [
+     "integer_overflow"
+    ],
+    840,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_add": [
+    [
+     "integer_overflow"
+    ],
+    814,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_benign_1": [
+    [
+     "integer_overflow"
+    ],
+    809,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_minimal": [
+    [
+     "integer_overflow"
+    ],
+    818,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_mul": [
+    [
+     "integer_overflow"
+    ],
+    786,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_multitx_multifunc_feasible": [
+    [
+     "integer_overflow"
+    ],
+    2233,
+    [
+     "spec_4",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_multitx_onefunc_feasible": [
+    [
+     "integer_overflow"
+    ],
+    2171,
+    [
+     "spec_4",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__arithmetic__overflow_single_tx": [
+    [
+     "integer_overflow"
+    ],
+    1140,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__tokensalechallenge": [
+    [
+     "integer_overflow"
+    ],
+    895,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__bad_randomness__blackjack": [
+    [
+     "bad_randomness",
+     "integer_overflow"
+    ],
+    2579,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__bad_randomness__etheraffle": [
+    [
+     "bad_randomness",
+     "other"
+    ],
+    2256,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__bad_randomness__guess_the_random_number": [
+    [
+     "bad_randomness",
+     "timestamp_dependence"
+    ],
+    2029,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__bad_randomness__lottery": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "other"
+    ],
+    2635,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__bad_randomness__lucky_doubler": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    2840,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__bad_randomness__old_blockhash": [
+    [
+     "bad_randomness",
+     "denial_of_service"
+    ],
+    1982,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__bad_randomness__random_number_generator": [
+    [
+     "bad_randomness",
+     "integer_overflow"
+    ],
+    991,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__bad_randomness__smart_billions": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service"
+    ],
+    2458,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__bad_randomness__theRun": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    2747,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__bad_randomness__vulnerableBlockHashGame": [
+    [
+     "bad_randomness",
+     "denial_of_service"
+    ],
+    2415,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__Axioms": [
+    [
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    1306,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__gasless_send__CreditDepositBank_Attack": [
+    [
+     "integer_overflow",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    2659,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__gasless_send__ETHDropOpenAdd": [
+    [],
+    2408,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__gasless_send__Etheramid_Attack": [
+    [
+     "bad_randomness",
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    2188,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__gasless_send__Ethmoon": [
+    [
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    1793,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__HelpMeSave": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    3238,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__HFConditionalTransfer": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    1092,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__IManagedToken": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    2246,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__gasless_send__MultiTokenNetwork": [
+    [
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    5284,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__Ownable": [
+    [
+     "denial_of_service",
+     "integer_overflow",
+     "reentrancy",
+     "timestamp_dependence",
+     "unchecked_low_level_calls"
+    ],
+    4576,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__QuarterMachine": [
+    [
+     "denial_of_service"
+    ],
+    1375,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__etherbank": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2016,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__etherstore": [
+    [
+     "integer_overflow",
+     "reentrancy",
+     "timestamp_dependence"
+    ],
+    889,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__reentrancy__modifier_reentrancy": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2668,
+    [
+     "spec_4",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__reentrance": [
+    [
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2179,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_bonus": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    1083,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_cross_function": [
+    [
+     "access_control",
+     "integer_overflow",
+     "other",
+     "reentrancy"
+    ],
+    2428,
+    [
+     "spec_4",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_dao": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2039,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_insecure": [
+    [
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    817,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_simple": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    1841,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__simple_dao": [
+    [
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2071,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__safecontract__balancer": [
+    [
+     "denial_of_service",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    3312,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__safecontract__ballot": [
+    [
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    2848,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__safecontract__CareerOnToken": [
+    [],
+    989,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__safecontract__curve": [
+    [
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    3226,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__safecontract__PullPayment": [
+    [
+     "access_control"
+    ],
+    3008,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__safecontract__StableDEX": [
+    [
+     "denial_of_service",
+     "front_running",
+     "integer_overflow"
+    ],
+    4802,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__safecontract__SushiSwap": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    3470,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__safecontract__Uniswap": [
+    [],
+    1329,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__safecontract__WETH9": [
+    [
+     "integer_overflow"
+    ],
+    2584,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__safecontract__WrappedToken": [
+    [
+     "reentrancy"
+    ],
+    1616,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__time_manipulation__AZT": [
+    [
+     "other",
+     "timestamp_dependence"
+    ],
+    2512,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__time_manipulation__DocumentSigner": [
+    [
+     "denial_of_service",
+     "integer_overflow",
+     "timestamp_dependence"
+    ],
+    3041,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__time_manipulation__ether_lotto": [
+    [
+     "bad_randomness",
+     "integer_overflow"
+    ],
+    1073,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__time_manipulation__governmental_survey": [
+    [
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1005,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__time_manipulation__HotDollarsToken": [
+    [
+     "access_control",
+     "integer_overflow",
+     "other"
+    ],
+    2032,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__time_manipulation__lottopollo": [
+    [
+     "access_control",
+     "bad_randomness",
+     "unchecked_low_level_calls"
+    ],
+    1009,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__time_manipulation__roulette": [
+    [
+     "bad_randomness",
+     "timestamp_dependence"
+    ],
+    2256,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__time_manipulation__TAMContract": [
+    [
+     "integer_overflow",
+     "timestamp_dependence"
+    ],
+    3785,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__time_manipulation__timed_crowdsale": [
+    [
+     "timestamp_dependence"
+    ],
+    770,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__time_manipulation__TTC": [
+    [
+     "integer_overflow",
+     "reentrancy",
+     "timestamp_dependence"
+    ],
+    2435,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__BitCash": [
+    [
+     "reentrancy"
+    ],
+    2408,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__CareerOnToken": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    3049,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__TOD__DocumentSigner": [
+    [
+     "denial_of_service"
+    ],
+    1817,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__TOD__ERC223Token": [
+    [
+     "access_control",
+     "bad_randomness",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    3688,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__TOD__eth_tx_order_dependence_minimal": [
+    [
+     "front_running",
+     "integer_overflow"
+    ],
+    949,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__TOD__FindThisHash": [
+    [],
+    456,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__ForTheBlockchain": [
+    [
+     "access_control"
+    ],
+    2387,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__HotDollarsToken": [
+    [],
+    2230,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__TOD__odds_and_evens": [
+    [
+     "other",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2190,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__TOD__ProofOfExistence": [
+    [
+     "access_control",
+     "denial_of_service",
+     "reentrancy",
+     "timestamp_dependence"
+    ],
+    3407,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__tx_origin__AsseteGram": [
+    [
+     "access_control",
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    2470,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__tx_origin__BitCash": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    2103,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__tx_origin__CareerOnToken": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    2874,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__tx_origin__DocumentSinger": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    1370,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__tx_origin__HotDollarsToken": [
+    [
+     "access_control",
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2217,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__tx_origin__MD": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    1947,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__tx_origin__mycontract": [
+    [
+     "access_control"
+    ],
+    547,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__tx_origin__phishable": [
+    [
+     "access_control"
+    ],
+    554,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__tx_origin__ProofofExistence": [
+    [
+     "access_control",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2882,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__tx_origin__TAMC": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    1333,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__unchecked_send__0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859": [
+    [
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    1118,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unchecked_send__0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2": [
+    [
+     "access_control",
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    1316,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unchecked_send__0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c": [
+    [
+     "denial_of_service",
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    2409,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unchecked_send__0xf2570186500a46986f3139f65afedc2afe4f445d": [
+    [
+     "access_control",
+     "denial_of_service",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2453,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unchecked_send__0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e": [
+    [
+     "denial_of_service",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1370,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unchecked_send__etherpot_lotto": [
+    [
+     "integer_overflow",
+     "other",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2951,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__unchecked_send__king_of_the_ether_throne": [
+    [
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    1389,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unchecked_send__lotto": [
+    [
+     "access_control",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    665,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__unchecked_send__mishandled": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    620,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unchecked_send__unchecked_return_value": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    414,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__unsafe_delegatecall__BeaconProxy": [
+    [],
+    3960,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__Delegation": [
+    [
+     "access_control"
+    ],
+    1939,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__ERC1967Proxy": [
+    [],
+    3499,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__FibonacciBalance": [
+    [
+     "access_control",
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    1255,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__multi_delegatecall": [
+    [
+     "access_control",
+     "denial_of_service"
+    ],
+    2820,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__owner_example": [
+    [
+     "access_control",
+     "other"
+    ],
+    968,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__proxy": [
+    [
+     "access_control"
+    ],
+    610,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_delegatecall__storage_abuse": [
+    [
+     "access_control"
+    ],
+    718,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_delegatecall__storage_example": [
+    [
+     "access_control"
+    ],
+    816,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_delegatecall__wallet_delegatecall": [
+    [],
+    2198,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__BankOfEther": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    846,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__bug_1": [
+    [
+     "access_control"
+    ],
+    2059,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__bug_2": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    2781,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__bug_3": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    1087,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__unsafe_suicide__ERC20Basic": [
+    [
+     "access_control",
+     "front_running"
+    ],
+    3606,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__EthRoulette": [
+    [
+     "access_control",
+     "bad_randomness",
+     "timestamp_dependence"
+    ],
+    2958,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__parity_wallet_bug_2": [
+    [
+     "access_control",
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2706,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__simple_suicide": [
+    [
+     "access_control"
+    ],
+    790,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__unsafe_suicide__SuicideMultiTxFeasible": [
+    [
+     "access_control",
+     "other"
+    ],
+    2405,
+    [
+     "spec_4",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__SuicideMultiTxInfeasible": [
+    [
+     "access_control",
+     "other"
+    ],
+    2524,
+    [
+     "spec_4",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__wallet_sucide": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2464,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2018-14085": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    2758,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__cve__CVE-2018-14087": [
+    [
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    2214,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__cve__CVE-2018-14089": [
+    [
+     "reentrancy"
+    ],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__cve__CVE-2018-17111": [
+    [
+     "access_control",
+     "front_running"
+    ],
+    3326,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__cve__CVE-2018-17987": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    2060,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2018-18425": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    2618,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__cve__CVE-2019-15079": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    1644,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__cve__CVE-2021-3004": [
+    [
+     "reentrancy",
+     "timestamp_dependence",
+     "unchecked_low_level_calls"
+    ],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__cve__CVE-2021-33403": [
+    [
+     "integer_overflow",
+     "other"
+    ],
+    2083,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2021-34270": [
+    [
+     "integer_overflow"
+    ],
+    1990,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2021-34272": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    5213,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__cve__CVE-2021-34273": [
+    [
+     "access_control",
+     "denial_of_service",
+     "front_running",
+     "integer_overflow"
+    ],
+    4125,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__cve__CVE-2023-26488": [
+    [
+     "access_control"
+    ],
+    1184,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ]
+  },
+  "SL-subset-28f": {
+   "paper__arithmetic__BECToken": [
+    [],
+    1815,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__insecure_transfer": [
+    [
+     "integer_overflow"
+    ],
+    840,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_add": [
+    [
+     "integer_overflow"
+    ],
+    814,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_benign_1": [
+    [
+     "integer_overflow"
+    ],
+    809,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_minimal": [
+    [
+     "integer_overflow"
+    ],
+    818,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_mul": [
+    [
+     "integer_overflow"
+    ],
+    786,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_multitx_multifunc_feasible": [
+    [
+     "integer_overflow"
+    ],
+    1487,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__arithmetic__integer_overflow_multitx_onefunc_feasible": [
+    [
+     "integer_overflow"
+    ],
+    1439,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__arithmetic__overflow_single_tx": [
+    [
+     "integer_overflow"
+    ],
+    662,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__arithmetic__tokensalechallenge": [
+    [
+     "integer_overflow"
+    ],
+    2684,
+    [
+     "spec_3",
+     "llm_ba_med"
+    ]
+   ],
+   "paper__bad_randomness__blackjack": [
+    [
+     "access_control",
+     "bad_randomness",
+     "integer_overflow"
+    ],
+    2355,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__bad_randomness__etheraffle": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service",
+     "reentrancy"
+    ],
+    1440,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__bad_randomness__guess_the_random_number": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "timestamp_dependence"
+    ],
+    1818,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__bad_randomness__lottery": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow",
+     "other"
+    ],
+    2701,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__bad_randomness__lucky_doubler": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service",
+     "other",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1924,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__bad_randomness__old_blockhash": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    2114,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__bad_randomness__random_number_generator": [
+    [
+     "bad_randomness",
+     "integer_overflow"
+    ],
+    991,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__bad_randomness__smart_billions": [
+    [
+     "access_control",
+     "other",
+     "reentrancy"
+    ],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__bad_randomness__theRun": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow",
+     "other",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1732,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__bad_randomness__vulnerableBlockHashGame": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    2484,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__gasless_send__Axioms": [
+    [
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    1306,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__gasless_send__CreditDepositBank_Attack": [
+    [
+     "access_control",
+     "denial_of_service",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    1541,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__gasless_send__ETHDropOpenAdd": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow",
+     "other"
+    ],
+    3792,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__gasless_send__Etheramid_Attack": [
+    [
+     "access_control",
+     "bad_randomness",
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    1417,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__gasless_send__Ethmoon": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow",
+     "other",
+     "reentrancy"
+    ],
+    1934,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__gasless_send__HelpMeSave": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    2924,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__gasless_send__HFConditionalTransfer": [
+    [
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    1301,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__gasless_send__IManagedToken": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    2246,
+    [
+     "llm_ba",
+     "slither"
+    ]
+   ],
+   "paper__gasless_send__MultiTokenNetwork": [
+    [
+     "reentrancy"
+    ],
+    2217,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__Ownable": [
+    [
+     "denial_of_service",
+     "reentrancy",
+     "timestamp_dependence"
+    ],
+    2063,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__gasless_send__QuarterMachine": [
+    [
+     "access_control",
+     "denial_of_service",
+     "reentrancy"
+    ],
+    1099,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__reentrancy__etherbank": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    1630,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__etherstore": [
+    [
+     "integer_overflow",
+     "reentrancy",
+     "timestamp_dependence",
+     "unchecked_low_level_calls"
+    ],
+    1933,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__modifier_reentrancy": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    2546,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__reentrancy__reentrance": [
+    [
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1942,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_bonus": [
+    [
+     "access_control",
+     "integer_overflow",
+     "reentrancy"
+    ],
+    1950,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_cross_function": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    1554,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_dao": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    1655,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_insecure": [
+    [
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    817,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__reentrancy__reentrancy_simple": [
+    [
+     "integer_overflow",
+     "reentrancy"
+    ],
+    1591,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__reentrancy__simple_dao": [
+    [
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1896,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__safecontract__balancer": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    3153,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__safecontract__ballot": [
+    [
+     "access_control",
+     "denial_of_service"
+    ],
+    871,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__safecontract__CareerOnToken": [
+    [
+     "front_running",
+     "other"
+    ],
+    2561,
+    [
+     "spec_3",
+     "llm_ba_med"
+    ]
+   ],
+   "paper__safecontract__curve": [
+    [
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    3497,
+    [
+     "spec_3",
+     "llm_ba_med"
+    ]
+   ],
+   "paper__safecontract__PullPayment": [
+    [
+     "denial_of_service"
+    ],
+    2122,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__safecontract__StableDEX": [
+    [
+     "denial_of_service"
+    ],
+    2067,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__safecontract__SushiSwap": [
+    [
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    3505,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__safecontract__Uniswap": [
+    [],
+    1417,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__safecontract__WETH9": [
+    [
+     "integer_overflow"
+    ],
+    2770,
+    [
+     "spec_3",
+     "llm_ba_med"
+    ]
+   ],
+   "paper__safecontract__WrappedToken": [
+    [
+     "reentrancy"
+    ],
+    1903,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__time_manipulation__AZT": [
+    [
+     "other",
+     "timestamp_dependence"
+    ],
+    2512,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__time_manipulation__DocumentSigner": [
+    [
+     "denial_of_service",
+     "integer_overflow",
+     "timestamp_dependence"
+    ],
+    2875,
+    [
+     "llm_ba_dasp",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__time_manipulation__ether_lotto": [
+    [
+     "bad_randomness",
+     "denial_of_service",
+     "integer_overflow",
+     "reentrancy",
+     "timestamp_dependence"
+    ],
+    2574,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__time_manipulation__governmental_survey": [
+    [
+     "access_control",
+     "integer_overflow",
+     "other",
+     "reentrancy",
+     "timestamp_dependence",
+     "unchecked_low_level_calls"
+    ],
+    735,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__time_manipulation__HotDollarsToken": [
+    [
+     "integer_overflow",
+     "timestamp_dependence"
+    ],
+    3170,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__time_manipulation__lottopollo": [
+    [
+     "access_control",
+     "bad_randomness",
+     "front_running",
+     "other",
+     "timestamp_dependence",
+     "unchecked_low_level_calls"
+    ],
+    717,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__time_manipulation__roulette": [
+    [
+     "bad_randomness",
+     "timestamp_dependence"
+    ],
+    2256,
+    [
+     "llm_ba_med",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__time_manipulation__TAMContract": [
+    [
+     "integer_overflow",
+     "other",
+     "timestamp_dependence"
+    ],
+    4215,
+    [
+     "spec_4",
+     "llm_ba_med"
+    ]
+   ],
+   "paper__time_manipulation__timed_crowdsale": [
+    [
+     "timestamp_dependence"
+    ],
+    770,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__time_manipulation__TTC": [
+    [
+     "integer_overflow",
+     "timestamp_dependence"
+    ],
+    3593,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__TOD__BitCash": [
+    [],
+    2545,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__TOD__CareerOnToken": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    3049,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__TOD__DocumentSigner": [
+    [
+     "access_control",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    2531,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__TOD__ERC223Token": [
+    [
+     "access_control",
+     "bad_randomness",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    3688,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__TOD__eth_tx_order_dependence_minimal": [
+    [
+     "front_running",
+     "integer_overflow"
+    ],
+    949,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__TOD__FindThisHash": [
+    [],
+    797,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__TOD__ForTheBlockchain": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    2755,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__TOD__HotDollarsToken": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    2872,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__TOD__odds_and_evens": [
+    [
+     "access_control",
+     "denial_of_service",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    865,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__TOD__ProofOfExistence": [
+    [
+     "access_control",
+     "denial_of_service",
+     "other",
+     "reentrancy"
+    ],
+    2724,
+    [
+     "llm_qwen_ba",
+     "slither"
+    ]
+   ],
+   "paper__tx_origin__AsseteGram": [
+    [
+     "access_control",
+     "other",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    3100,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__tx_origin__BitCash": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    4297,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__tx_origin__CareerOnToken": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    2874,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__tx_origin__DocumentSinger": [
+    [
+     "access_control",
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    1568,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__tx_origin__HotDollarsToken": [
+    [
+     "access_control",
+     "integer_overflow",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    3001,
+    [
+     "spec_0"
+    ]
+   ],
+   "paper__tx_origin__MD": [
+    [
+     "access_control",
+     "denial_of_service",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    3028,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__tx_origin__mycontract": [
+    [
+     "access_control"
+    ],
+    1398,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__tx_origin__phishable": [
+    [
+     "access_control"
+    ],
+    650,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__tx_origin__ProofofExistence": [
+    [
+     "access_control",
+     "denial_of_service",
+     "timestamp_dependence",
+     "unchecked_low_level_calls"
+    ],
+    2814,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__tx_origin__TAMC": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    1504,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unchecked_send__0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    2380,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unchecked_send__0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    839,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__unchecked_send__0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c": [
+    [
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    1973,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unchecked_send__0xf2570186500a46986f3139f65afedc2afe4f445d": [
+    [
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    576,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__unchecked_send__0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e": [
+    [
+     "access_control",
+     "other",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    968,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__unchecked_send__etherpot_lotto": [
+    [
+     "access_control",
+     "bad_randomness",
+     "integer_overflow",
+     "other",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    1850,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__unchecked_send__king_of_the_ether_throne": [
+    [
+     "access_control",
+     "integer_overflow",
+     "other",
+     "reentrancy",
+     "timestamp_dependence",
+     "unchecked_low_level_calls"
+    ],
+    1436,
+    [
+     "llm_qwen_ba",
+     "slither"
+    ]
+   ],
+   "paper__unchecked_send__lotto": [
+    [
+     "access_control",
+     "other",
+     "reentrancy",
+     "unchecked_low_level_calls"
+    ],
+    920,
+    [
+     "llm_qwen_dasp",
+     "slither"
+    ]
+   ],
+   "paper__unchecked_send__mishandled": [
+    [
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    1007,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__unchecked_send__unchecked_return_value": [
+    [
+     "unchecked_low_level_calls"
+    ],
+    1256,
+    [
+     "llm_ba",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__BeaconProxy": [
+    [],
+    2059,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__unsafe_delegatecall__Delegation": [
+    [
+     "access_control"
+    ],
+    795,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__ERC1967Proxy": [
+    [],
+    1701,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__unsafe_delegatecall__FibonacciBalance": [
+    [
+     "access_control",
+     "denial_of_service",
+     "unchecked_low_level_calls"
+    ],
+    1255,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__multi_delegatecall": [
+    [
+     "access_control",
+     "denial_of_service"
+    ],
+    2092,
+    [
+     "llm_ba_dasp",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__owner_example": [
+    [
+     "access_control",
+     "other"
+    ],
+    968,
+    [
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__proxy": [
+    [
+     "access_control"
+    ],
+    1517,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__storage_abuse": [
+    [
+     "access_control",
+     "other"
+    ],
+    1798,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_delegatecall__storage_example": [
+    [
+     "access_control"
+    ],
+    597,
+    [
+     "llm_qwen_think"
+    ]
+   ],
+   "paper__unsafe_delegatecall__wallet_delegatecall": [
+    [],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__unsafe_suicide__BankOfEther": [
+    [
+     "access_control",
+     "unchecked_low_level_calls"
+    ],
+    2210,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__bug_1": [
+    [
+     "access_control"
+    ],
+    2059,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__unsafe_suicide__bug_2": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    2781,
+    [
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__bug_3": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    2644,
+    [
+     "spec_3",
+     "llm_ba_med"
+    ]
+   ],
+   "paper__unsafe_suicide__ERC20Basic": [
+    [
+     "access_control",
+     "front_running"
+    ],
+    3567,
+    [
+     "llm_ba_med",
+     "llm_qwen_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__EthRoulette": [
+    [
+     "access_control",
+     "bad_randomness",
+     "other"
+    ],
+    789,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__unsafe_suicide__parity_wallet_bug_2": [
+    [],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__unsafe_suicide__simple_suicide": [
+    [
+     "access_control"
+    ],
+    790,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__unsafe_suicide__SuicideMultiTxFeasible": [
+    [
+     "access_control"
+    ],
+    1548,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__SuicideMultiTxInfeasible": [
+    [
+     "access_control"
+    ],
+    1710,
+    [
+     "llm_ba",
+     "llm_ba_dasp"
+    ]
+   ],
+   "paper__unsafe_suicide__wallet_sucide": [
+    [],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__cve__CVE-2018-14085": [
+    [
+     "access_control",
+     "other",
+     "unchecked_low_level_calls"
+    ],
+    1751,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__cve__CVE-2018-14087": [
+    [
+     "integer_overflow",
+     "unchecked_low_level_calls"
+    ],
+    2785,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__cve__CVE-2018-14089": [
+    [
+     "access_control",
+     "integer_overflow",
+     "other",
+     "reentrancy"
+    ],
+    2766,
+    [
+     "llm_qwen_think",
+     "slither"
+    ]
+   ],
+   "paper__cve__CVE-2018-17111": [
+    [
+     "access_control",
+     "front_running",
+     "other"
+    ],
+    3954,
+    [
+     "spec_4",
+     "llm_ba_med"
+    ]
+   ],
+   "paper__cve__CVE-2018-17987": [
+    [
+     "denial_of_service",
+     "reentrancy"
+    ],
+    0,
+    [
+     "slither"
+    ]
+   ],
+   "paper__cve__CVE-2018-18425": [
+    [],
+    3159,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__cve__CVE-2019-15079": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    3184,
+    [
+     "spec_3",
+     "llm_ba_med"
+    ]
+   ],
+   "paper__cve__CVE-2021-3004": [
+    [
+     "reentrancy"
+    ],
+    2035,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2021-33403": [
+    [
+     "integer_overflow",
+     "other"
+    ],
+    2083,
+    [
+     "llm_ba"
+    ]
+   ],
+   "paper__cve__CVE-2021-34270": [
+    [
+     "access_control",
+     "denial_of_service",
+     "front_running",
+     "integer_overflow"
+    ],
+    5421,
+    [
+     "spec_3",
+     "llm_ba_med"
+    ]
+   ],
+   "paper__cve__CVE-2021-34272": [
+    [
+     "access_control",
+     "integer_overflow"
+    ],
+    2923,
+    [
+     "llm_ba_med"
+    ]
+   ],
+   "paper__cve__CVE-2021-34273": [
+    [
+     "access_control",
+     "denial_of_service",
+     "integer_overflow"
+    ],
+    1820,
+    [
+     "llm_ba_dasp",
+     "slither"
+    ]
+   ],
+   "paper__cve__CVE-2023-26488": [
+    [
+     "access_control",
+     "other"
+    ],
+    2866,
+    [
+     "spec_3",
+     "llm_ba_med"
     ]
    ]
   }

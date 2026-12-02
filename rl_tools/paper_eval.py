@@ -116,6 +116,22 @@ def main():
     rl_keys = [f"RL coordinator s{s}" for s in args.seeds]
     res["RL coordinator (mean of seeds)"] = None
 
+    # supervised (non-RL) routers trained on the same 216 contracts (rl_tools/run.py)
+    from rl_tools.run import COMPACT, load, supervised_routers
+    meta0 = coords[args.seeds[0]][0]
+    _, ttools, titems = load(TRAIN, meta0["cost"])
+    assert ttools == tools, (ttools, tools)
+    titems = [it for it in titems if it["name"] not in ov]
+    names_all = list(P)
+    sl = supervised_routers(titems, [{"x": np.asarray(P[n]["features"], np.float32)} for n in names_all],
+                            meta0["lam"], len(tools), COMPACT, seed=0)
+    for m, subs in sl.items():
+        for n, sub in zip(names_all, subs):
+            T = P[n]["tools"]
+            ts = [tools[i] for i in sub]
+            res.setdefault(m, {})[n] = (sorted(set().union(*[T[t]["found"] for t in ts])) if ts else [],
+                                        sum(T[t].get("tokens", 0) for t in ts), ts)
+
     def per_contract(m, names):
         if m == "RL coordinator (mean of seeds)":
             v = [[sc(res[k][n][0], P[n]["labels"]) + (res[k][n][1],) for n in names] for k in rl_keys]
@@ -127,7 +143,7 @@ def main():
         "Paper CVE dataset (13)": [n for n in P if P[n]["origin"] == "paper_cve"],
         "Labelled + CVE (115)": [n for n in P if P[n]["origin"] in ("paper_labeled", "paper_cve")],
     }
-    order = ["RL coordinator (mean of seeds)", *rl_keys, "base TA mode (n=3)", "base TA mode, round 1",
+    order = ["RL coordinator (mean of seeds)", *rl_keys, *sl, "base TA mode (n=3)", "base TA mode, round 1",
              "always llm_ba", *[f"always {t}" for t in tools if t != "llm_ba"], "all 13 analysers"]
     md = ["# RL coordinator vs the base paper's modes, on the base paper's benchmark", "",
           f"- Contracts: evaluation/benchmark/Labeled/proc_* (102 vulnerable, 10 types; 10 safe) and "
@@ -135,6 +151,8 @@ def main():
           f"- Coordinator: deployed setup (13 analysers, PPO, λ = {coords[args.seeds[0]][0]['lam']}), "
           f"trained on {coords[args.seeds[0]][0]['n_contracts']} contracts: the {len(train)} training "
           f"contracts minus the {len(ov)} that overlap this benchmark. Seeds {args.seeds}.",
+          "- SL-*: supervised (non-RL) routers trained on the same contracts (rl_tools/run.py "
+          "supervised_routers): random forests that pick one analyser or a set of up to two.",
           "- Every method is scored on the same collected replies (identical requests). "
           "'always llm_ba' is the base paper's BA mode (one broad call).",
           "- Score = 0.6·recall + 0.4·precision (category level), 95% bootstrap CI; "

@@ -219,6 +219,34 @@ def oracle(it, lam, subsets):
     return max(subsets, key=lambda s: outcome(it, s)[0] - lam * outcome(it, s)[3])
 
 
+SL_METHODS = ("SL-single", "SL-subset", "SL-subset-28f")
+
+
+def supervised_routers(tr, test, lam, T, fidx, seed) -> dict[str, list[tuple]]:
+    """Non-RL routers trained on the same training fold (the 'why RL?' baselines). One-shot:
+    they pick before seeing any finding (like PPO-static), from the contract features.
+      SL-single      random-forest classifier: the training contract's best single analyser
+                     (by utility) as the label; runs the predicted analyser.
+      SL-subset      random-forest regressor of the utility of every candidate set (nothing,
+                     each analyser, each pair); runs the set with the highest prediction.
+      SL-subset-28f  same with all 28 contract features instead of PPO's 4.
+    Returns method -> one subset per test contract."""
+    from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
+    cands = [()] + [(i,) for i in range(T)] + list(itertools.combinations(range(T), 2))
+    U = np.array([[outcome(it, c)[0] - lam * outcome(it, c)[3] for c in cands] for it in tr])
+    f = list(fidx) if fidx is not None else slice(None)
+    X4, Xa = np.stack([it["x"][f] for it in tr]), np.stack([it["x"] for it in tr])
+    T4, Ta = np.stack([it["x"][f] for it in test]), np.stack([it["x"] for it in test])
+    out = {}
+    best1 = U[:, 1:T + 1].argmax(1)
+    clf = RandomForestClassifier(n_estimators=300, min_samples_leaf=2, random_state=seed).fit(X4, best1)
+    out["SL-single"] = [(int(a),) for a in clf.predict(T4)]
+    for m, Xtr, Xte in (("SL-subset", X4, T4), ("SL-subset-28f", Xa, Ta)):
+        reg = RandomForestRegressor(n_estimators=300, min_samples_leaf=3, random_state=seed, n_jobs=1).fit(Xtr, U)
+        out[m] = [cands[int(k)] for k in reg.predict(Xte).argmax(1)]
+    return out
+
+
 # ── stats ─────────────────────────────────────────────────────────────────────
 
 def boot_ci(x, n=10000, seed=0):
@@ -307,6 +335,10 @@ def _parallel_folds(args, data_path, items, T, tools, fidx, subsets, done_folds,
                 fp["best-fixed"][i] = [int(a) for a in bf]
                 fp["greedy-cheapest"][i] = [int(a) for a in gc]
                 fp["random"][i] = rng.sample(range(T), rng.randint(1, T))
+            if args.sl:
+                sl = supervised_routers(tr, [items[i] for i in test_idx], lam, T, fidx, j["seed"])
+                for m, subs in sl.items():
+                    fp[m] = {i: [int(a) for a in s] for i, s in zip(test_idx, subs)}
             done_folds[f"{lam:g}|{j['rep']}|{j['f']}"] = {m: {str(i): v for i, v in per_i.items()}
                                                          for m, per_i in fp.items()}
             tmp = ckpt.with_suffix(".tmp")
@@ -342,6 +374,8 @@ def main():
                     help="skip the PPO-static ablation (halves training time)")
     ap.add_argument("--jobs", type=int, default=1,
                     help="train this many folds at once in separate processes (same results, faster)")
+    ap.add_argument("--sl", action="store_true",
+                    help="also train the supervised (non-RL) routers of supervised_routers() per fold")
     ap.add_argument("--quick", action="store_true")
     args = ap.parse_args()
     data_path = Path(args.data) if Path(args.data).is_absolute() else ROOT / args.data
@@ -369,7 +403,8 @@ def main():
                           # only for attention runs, so earlier MLP checkpoints stay valid
                           **({"policy": "attn", "heads": args.heads, "d_model": args.d_model}
                              if args.policy == "attn" else {}),
-                          **({"no_static": True} if args.no_static else {})}, sort_keys=True)
+                          **({"no_static": True} if args.no_static else {}),
+                          **({"sl": 1} if args.sl else {})}, sort_keys=True)
     import hashlib
     ckpt = ROOT / "verify" / "results" / "tools" / "_checkpoints" /         f"{hashlib.sha256(cfg_key.encode()).hexdigest()[:12]}.json"
     ckpt.parent.mkdir(parents=True, exist_ok=True)
@@ -382,7 +417,7 @@ def main():
     for lam in args.lams:
         reps = args.repeats if lam == args.main_lam else 1
         picks = {m: [[] for _ in range(N)] for m in
-                 ("PPO", "PPO-static", "best-fixed", "greedy-cheapest", "random")}
+                 ("PPO", "PPO-static", "best-fixed", "greedy-cheapest", "random", *SL_METHODS)}
         for rep in range(reps):
             for f, test_idx in enumerate(folds(items, args.folds, seed=rep)):
                 key = f"{lam:g}|{rep}|{f}"
@@ -411,6 +446,10 @@ def main():
                     fold_picks["best-fixed"][i] = [int(a) for a in bf]
                     fold_picks["greedy-cheapest"][i] = [int(a) for a in gc]
                     fold_picks["random"][i] = rng.sample(range(T), rng.randint(1, T))
+                if args.sl:
+                    sl = supervised_routers(tr, [items[i] for i in test_idx], lam, T, fidx, seed)
+                    for m, subs in sl.items():
+                        fold_picks[m] = {i: [int(a) for a in s] for i, s in zip(test_idx, subs)}
                 fold_picks = {m: v for m, v in fold_picks.items() if v}
                 for m, per_i in fold_picks.items():
                     for i, sub_ in per_i.items():
@@ -485,7 +524,8 @@ def main():
 
     def fmt(ci):
         return f"{ci[0]:.3f} [{ci[1]:.3f}, {ci[2]:.3f}]"
-    order = ["PPO", "PPO-static", "best-fixed", "greedy-cheapest", "all tools", "random"] + list(tools) + ["oracle"]
+    order = ["PPO", "PPO-static", *SL_METHODS, "best-fixed", "greedy-cheapest", "all tools", "random"] \
+        + list(tools) + ["oracle"]
     order = [m for m in order if m in main_rows]          # PPO-static absent with --no-static
     md = ["# Tool-selection RL on real static-analysis results", "",
           f"- Data: `{data_path.relative_to(ROOT)}` — real outputs of {T} tools on {N} labelled contracts "

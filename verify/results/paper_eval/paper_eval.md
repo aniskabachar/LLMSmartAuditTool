@@ -2,6 +2,7 @@
 
 - Contracts: evaluation/benchmark/Labeled/proc_* (102 vulnerable, 10 types; 10 safe) and evaluation/benchmark/cve (13). Built by rl_tools/build_paper_dataset.py.
 - Coordinator: deployed setup (13 analysers, PPO, λ = 0.02), trained on 216 contracts: the 269 training contracts minus the 53 that overlap this benchmark. Seeds [0, 1, 2].
+- SL-*: supervised (non-RL) routers trained on the same contracts (rl_tools/run.py supervised_routers): random forests that pick one analyser or a set of up to two.
 - Every method is scored on the same collected replies (identical requests). 'always llm_ba' is the base paper's BA mode (one broad call).
 - Score = 0.6·recall + 0.4·precision (category level), 95% bootstrap CI; last column: coordinator (mean of seeds) minus method, paired bootstrap, one-sided p.
 
@@ -13,6 +14,9 @@
 | RL coordinator s0 | 0.649 [0.578, 0.716] | 0.447 | 0.784 | 1,990 |  |
 | RL coordinator s1 | 0.625 [0.550, 0.699] | 0.461 | 0.735 | 2,002 |  |
 | RL coordinator s2 | 0.625 [0.551, 0.697] | 0.446 | 0.745 | 1,680 |  |
+| SL-single | 0.578 [0.497, 0.657] | 0.429 | 0.676 | 1,219 | +0.056 [-0.006, +0.122], p=0.040 |
+| SL-subset | 0.640 [0.569, 0.707] | 0.438 | 0.775 | 1,982 | -0.006 [-0.049, +0.035], p=0.611 |
+| SL-subset-28f | 0.627 [0.557, 0.695] | 0.407 | 0.775 | 1,800 | +0.006 [-0.035, +0.046], p=0.387 |
 | base TA mode (n=3) | 0.591 [0.526, 0.656] | 0.332 | 0.765 | 15,086 | +0.042 [-0.004, +0.089], p=0.036 |
 | base TA mode, round 1 | 0.588 [0.527, 0.647] | 0.280 | 0.794 | 11,553 | +0.045 [+0.001, +0.087], p=0.022 |
 | always llm_ba | 0.650 [0.575, 0.723] | 0.492 | 0.755 | 1,251 | -0.016 [-0.061, +0.029], p=0.760 |
@@ -38,6 +42,9 @@
 | RL coordinator s0 | 0.538 [0.349, 0.723] | 0.308 | 0.692 | 2,555 |  |
 | RL coordinator s1 | 0.436 [0.215, 0.656] | 0.282 | 0.538 | 2,579 |  |
 | RL coordinator s2 | 0.492 [0.287, 0.697] | 0.308 | 0.615 | 2,347 |  |
+| SL-single | 0.474 [0.269, 0.674] | 0.263 | 0.615 | 2,296 | +0.015 [-0.045, +0.074], p=0.318 |
+| SL-subset | 0.551 [0.349, 0.741] | 0.340 | 0.692 | 2,247 | -0.062 [-0.206, +0.046], p=0.834 |
+| SL-subset-28f | 0.585 [0.403, 0.751] | 0.308 | 0.769 | 2,673 | -0.096 [-0.288, +0.076], p=0.844 |
 | base TA mode (n=3) | 0.588 [0.395, 0.754] | 0.317 | 0.769 | 19,109 | -0.099 [-0.318, +0.102], p=0.822 |
 | base TA mode, round 1 | 0.616 [0.448, 0.737] | 0.271 | 0.846 | 14,525 | -0.127 [-0.358, +0.090], p=0.863 |
 | always llm_ba | 0.518 [0.292, 0.738] | 0.372 | 0.615 | 1,756 | -0.029 [-0.096, +0.036], p=0.811 |
@@ -63,6 +70,9 @@
 | RL coordinator s0 | 0.637 [0.571, 0.702] | 0.431 | 0.774 | 2,054 |  |
 | RL coordinator s1 | 0.604 [0.532, 0.676] | 0.440 | 0.713 | 2,067 |  |
 | RL coordinator s2 | 0.610 [0.540, 0.680] | 0.430 | 0.730 | 1,755 |  |
+| SL-single | 0.566 [0.491, 0.639] | 0.410 | 0.670 | 1,341 | +0.051 [-0.002, +0.111], p=0.032 |
+| SL-subset | 0.630 [0.561, 0.696] | 0.427 | 0.765 | 2,012 | -0.013 [-0.053, +0.026], p=0.731 |
+| SL-subset-28f | 0.623 [0.557, 0.686] | 0.396 | 0.774 | 1,898 | -0.006 [-0.050, +0.036], p=0.604 |
 | base TA mode (n=3) | 0.591 [0.528, 0.652] | 0.330 | 0.765 | 15,541 | +0.026 [-0.021, +0.075], p=0.135 |
 | base TA mode, round 1 | 0.592 [0.535, 0.645] | 0.279 | 0.800 | 11,889 | +0.025 [-0.021, +0.072], p=0.141 |
 | always llm_ba | 0.635 [0.563, 0.706] | 0.478 | 0.739 | 1,308 | -0.018 [-0.058, +0.024], p=0.804 |
@@ -103,6 +113,9 @@
 | RL coordinator s0 | 90% | 1.60 | 2,414 |
 | RL coordinator s1 | 100% | 1.40 | 2,004 |
 | RL coordinator s2 | 100% | 1.30 | 1,815 |
+| SL-single | 90% | 1.70 | 1,451 |
+| SL-subset | 80% | 1.40 | 2,718 |
+| SL-subset-28f | 90% | 1.50 | 2,387 |
 | base TA mode (n=3) | 100% | 2.40 | 14,574 |
 | base TA mode, round 1 | 90% | 2.40 | 11,376 |
 | always llm_ba | 80% | 0.90 | 1,191 |
