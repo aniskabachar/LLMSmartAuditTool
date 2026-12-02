@@ -42,12 +42,15 @@ STEPS, LAM, COST, SEED = 40_000, 0.02, "both", 0
 
 # ── training ──────────────────────────────────────────────────────────────────
 
-def train(data: Path = DATA, model_dir: Path | None = None, exclude: set[str] = frozenset()):
-    """exclude: contract names left out of training (e.g. those shared with a test set)."""
+def train(data: Path = DATA, model_dir: Path | None = None, exclude: set[str] = frozenset(),
+          feat_idx: tuple | None = None):
+    """exclude: contract names left out of training (e.g. those shared with a test set).
+    feat_idx: contract features the policy sees (default the 4 compact ones)."""
     import torch
     from stable_baselines3 import PPO
     from rl_tools.run import COMPACT, TYPES, ToolEnv, load
     MODEL_DIR = model_dir or globals()["MODEL_DIR"]
+    COMPACT = tuple(feat_idx) if feat_idx is not None else COMPACT
     torch.set_num_threads(1)
     meta_d, tools, items = load(data, COST)
     items = [it for it in items if it["name"] not in exclude]

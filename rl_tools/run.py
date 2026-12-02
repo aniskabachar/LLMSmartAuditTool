@@ -47,6 +47,9 @@ DATA = ROOT / "datasets" / "tool_results" / "curated_tools.json"
 # external calls, handles ether, cyclomatic complexity. With only 55 training contracts per
 # fold, all 28 let PPO memorise contracts (train utility above best-fixed, test far below).
 COMPACT = (0, 4, 19, 27)
+FEATURE_TEXT = {"compact": lambda D: "4 compact contract features", "all": lambda D: f"all {D} contract features",
+                "compact+emb": lambda D: f"4 compact features + {D - 28} code-embedding components",
+                "emb": lambda D: f"{D - 28} code-embedding components"}
 TYPES = ("access_control", "bad_randomness", "denial_of_service", "front_running",
          "integer_overflow", "other", "reentrancy", "timestamp_dependence",
          "unchecked_low_level_calls")
@@ -229,7 +232,8 @@ def supervised_routers(tr, test, lam, T, fidx, seed) -> dict[str, list[tuple]]:
                      (by utility) as the label; runs the predicted analyser.
       SL-subset      random-forest regressor of the utility of every candidate set (nothing,
                      each analyser, each pair); runs the set with the highest prediction.
-      SL-subset-28f  same with all 28 contract features instead of PPO's 4.
+      SL-subset-28f  same with every feature of the dataset (the 28 contract features, plus the
+                     code-embedding components on *_emb_tools.json) instead of PPO's.
     Returns method -> one subset per test contract."""
     from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
     cands = [()] + [(i,) for i in range(T)] + list(itertools.combinations(range(T), 2))
@@ -362,7 +366,7 @@ def main():
     ap.add_argument("--ent", type=float, default=0.02, help="PPO entropy coefficient")
     ap.add_argument("--cost", choices=list(COST_UNITS), default="minutes",
                     help="cost of a tool run: minutes of run time, k LLM tokens, or both")
-    ap.add_argument("--features", choices=("compact", "all"), default="compact",
+    ap.add_argument("--features", choices=("compact", "all", "compact+emb", "emb"), default="compact",
                     help="contract features PPO sees: 4 compact ones (default) or all 28")
     ap.add_argument("--data", default=str(DATA.relative_to(ROOT)),
                     help="Tool dataset (rl_tools/build_dataset.py output)")
@@ -386,7 +390,11 @@ def main():
     torch.set_num_threads(1)
 
     meta_d, tools, items = load(data_path, args.cost)
-    fidx = COMPACT if args.features == "compact" else None
+    D = len(items[0]["x"])                     # 28, or 28 + K with code embeddings (rl_tools/embed.py)
+    if "emb" in args.features and D <= 28:
+        raise SystemExit("--features *emb needs a dataset made by rl_tools/embed.py (*_emb_tools.json)")
+    fidx = {"compact": COMPACT, "all": None, "compact+emb": tuple(COMPACT) + tuple(range(28, D)),
+            "emb": tuple(range(28, D))}[args.features]
     T, N = len(tools), len(items)
     subsets = all_subsets(T)
     pkw = attn_policy_kwargs(args.heads, args.d_model) if args.policy == "attn" else {"net_arch": [64, 64]}
@@ -530,7 +538,7 @@ def main():
     md = ["# Tool-selection RL on real static-analysis results", "",
           f"- Data: `{data_path.relative_to(ROOT)}` — real outputs of {T} tools on {N} labelled contracts "
           f"({', '.join(f'{o}: {by_origin[o]['n']}' for o in origins)}); sources: {meta_d['source']}.",
-          f"- PPO sees {'4 compact contract features' if args.features == 'compact' else 'all 28 contract features'} "
+          f"- PPO sees {FEATURE_TEXT[args.features](D)} "
           f"+ tools run so far + categories they found; policy: "
           + (f"{args.heads}-head self-attention encoder (d={args.d_model}) over the state tokens."
              if args.policy == "attn" else "64x64 MLP."),

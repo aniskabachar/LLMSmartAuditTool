@@ -71,7 +71,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2])
     ap.add_argument("--retrain", action="store_true", help="retrain even if the models exist")
+    ap.add_argument("--emb", action="store_true",
+                    help="coordinators and routers also see the code-embedding components (rl_tools/embed.py)")
     args = ap.parse_args()
+    global TRAIN, PAPER
+    tag = "_emb" if args.emb else ""
+    if args.emb:
+        TRAIN, PAPER = (TR / "agents_live_qwen_emb_tools.json", TR / "paper_agents_emb_tools.json")
+    from rl_tools.run import COMPACT
+    D = len(next(iter(json.loads(TRAIN.read_text(encoding="utf-8"))["contracts"].values()))["features"])
+    fidx = tuple(COMPACT) + tuple(range(28, D))
 
     paper = json.loads(PAPER.read_text(encoding="utf-8"))
     P = paper["contracts"]
@@ -85,10 +94,10 @@ def main():
     from stable_baselines3 import PPO
     coords = {}
     for s in args.seeds:
-        d = ROOT / "models" / f"coordinator_paper_heldout_s{s}"
+        d = ROOT / "models" / f"coordinator_paper_heldout{tag}_s{s}"
         if args.retrain or not (d / "model.zip").exists():
             A.SEED = s
-            train_coord(TRAIN, model_dir=d, exclude=set(ov))
+            train_coord(TRAIN, model_dir=d, exclude=set(ov), feat_idx=fidx)
         meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
         assert set(meta["excluded"]) == set(ov), f"{d} was trained with another exclusion list; use --retrain"
         coords[s] = (meta, PPO.load(d / "model.zip", device="cpu"))
@@ -117,14 +126,14 @@ def main():
     res["RL coordinator (mean of seeds)"] = None
 
     # supervised (non-RL) routers trained on the same 216 contracts (rl_tools/run.py)
-    from rl_tools.run import COMPACT, load, supervised_routers
+    from rl_tools.run import load, supervised_routers
     meta0 = coords[args.seeds[0]][0]
     _, ttools, titems = load(TRAIN, meta0["cost"])
     assert ttools == tools, (ttools, tools)
     titems = [it for it in titems if it["name"] not in ov]
     names_all = list(P)
     sl = supervised_routers(titems, [{"x": np.asarray(P[n]["features"], np.float32)} for n in names_all],
-                            meta0["lam"], len(tools), COMPACT, seed=0)
+                            meta0["lam"], len(tools), fidx, seed=0)
     for m, subs in sl.items():
         for n, sub in zip(names_all, subs):
             T = P[n]["tools"]
@@ -210,10 +219,10 @@ def main():
            ", ".join(f"{t} {100 * c / (len(P) * len(rl_keys)):.0f}%" for t, c in sorted(use.items(), key=lambda x: -x[1]))]
 
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "paper_eval.md").write_text("\n".join(md), encoding="utf-8")
+    (OUT / f"paper_eval{tag}.md").write_text("\n".join(md), encoding="utf-8")
     out["at"] = datetime.now().isoformat(timespec="seconds")
     out["per_contract"] = {m: {n: list(v) for n, v in r.items()} for m, r in res.items() if r}
-    (OUT / "paper_eval.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+    (OUT / f"paper_eval{tag}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print("\n".join(md))
 
 
