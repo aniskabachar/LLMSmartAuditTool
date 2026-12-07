@@ -1,3 +1,6 @@
 [submodule "WareHouse/Gomoku_GitMode_20231025184031"]
 	path = WareHouse/Gomoku_GitMode_20231025184031
 	url = ./WareHouse/Gomoku_GitMode_20231025184031
+[submodule "datasets/smartbugs_curated_src"]
+	path = datasets/smartbugs_curated_src
+	url = https://github.com/smartbugs/smartbugs-curated.git
