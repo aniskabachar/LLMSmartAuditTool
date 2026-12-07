@@ -1,0 +1,36 @@
+{
+ "data": "datasets/tool_results/union_emb_codebert16_tools.json",
+ "test_data": null,
+ "tag": "emb_codebert16",
+ "features": "compact+emb",
+ "tools": null,
+ "cost": "both",
+ "w_time": 0.5,
+ "w_tok": 0.5,
+ "lam": 0.02,
+ "cat_repr": "flags",
+ "methods": "PPO,SL-subset-28f",
+ "folds": 5,
+ "seeds": 3,
+ "steps": 40000,
+ "lr": 0.0003,
+ "gamma": 1.0,
+ "clip": 0.2,
+ "ent": 0.02,
+ "exclude_overlap": false,
+ "tools_used": [
+  "slither",
+  "llm_ba",
+  "llm_ba_med",
+  "llm_ba_dasp",
+  "llm_qwen_ba",
+  "llm_qwen_think",
+  "llm_qwen_dasp"
+ ],
+ "n": 365,
+ "cost_refs": {
+  "sec_ref": 4.361126899719238,
+  "tok_ref": 2113.359375
+ },
+ "env": "v3-grouped"
+}

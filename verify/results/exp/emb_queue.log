@@ -1,0 +1,299 @@
+=== Sat Dec  5 10:25:42 IST 2026 embeddings
+PCA on 269 training contracts: 8 components explain 58% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_unixcoder8_tools.json (269 contracts, 36 features)
+  -> datasets\tool_results\union_emb_unixcoder8_tools.json (365 contracts, 36 features)
+  -> datasets\tool_results\paper_agents_emb_unixcoder8_tools.json (125 contracts, 36 features)
+PCA on 269 training contracts: 32 components explain 84% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_unixcoder32_tools.json (269 contracts, 60 features)
+  -> datasets\tool_results\union_emb_unixcoder32_tools.json (365 contracts, 60 features)
+  -> datasets\tool_results\paper_agents_emb_unixcoder32_tools.json (125 contracts, 60 features)
+PCA on 269 training contracts: 64 components explain 95% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_unixcoder64_tools.json (269 contracts, 92 features)
+  -> datasets\tool_results\union_emb_unixcoder64_tools.json (365 contracts, 92 features)
+  -> datasets\tool_results\paper_agents_emb_unixcoder64_tools.json (125 contracts, 92 features)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\huggingface_hub\file_download.py:138: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\anisk\.cache\huggingface\hub\models--microsoft--codebert-base. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3858.50it/s]
+Embedding 490 contracts with microsoft/codebert-base
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1221 > 512). Running this sequence through the model will result in indexing errors
+  25/490
+  50/490
+  75/490
+  100/490
+  125/490
+=== Mon Dec  7 10:49:58 IST 2026 embeddings
+PCA on 269 training contracts: 8 components explain 58% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_unixcoder8_tools.json (269 contracts, 36 features)
+  -> datasets\tool_results\union_emb_unixcoder8_tools.json (365 contracts, 36 features)
+  -> datasets\tool_results\paper_agents_emb_unixcoder8_tools.json (125 contracts, 36 features)
+PCA on 269 training contracts: 32 components explain 84% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_unixcoder32_tools.json (269 contracts, 60 features)
+  -> datasets\tool_results\union_emb_unixcoder32_tools.json (365 contracts, 60 features)
+  -> datasets\tool_results\paper_agents_emb_unixcoder32_tools.json (125 contracts, 60 features)
+PCA on 269 training contracts: 64 components explain 95% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_unixcoder64_tools.json (269 contracts, 92 features)
+  -> datasets\tool_results\union_emb_unixcoder64_tools.json (365 contracts, 92 features)
+  -> datasets\tool_results\paper_agents_emb_unixcoder64_tools.json (125 contracts, 92 features)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4326.00it/s]
+Embedding 365 contracts with microsoft/codebert-base
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (5270 > 512). Running this sequence through the model will result in indexing errors
+  25/365
+=== Mon Dec  7 11:26:48 IST 2026 embeddings
+PCA on 269 training contracts: 8 components explain 58% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_unixcoder8_tools.json (269 contracts, 36 features)
+  -> datasets\tool_results\union_emb_unixcoder8_tools.json (365 contracts, 36 features)
+  -> datasets\tool_results\paper_agents_emb_unixcoder8_tools.json (125 contracts, 36 features)
+PCA on 269 training contracts: 32 components explain 84% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_unixcoder32_tools.json (269 contracts, 60 features)
+  -> datasets\tool_results\union_emb_unixcoder32_tools.json (365 contracts, 60 features)
+  -> datasets\tool_results\paper_agents_emb_unixcoder32_tools.json (125 contracts, 60 features)
+PCA on 269 training contracts: 64 components explain 95% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_unixcoder64_tools.json (269 contracts, 92 features)
+  -> datasets\tool_results\union_emb_unixcoder64_tools.json (365 contracts, 92 features)
+  -> datasets\tool_results\paper_agents_emb_unixcoder64_tools.json (125 contracts, 92 features)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9687.63it/s]
+Embedding 340 contracts with microsoft/codebert-base
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (3628 > 512). Running this sequence through the model will result in indexing errors
+  25/340
+  50/340
+  75/340
+  100/340
+  125/340
+  150/340
+  175/340
+  200/340
+  225/340
+  250/340
+  275/340
+  300/340
+  325/340
+  340/340
+PCA on 269 training contracts: 8 components explain 91% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_codebert8_tools.json (269 contracts, 36 features)
+  -> datasets\tool_results\union_emb_codebert8_tools.json (365 contracts, 36 features)
+  -> datasets\tool_results\paper_agents_emb_codebert8_tools.json (125 contracts, 36 features)
+PCA on 269 training contracts: 16 components explain 95% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_codebert16_tools.json (269 contracts, 44 features)
+  -> datasets\tool_results\union_emb_codebert16_tools.json (365 contracts, 44 features)
+  -> datasets\tool_results\paper_agents_emb_codebert16_tools.json (125 contracts, 44 features)
+PCA on 269 training contracts: 32 components explain 98% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_codebert32_tools.json (269 contracts, 60 features)
+  -> datasets\tool_results\union_emb_codebert32_tools.json (365 contracts, 60 features)
+  -> datasets\tool_results\paper_agents_emb_codebert32_tools.json (125 contracts, 60 features)
+PCA on 269 training contracts: 64 components explain 99% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_codebert64_tools.json (269 contracts, 92 features)
+  -> datasets\tool_results\union_emb_codebert64_tools.json (365 contracts, 92 features)
+  -> datasets\tool_results\paper_agents_emb_codebert64_tools.json (125 contracts, 92 features)
+=== Mon Dec  7 13:35:47 IST 2026 experiments
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[emb_unixcoder8] 365 contracts x 7 analysers; 15 jobs to run
+  r0f0 done (283s)
+  r0f2 done (289s)
+  r0f1 done (297s)
+  r0f3 done (416s)
+  r1f0 done (431s)
+  r0f4 done (433s)
+  r1f1 done (542s)
+  r1f2 done (566s)
+  r1f3 done (578s)
+  r1f4 done (696s)
+  r2f0 done (715s)
+  r2f1 done (725s)
+  r2f2 done (824s)
+  r2f3 done (830s)
+  r2f4 done (855s)
+[emb_unixcoder8] finished: 15 jobs -> verify\results\exp\emb_unixcoder8
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[emb_unixcoder16] 365 contracts x 7 analysers; 15 jobs to run
+  r0f1 done (249s)
+  r0f0 done (263s)
+  r0f2 done (264s)
+  r0f3 done (385s)
+  r1f0 done (387s)
+  r0f4 done (396s)
+  r1f1 done (551s)
+  r1f2 done (572s)
+  r1f3 done (579s)
+  r1f4 done (727s)
+  r2f0 done (733s)
+  r2f1 done (737s)
+  r2f2 done (849s)
+  r2f4 done (855s)
+  r2f3 done (859s)
+[emb_unixcoder16] finished: 15 jobs -> verify\results\exp\emb_unixcoder16
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[emb_unixcoder32] 365 contracts x 7 analysers; 15 jobs to run
+  r0f2 done (258s)
+  r0f1 done (266s)
+  r0f0 done (269s)
+  r0f3 done (382s)
+  r1f0 done (393s)
+  r0f4 done (402s)
+  r1f1 done (523s)
+  r1f3 done (529s)
+  r1f2 done (540s)
+  r1f4 done (674s)
+  r2f0 done (681s)
+  r2f1 done (723s)
+  r2f3 done (813s)
+  r2f2 done (821s)
+  r2f4 done (850s)
+[emb_unixcoder32] finished: 15 jobs -> verify\results\exp\emb_unixcoder32
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[emb_unixcoder64] 365 contracts x 7 analysers; 15 jobs to run
+  r0f1 done (266s)
+  r0f2 done (269s)
+  r0f0 done (284s)
+  r0f4 done (404s)
+  r0f3 done (409s)
+  r1f0 done (423s)
+  r1f1 done (557s)
+  r1f2 done (559s)
+  r1f3 done (584s)
+  r1f4 done (790s)
+  r2f0 done (815s)
+  r2f1 done (819s)
+  r2f2 done (965s)
+  r2f4 done (977s)
+  r2f3 done (984s)
+[emb_unixcoder64] finished: 15 jobs -> verify\results\exp\emb_unixcoder64
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[emb_codebert8] 365 contracts x 7 analysers; 15 jobs to run
+  r0f2 done (266s)
+  r0f1 done (276s)
+  r0f0 done (288s)
+  r0f3 done (422s)
+  r0f4 done (431s)
+  r1f0 done (434s)
+  r1f1 done (540s)
+  r1f2 done (543s)
+  r1f3 done (549s)
+  r2f0 done (679s)
+  r2f1 done (681s)
+  r1f4 done (683s)
+  r2f2 done (854s)
+  r2f4 done (858s)
+  r2f3 done (864s)
+[emb_codebert8] finished: 15 jobs -> verify\results\exp\emb_codebert8
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[emb_codebert16] 365 contracts x 7 analysers; 15 jobs to run
+  r0f0 done (199s)
+  r0f2 done (199s)
+  r0f1 done (209s)
+  r0f4 done (341s)
+  r0f3 done (368s)
+  r1f0 done (398s)
+  r1f1 done (490s)
+  r1f2 done (528s)
+  r1f3 done (548s)
+  r1f4 done (665s)
+  r2f0 done (724s)
+  r2f1 done (738s)
+  r2f2 done (872s)
+  r2f3 done (917s)
+  r2f4 done (924s)
+[emb_codebert16] finished: 15 jobs -> verify\results\exp\emb_codebert16
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[emb_codebert32] 365 contracts x 7 analysers; 15 jobs to run
+  r0f1 done (212s)
+  r0f0 done (215s)
+  r0f2 done (217s)
+  r0f4 done (378s)
+  r0f3 done (400s)
+  r1f0 done (409s)
+  r1f1 done (524s)
+  r1f3 done (586s)
+  r1f2 done (616s)
+  r1f4 done (698s)
+  r2f0 done (725s)
+  r2f1 done (740s)
+  r2f2 done (843s)
+  r2f3 done (869s)
+  r2f4 done (883s)
+[emb_codebert32] finished: 15 jobs -> verify\results\exp\emb_codebert32
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[emb_codebert64] 365 contracts x 7 analysers; 15 jobs to run
+  r0f0 done (288s)
+  r0f1 done (297s)
+  r0f2 done (305s)
+  r0f3 done (559s)
+  r0f4 done (569s)
+  r1f0 done (570s)
+  r1f2 done (710s)
+  r1f1 done (711s)
+  r1f3 done (716s)
+  r1f4 done (869s)
+  r2f1 done (872s)
+  r2f0 done (888s)
+  r2f3 done (1027s)
+  r2f2 done (1031s)
+  r2f4 done (1039s)
+[emb_codebert64] finished: 15 jobs -> verify\results\exp\emb_codebert64
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[emb_none_all28] 365 contracts x 7 analysers; 15 jobs to run
+  r0f0 done (173s)
+  r0f1 done (177s)
+  r0f2 done (182s)
+  r0f3 done (347s)
+  r0f4 done (366s)
+  r1f0 done (380s)
+  r1f1 done (556s)
+  r1f3 done (567s)
+  r1f2 done (572s)
+  r1f4 done (714s)
+  r2f1 done (723s)
+  r2f0 done (732s)
+  r2f2 done (849s)
+  r2f3 done (860s)
+  r2f4 done (863s)
+[emb_none_all28] finished: 15 jobs -> verify\results\exp\emb_none_all28
+=== Mon Dec  7 15:54:27 IST 2026 done

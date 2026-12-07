@@ -26,14 +26,17 @@ sys.path.insert(0, str(ROOT))
 import numpy as np
 
 TR = ROOT / "datasets" / "tool_results"
+MODELS = {"unixcoder": "microsoft/unixcoder-base", "codebert": "microsoft/codebert-base"}
 CACHE = TR / "embeddings.json"
-MODEL = "microsoft/unixcoder-base"
+MODEL = MODELS["unixcoder"]
 FIT_ON = "agents_live_qwen_tools.json"                      # PCA fitted on these 269 only
 DATASETS = ["agents_live_qwen_tools.json", "union_tools.json", "paper_agents_tools.json"]
 N_BASE = 28
 
 
-def embed_all(sources: list[str]) -> dict[str, list[float]]:
+def embed_all(sources: list[str], model_key: str = "unixcoder") -> dict[str, list[float]]:
+    MODEL = MODELS[model_key]
+    CACHE = TR / ("embeddings.json" if model_key == "unixcoder" else f"embeddings_{model_key}.json")
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     todo = [s for s in dict.fromkeys(sources) if s not in cache]
     if not todo:
@@ -68,9 +71,10 @@ def main():
     utf8_console()
     ap = argparse.ArgumentParser()
     ap.add_argument("--k", type=int, default=16, help="PCA components appended to the features")
+    ap.add_argument("--model", choices=list(MODELS), default="unixcoder")
     args = ap.parse_args()
     data = {d: json.loads((TR / d).read_text(encoding="utf-8")) for d in DATASETS}
-    emb = embed_all([c["source"] for d in data.values() for c in d["contracts"].values()])
+    emb = embed_all([c["source"] for d in data.values() for c in d["contracts"].values()], args.model)
 
     from sklearn.decomposition import PCA
     fit = np.array([emb[c["source"]] for c in data[FIT_ON]["contracts"].values()])
@@ -83,10 +87,11 @@ def main():
         for n, c in d["contracts"].items():
             z = pca.transform(np.array([emb[c["source"]]]))[0]
             out["contracts"][n] = {**c, "features": list(c["features"][:N_BASE]) + [float(a) for a in z]}
-        out["embedding"] = {"model": MODEL, "pca_k": args.k, "pca_fit_on": FIT_ON,
+        out["embedding"] = {"model": MODELS[args.model], "pca_k": args.k, "pca_fit_on": FIT_ON,
                             "feature_index": [N_BASE, N_BASE + args.k],
                             "explained_variance": float(pca.explained_variance_ratio_.sum())}
-        path = TR / name.replace("_tools.json", "_emb_tools.json")
+        tag = "_emb" if (args.model, args.k) == ("unixcoder", 16) else f"_emb_{args.model}{args.k}"
+        path = TR / name.replace("_tools.json", f"{tag}_tools.json")
         path.write_text(json.dumps(out, indent=1), encoding="utf-8")
         print(f"  -> {path.relative_to(ROOT)} ({len(out['contracts'])} contracts, {N_BASE + args.k} features)")
 

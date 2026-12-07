@@ -1,0 +1,646 @@
+=== Sat Dec  5 10:19:13 IST 2026 start
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[main269] 269 contracts x 13 analysers; 25 jobs to run
+  r0f3 done (953s)
+  r0f1 done (957s)
+  r0f2 done (963s)
+  r0f0 done (967s)
+  r1f0 done (971s)
+  r0f4 done (974s)
+  r1f1 done (2132s)
+  r1f2 done (2142s)
+  r1f4 done (2142s)
+  r1f3 done (2148s)
+  r2f1 done (2149s)
+  r2f0 done (2154s)
+  r2f2 done (3750s)
+  r2f4 done (3752s)
+  r2f3 done (3758s)
+  r3f1 done (3762s)
+  r3f0 done (3763s)
+  r3f2 done (3766s)
+  r4f2 done (4710s)
+  r3f3 done (4711s)
+  r4f3 done (4712s)
+  r4f0 done (4714s)
+  r4f1 done (4715s)
+  r3f4 done (4716s)
+  r4f4 done (5133s)
+[main269] finished: 25 jobs -> verify\results\exp\main269
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[main269_emb] 269 contracts x 13 analysers; 25 jobs to run
+  r1f0 done (710s)
+  r0f4 done (730s)
+  r0f0 done (730s)
+  r0f3 done (732s)
+  r0f2 done (741s)
+  r0f1 done (741s)
+=== Mon Dec  7 10:49:58 IST 2026 start
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[main269] 269 contracts x 13 analysers; 0 jobs to run
+[main269] finished: 25 jobs -> verify\results\exp\main269
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[main269_emb] 269 contracts x 13 analysers; 19 jobs to run
+  r2f0 done (624s)
+  r1f3 done (624s)
+  r2f1 done (624s)
+  r1f4 done (625s)
+  r1f2 done (628s)
+  r1f1 done (629s)
+  r3f0 done (1519s)
+  r2f2 done (1520s)
+  r3f1 done (1529s)
+  r3f2 done (1529s)
+  r2f3 done (1531s)
+  r2f4 done (1541s)
+  r4f0 done (2246s)
+  r3f3 done (2259s)
+  r4f2 done (2266s)
+  r4f3 done (2275s)
+  r3f4 done (2275s)
+  r4f1 done (2276s)
+selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[main269] 269 contracts x 13 analysers; 0 jobs to run
+[main269] finished: 25 jobs -> verify\results\exp\main269
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[main269_emb] 269 contracts x 13 analysers; 7 jobs to run
+  r4f3 done (880s)
+  r3f4 done (919s)
+  r4f0 done (926s)
+  r4f2 done (929s)
+  r4f1 done (935s)
+  r3f3 done (941s)
+  r4f4 done (1229s)
+[main269_emb] finished: 25 jobs -> verify\results\exp\main269_emb
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[union] 365 contracts x 7 analysers; 25 jobs to run
+  r0f0 done (718s)
+  r1f0 done (802s)
+  r0f3 done (809s)
+  r0f4 done (823s)
+  r0f2 done (844s)
+  r0f1 done (913s)
+  r1f1 done (1444s)
+  r1f3 done (1486s)
+  r1f2 done (1488s)
+  r2f0 done (1498s)
+  r1f4 done (1504s)
+  r2f1 done (1562s)
+  r2f2 done (1857s)
+  r2f3 done (1928s)
+  r2f4 done (1943s)
+  r3f1 done (1949s)
+  r3f0 done (1956s)
+  r3f2 done (1996s)
+  r3f3 done (2423s)
+  r3f4 done (2445s)
+  r4f0 done (2471s)
+  r4f2 done (2480s)
+  r4f1 done (2483s)
+  r4f3 done (2496s)
+  r4f4 done (2810s)
+[union] finished: 25 jobs -> verify\results\exp\union
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+[union_emb] 365 contracts x 7 analysers; 25 jobs to run
+  r0f1 done (992s)
+  r0f0 done (1016s)
+  r0f3 done (1016s)
+  r0f2 done (1022s)
+  r0f4 done (1022s)
+  r1f0 done (1042s)
+  r1f3 done (1507s)
+  r1f2 done (1531s)
+  r1f1 done (1551s)
+  r2f0 done (1591s)
+  r2f1 done (1622s)
+  r1f4 done (1628s)
+  r2f4 done (2069s)
+  r2f2 done (2093s)
+  r2f3 done (2119s)
+  r3f0 done (2182s)
+  r3f1 done (2187s)
+  r3f2 done (2227s)
+  r3f3 done (2712s)
+  r3f4 done (2712s)
+  r4f0 done (2734s)
+  r4f3 done (2776s)
+  r4f1 done (2777s)
+  r4f2 done (2780s)
+  r4f4 done (3135s)
+[union_emb] finished: 25 jobs -> verify\results\exp\union_emb
+[paper_emb] 269 contracts x 13 analysers; 5 jobs to run
+  seed0 done (562s)
+  seed2 done (574s)
+  seed1 done (578s)
+  seed3 done (588s)
+  seed4 done (591s)
+[paper_emb] finished: 5 jobs -> verify\results\exp\paper_emb
+[paper] 269 contracts x 13 analysers; 5 jobs to run
+  seed2 done (508s)
+  seed4 done (513s)
+  seed1 done (517s)
+  seed0 done (522s)
+  seed3 done (527s)
+[paper] finished: 5 jobs -> verify\results\exp\paper
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[A4_nocost] 269 contracts x 13 analysers; 15 jobs to run
+  r0f2 done (188s)
+  r0f0 done (198s)
+  r0f3 done (201s)
+  r0f1 done (203s)
+  r1f0 done (204s)
+  r0f4 done (205s)
+  r1f1 done (336s)
+  r1f3 done (339s)
+  r1f2 done (341s)
+  r2f1 done (350s)
+  r2f0 done (355s)
+  r1f4 done (360s)
+  r2f2 done (458s)
+  r2f3 done (460s)
+  r2f4 done (466s)
+[A4_nocost] finished: 15 jobs -> verify\results\exp\A4_nocost
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[A5_noslither] 269 contracts x 12 analysers; 15 jobs to run
+  r0f0 done (199s)
+  r0f1 done (209s)
+  r0f2 done (215s)
+  r0f4 done (222s)
+  r1f0 done (228s)
+  r0f3 done (230s)
+  r2f0 done (337s)
+  r1f1 done (348s)
+  r2f1 done (362s)
+  r1f3 done (368s)
+  r1f2 done (369s)
+  r1f4 done (373s)
+  r2f2 done (456s)
+  r2f3 done (468s)
+  r2f4 done (471s)
+[A5_noslither] finished: 15 jobs -> verify\results\exp\A5_noslither
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[A6_gptoss] 269 contracts x 9 analysers; 15 jobs to run
+  r0f0 done (153s)
+  r0f4 done (161s)
+  r0f3 done (164s)
+  r0f1 done (170s)
+  r1f0 done (174s)
+  r0f2 done (180s)
+  r1f1 done (288s)
+  r1f2 done (299s)
+  r1f4 done (309s)
+  r2f1 done (309s)
+  r2f0 done (327s)
+  r1f3 done (328s)
+  r2f2 done (402s)
+  r2f4 done (418s)
+  r2f3 done (426s)
+[A6_gptoss] finished: 15 jobs -> verify\results\exp\A6_gptoss
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[A7_qwen] 269 contracts x 3 analysers; 15 jobs to run
+  r0f0 done (174s)
+  r0f4 done (177s)
+  r1f0 done (190s)
+  r0f2 done (191s)
+  r0f3 done (202s)
+  r0f1 done (204s)
+  r1f2 done (299s)
+  r1f1 done (318s)
+  r2f1 done (340s)
+  r1f4 done (344s)
+  r1f3 done (353s)
+  r2f0 done (356s)
+  r2f2 done (424s)
+  r2f3 done (435s)
+  r2f4 done (449s)
+[A7_qwen] finished: 15 jobs -> verify\results\exp\A7_qwen
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[A9_count] 269 contracts x 13 analysers; 15 jobs to run
+  r0f4 done (147s)
+  r0f2 done (155s)
+  r1f0 done (161s)
+Traceback (most recent call last):
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\experiments.py", line 435, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\experiments.py", line 429, in main
+    tmp.replace(f_)
+    ~~~~~~~~~~~^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\verify\\results\\exp\\A9_count\\picks.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\verify\\results\\exp\\A9_count\\picks.json'
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[A9_coarse] 269 contracts x 13 analysers; 15 jobs to run
+  r0f2 done (172s)
+  r0f0 done (191s)
+  r0f3 done (191s)
+  r0f1 done (191s)
+Traceback (most recent call last):
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\experiments.py", line 435, in <module>
+    raise
+    
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\experiments.py", line 429, in main
+    for attempt in range(30):          # Windows: a reader or OneDrive sync can lock the file briefly
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\verify\\results\\exp\\A9_coarse\\picks.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\verify\\results\\exp\\A9_coarse\\picks.json'
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[hp_lr1e-4] 269 contracts x 13 analysers; 15 jobs to run
+  r0f1 done (161s)
+  r1f0 done (184s)
+  r0f2 done (207s)
+  r0f4 done (213s)
+  r0f3 done (213s)
+  r0f0 done (223s)
+  r1f1 done (334s)
+  r1f2 done (346s)
+  r1f3 done (354s)
+  r1f4 done (372s)
+  r2f0 done (385s)
+  r2f1 done (389s)
+  r2f2 done (452s)
+  r2f3 done (466s)
+  r2f4 done (487s)
+[hp_lr1e-4] finished: 15 jobs -> verify\results\exp\hp_lr1e-4
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[hp_lr1e-3] 269 contracts x 13 analysers; 15 jobs to run
+  r0f4 done (181s)
+  r0f0 done (197s)
+  r1f0 done (203s)
+  r0f3 done (211s)
+  r0f1 done (214s)
+  r0f2 done (214s)
+  r1f2 done (301s)
+  r1f3 done (344s)
+  r2f1 done (348s)
+  r1f1 done (351s)
+  r2f0 done (360s)
+  r1f4 done (364s)
+  r2f2 done (419s)
+  r2f3 done (447s)
+  r2f4 done (454s)
+[hp_lr1e-3] finished: 15 jobs -> verify\results\exp\hp_lr1e-3
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[hp_g0.9] 269 contracts x 13 analysers; 15 jobs to run
+  r0f1 done (167s)
+  r0f0 done (189s)
+  r0f3 done (198s)
+  r0f2 done (211s)
+  r1f0 done (218s)
+  r0f4 done (228s)
+  r1f1 done (343s)
+  r1f3 done (361s)
+  r1f2 done (372s)
+  r1f4 done (382s)
+  r2f1 done (399s)
+  r2f0 done (406s)
+  r2f2 done (465s)
+  r2f3 done (484s)
+  r2f4 done (521s)
+[hp_g0.9] finished: 15 jobs -> verify\results\exp\hp_g0.9
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[hp_g0.99] 269 contracts x 13 analysers; 15 jobs to run
+  r0f1 done (238s)
+  r0f0 done (247s)
+  r0f2 done (255s)
+  r0f3 done (257s)
+  r0f4 done (262s)
+  r1f0 done (266s)
+  r1f1 done (374s)
+  r1f3 done (380s)
+  r1f4 done (384s)
+  r1f2 done (385s)
+  r2f1 done (390s)
+  r2f0 done (390s)
+  r2f2 done (481s)
+  r2f3 done (494s)
+  r2f4 done (496s)
+[hp_g0.99] finished: 15 jobs -> verify\results\exp\hp_g0.99
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[hp_clip0.1] 269 contracts x 13 analysers; 15 jobs to run
+  r0f3 done (200s)
+  r1f0 done (203s)
+  r0f0 done (205s)
+  r0f1 done (215s)
+  r0f2 done (221s)
+  r0f4 done (238s)
+  r1f1 done (339s)
+  r1f4 done (367s)
+  r1f2 done (376s)
+  r1f3 done (376s)
+  r2f1 done (395s)
+  r2f0 done (406s)
+  r2f2 done (483s)
+  r2f3 done (501s)
+  r2f4 done (510s)
+[hp_clip0.1] finished: 15 jobs -> verify\results\exp\hp_clip0.1
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[hp_clip0.3] 269 contracts x 13 analysers; 15 jobs to run
+  r0f0 done (161s)
+  r1f0 done (187s)
+  r0f2 done (189s)
+  r0f4 done (190s)
+  r0f3 done (195s)
+  r0f1 done (202s)
+  r1f1 done (311s)
+  r1f2 done (339s)
+  r2f0 done (354s)
+  r1f3 done (358s)
+  r1f4 done (364s)
+  r2f1 done (383s)
+  r2f2 done (504s)
+  r2f3 done (516s)
+  r2f4 done (523s)
+[hp_clip0.3] finished: 15 jobs -> verify\results\exp\hp_clip0.3
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[cost_w0] 269 contracts x 13 analysers; 15 jobs to run
+  r0f1 done (346s)
+  r0f0 done (355s)
+  r1f0 done (359s)
+  r0f4 done (367s)
+  r0f3 done (371s)
+  r0f2 done (372s)
+  r2f1 done (543s)
+  r1f2 done (544s)
+  r1f3 done (560s)
+  r1f4 done (561s)
+  r2f0 done (564s)
+  r1f1 done (566s)
+  r2f2 done (691s)
+  r2f3 done (698s)
+  r2f4 done (724s)
+[cost_w0] finished: 15 jobs -> verify\results\exp\cost_w0
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[cost_w0.25] 269 contracts x 13 analysers; 15 jobs to run
+  r0f0 done (280s)
+  r0f4 done (287s)
+  r0f3 done (289s)
+  r0f1 done (299s)
+  r1f0 done (303s)
+  r0f2 done (306s)
+  r1f2 done (518s)
+  r1f1 done (531s)
+  r2f1 done (533s)
+  r1f4 done (539s)
+  r1f3 done (540s)
+  r2f0 done (544s)
+  r2f4 done (706s)
+  r2f2 done (710s)
+  r2f3 done (719s)
+[cost_w0.25] finished: 15 jobs -> verify\results\exp\cost_w0.25
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[cost_w0.5] 269 contracts x 13 analysers; 15 jobs to run
+  r0f1 done (235s)
+  r0f2 done (247s)
+  r1f0 done (248s)
+  r0f4 done (255s)
+  r0f0 done (256s)
+  r0f3 done (274s)
+  r1f1 done (467s)
+  r1f2 done (475s)
+  r1f3 done (492s)
+  r1f4 done (494s)
+  r2f0 done (498s)
+  r2f1 done (514s)
+  r2f2 done (636s)
+  r2f3 done (642s)
+  r2f4 done (653s)
+[cost_w0.5] finished: 15 jobs -> verify\results\exp\cost_w0.5
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[cost_w0.75] 269 contracts x 13 analysers; 15 jobs to run
+  r0f1 done (260s)
+  r0f2 done (274s)
+  r0f0 done (276s)
+  r0f3 done (287s)
+  r0f4 done (289s)
+  r1f0 done (293s)
+  r1f1 done (545s)
+  r1f3 done (581s)
+  r1f2 done (588s)
+  r1f4 done (595s)
+  r2f1 done (605s)
+  r2f0 done (608s)
+  r2f2 done (818s)
+  r2f3 done (843s)
+  r2f4 done (846s)
+[cost_w0.75] finished: 15 jobs -> verify\results\exp\cost_w0.75
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[cost_w1] 269 contracts x 13 analysers; 15 jobs to run
+  r0f1 done (278s)
+  r0f2 done (294s)
+  r0f4 done (296s)
+  r0f0 done (296s)
+  r0f3 done (301s)
+  r1f0 done (304s)
+  r1f1 done (458s)
+  r1f4 done (465s)
+  r2f0 done (481s)
+  r1f2 done (488s)
+  r2f1 done (495s)
+  r1f3 done (495s)
+  r2f2 done (612s)
+  r2f3 done (617s)
+  r2f4 done (621s)
+[cost_w1] finished: 15 jobs -> verify\results\exp\cost_w1
+=== Mon Dec  7 16:29:20 IST 2026 done
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[A9_count] 269 contracts x 13 analysers; 12 jobs to run
+  r1f2 done (147s)
+  r0f1 done (152s)
+  r0f3 done (154s)
+  r0f0 done (167s)
+  r1f3 done (169s)
+  r1f1 done (170s)
+  r2f0 done (264s)
+  r2f1 done (283s)
+  r2f4 done (285s)
+  r2f2 done (286s)
+  r1f4 done (287s)
+  r2f3 done (308s)
+[A9_count] finished: 15 jobs -> verify\results\exp\A9_count
+=== Mon Dec  7 16:36:23 IST 2026 A9_count rerun done
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sklearn\model_selection\_split.py:1037: UserWarning: The least populated class in y has only 4 members, which is less than n_splits=5.
+  warnings.warn(
+[A9_coarse] 269 contracts x 13 analysers; 11 jobs to run
+  r1f1 done (172s)
+  r1f0 done (200s)
+  r1f3 done (208s)
+  r1f2 done (208s)
+  r1f4 done (209s)
+  r0f4 done (222s)
+  r2f0 done (320s)
+  r2f1 done (338s)
+  r2f3 done (349s)
+  r2f4 done (349s)
+  r2f2 done (354s)
+[A9_coarse] finished: 15 jobs -> verify\results\exp\A9_coarse
+=== Mon Dec  7 16:43:15 IST 2026 A9_coarse rerun done

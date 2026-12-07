@@ -1,0 +1,32 @@
+{
+ "data": "datasets/tool_results/agents_live_qwen_emb_tools.json",
+ "test_data": null,
+ "tag": "A7_qwen",
+ "features": "compact+emb",
+ "tools": "qwen-only",
+ "cost": "both",
+ "w_time": 0.5,
+ "w_tok": 0.5,
+ "lam": 0.02,
+ "cat_repr": "flags",
+ "methods": "PPO",
+ "folds": 5,
+ "seeds": 3,
+ "steps": 40000,
+ "lr": 0.0003,
+ "gamma": 1.0,
+ "clip": 0.2,
+ "ent": 0.02,
+ "exclude_overlap": false,
+ "tools_used": [
+  "llm_qwen_ba",
+  "llm_qwen_think",
+  "llm_qwen_dasp"
+ ],
+ "n": 269,
+ "cost_refs": {
+  "sec_ref": 4.127620697021484,
+  "tok_ref": 2352.906982421875
+ },
+ "env": "v3-grouped"
+}

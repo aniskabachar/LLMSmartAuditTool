@@ -1,0 +1,192 @@
+{
+ "live": {
+  "score": 0.6263888888888889,
+  "precision": 0.29961089494163423,
+  "recall": 0.8020833333333334,
+  "F1": 0.4362606232294618,
+  "tokens": 1811.8229166666667,
+  "total_tokens": 173935,
+  "analyser_s_mean": 8.663541666666667,
+  "analyser_s_p95": 20.775,
+  "wall_s_mean": 13.138541666666669,
+  "wall_s_p95": 22.625,
+  "failed_calls": 0,
+  "live_minus": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "replay": {
+  "score": 0.6334722222222223,
+  "precision": 0.3046875,
+  "recall": 0.8125,
+  "F1": 0.4431818181818182,
+  "tokens": 1809.7395833333333,
+  "total_tokens": 173735,
+  "analyser_s_mean": 4.262708333333333,
+  "analyser_s_p95": 9.955,
+  "wall_s_mean": null,
+  "wall_s_p95": null,
+  "failed_calls": 0,
+  "live_minus": [
+   -0.007083333333333337,
+   -0.06257291666666666,
+   0.04854166666666667,
+   0.8122
+  ]
+ },
+ "replay of live choices": {
+  "score": 0.6181944444444444,
+  "precision": 0.30278884462151395,
+  "recall": 0.7916666666666666,
+  "F1": 0.43804034582132567,
+  "tokens": 1781.84375,
+  "total_tokens": 171057,
+  "analyser_s_mean": 4.154791666666667,
+  "analyser_s_p95": 9.085,
+  "wall_s_mean": null,
+  "wall_s_p95": null,
+  "failed_calls": 0,
+  "live_minus": [
+   0.008194444444444438,
+   -0.04618055555555556,
+   0.0642361111111111,
+   0.7784
+  ]
+ },
+ "always slither": {
+  "score": 0.5670138888888888,
+  "precision": 0.345,
+  "recall": 0.71875,
+  "F1": 0.46621621621621623,
+  "tokens": 0.0,
+  "total_tokens": 0,
+  "analyser_s_mean": 6.71625,
+  "analyser_s_p95": 8.572500000000002,
+  "wall_s_mean": null,
+  "wall_s_p95": null,
+  "failed_calls": 0,
+  "live_minus": [
+   0.05937499999999998,
+   -0.01777777777777779,
+   0.13847222222222222,
+   0.137
+  ]
+ },
+ "always llm_ba": {
+  "score": 0.6531944444444444,
+  "precision": 0.3598130841121495,
+  "recall": 0.8020833333333334,
+  "F1": 0.4967741935483871,
+  "tokens": 1190.1458333333333,
+  "total_tokens": 114254,
+  "analyser_s_mean": 4.316770833333333,
+  "analyser_s_p95": 11.754999999999999,
+  "wall_s_mean": null,
+  "wall_s_p95": null,
+  "failed_calls": 0,
+  "live_minus": [
+   -0.026805555555555572,
+   -0.07646006944444447,
+   0.023263888888888862,
+   0.282
+  ]
+ },
+ "always llm_ba_med": {
+  "score": 0.6527777777777778,
+  "precision": 0.32,
+  "recall": 0.8333333333333334,
+  "F1": 0.4624277456647399,
+  "tokens": 1790.1979166666667,
+  "total_tokens": 171859,
+  "analyser_s_mean": 4.253333333333333,
+  "analyser_s_p95": 8.79,
+  "wall_s_mean": null,
+  "wall_s_p95": null,
+  "failed_calls": 0,
+  "live_minus": [
+   -0.026388888888888903,
+   -0.07798784722222224,
+   0.02145833333333332,
+   0.2998
+  ]
+ },
+ "always llm_ba_dasp": {
+  "score": 0.6295138888888888,
+  "precision": 0.3275862068965517,
+  "recall": 0.7916666666666666,
+  "F1": 0.4634146341463415,
+  "tokens": 1474.3020833333333,
+  "total_tokens": 141533,
+  "analyser_s_mean": 2.4596875,
+  "analyser_s_p95": 8.2675,
+  "wall_s_mean": null,
+  "wall_s_p95": null,
+  "failed_calls": 0,
+  "live_minus": [
+   -0.0031250000000000075,
+   -0.06229340277777779,
+   0.05875347222222217,
+   0.8958
+  ]
+ },
+ "always llm_qwen_ba": {
+  "score": 0.5761111111111111,
+  "precision": 0.2892561983471074,
+  "recall": 0.7291666666666666,
+  "F1": 0.4142011834319526,
+  "tokens": 1170.2291666666667,
+  "total_tokens": 112342,
+  "analyser_s_mean": 7.364895833333333,
+  "analyser_s_p95": 29.445,
+  "wall_s_mean": null,
+  "wall_s_p95": null,
+  "failed_calls": 0,
+  "live_minus": [
+   0.050277777777777775,
+   -0.026737847222222225,
+   0.1261111111111111,
+   0.2054
+  ]
+ },
+ "always llm_qwen_think": {
+  "score": 0.6042361111111111,
+  "precision": 0.296,
+  "recall": 0.7708333333333334,
+  "F1": 0.4277456647398844,
+  "tokens": 1177.2395833333333,
+  "total_tokens": 113015,
+  "analyser_s_mean": 8.638854166666667,
+  "analyser_s_p95": 36.65,
+  "wall_s_mean": null,
+  "wall_s_p95": null,
+  "failed_calls": 0,
+  "live_minus": [
+   0.02215277777777778,
+   -0.045355902777777776,
+   0.08951388888888889,
+   0.515
+  ]
+ },
+ "always llm_qwen_dasp": {
+  "score": 0.678685515873016,
+  "precision": 0.3416666666666667,
+  "recall": 0.8541666666666666,
+  "F1": 0.4880952380952381,
+  "tokens": 1482.59375,
+  "total_tokens": 142329,
+  "analyser_s_mean": 2.9565625000000004,
+  "analyser_s_p95": 10.1525,
+  "wall_s_mean": null,
+  "wall_s_p95": null,
+  "failed_calls": 0,
+  "live_minus": [
+   -0.052296626984126994,
+   -0.10982911706349208,
+   0.003677455357142815,
+   0.0708
+  ]
+ }
+}
