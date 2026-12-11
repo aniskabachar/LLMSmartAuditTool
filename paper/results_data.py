@@ -145,3 +145,24 @@ def key_numbers():
     k["tok_ratio"] = k["dev_ta"]["tokens"] / k["dev"]["tokens"]
     k["ext_ratio"] = k["ext_ta"]["tokens"] / k["ext"]["tokens"]
     return k
+
+
+def category_counts(tag="main269", method="PPO"):
+    """Per-category TP / FP / FN / TN of one method, summed over contracts and averaged over seeds
+    (each contract is tested once per seed). Returns {category: (tp, fp, fn, tn)} and the number of seeds."""
+    import sys
+    sys.path.insert(0, str(ROOT))
+    from rl_tools.analyze import load_run
+    import rl_tools.run as R
+    meta, picks, tools, items, gids = load_run(tag)
+    cats = list(R.TYPES)
+    C = {c: [0, 0, 0, 0] for c in cats}
+    seeds = len({k.split("f")[0] for k in picks})
+    for v in picks.values():
+        for i, s in zip(v["test_idx"], v["picks"][method]):
+            it = items[i]
+            F = frozenset().union(*[it["found"][j] for j in s]) if s else frozenset()
+            for c in cats:
+                lab, rep = c in it["labels"], c in F
+                C[c][0 if lab and rep else 1 if rep else 2 if lab else 3] += 1
+    return {c: tuple(x / seeds for x in v) for c, v in C.items()}, seeds

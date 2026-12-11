@@ -1270,6 +1270,67 @@
    "safe_flagged": 1.0,
    "safe_categories": 5.2
   },
+  "GPTLens (2 auditors + critic)": {
+   "all": {
+    "precision": 0.46308724832214765,
+    "recall": 0.6,
+    "F1": 0.5227272727272727,
+    "F2": 0.5665024630541872,
+    "FPR": 0.08695652173913043,
+    "FNR": 0.4,
+    "MCC": 0.4592900214120607,
+    "score": 0.5414492753623188,
+    "utility": 0.4460850724637681,
+    "tokens": 4667.913043478261,
+    "latency_s": 6.017826086956522,
+    "tokens_per_TP": 7779.855072463768,
+    "seconds_per_TP": 10.029710144927538,
+    "loc_precision": 0.5026455026455027,
+    "loc_recall": 0.23929471032745592,
+    "loc_F1": 0.3242320819112628,
+    "loc_detect": 0.6333333333333333
+   },
+   "ci": {
+    "precision": [
+     0.39155274945937596,
+     0.5434942455242966
+    ],
+    "recall": [
+     0.5087719298245614,
+     0.6909280303030302
+    ],
+    "F1": [
+     0.44776119402985076,
+     0.6
+    ],
+    "score": [
+     0.45746723129663236,
+     0.6250686549707603
+    ],
+    "tokens": [
+     4244.40494100295,
+     5120.245035501603
+    ],
+    "latency_s": [
+     5.196633928571426,
+     7.001254210220674
+    ],
+    "loc_F1": [
+     0.24738488629125924,
+     0.41497291426426025
+    ]
+   },
+   "seed_sd": {
+    "score": 0.0,
+    "F1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "tokens": 0.0
+   },
+   "n_runs": 1,
+   "safe_flagged": 0.5,
+   "safe_categories": 0.9
+  },
   "base TA mode (n = 3)": {
    "all": {
     "precision": 0.26666666666666666,
@@ -1402,7 +1463,7 @@
    ],
    0.022,
    0.2324083379396968,
-   0.43999999999999995
+   0.46199999999999997
   ],
   "DQN": [
    -0.015568253968253952,
@@ -1462,7 +1523,7 @@
    ],
    0.008,
    0.24306136635662598,
-   0.168
+   0.176
   ],
   "best-fixed": [
    -0.004266666666666668,
@@ -1522,7 +1583,7 @@
    ],
    0.002,
    0.3036576933308547,
-   0.044
+   0.046
   ],
   "always spec_1": [
    0.1787478260869565,
@@ -1654,6 +1715,16 @@
    -0.06722664008354519,
    1.0
   ],
+  "GPTLens (2 auditors + critic)": [
+   0.07266086956521739,
+   [
+    0.005336504424778758,
+    0.14360326901687676
+   ],
+   0.038,
+   0.17812068238970405,
+   0.76
+  ],
   "base TA mode (n = 3)": [
    0.023037681159420304,
    [
@@ -1703,6 +1774,10 @@
      "score": 0.5882051282051282,
      "tokens": 19109.384615384617
     },
+    "GPTLens (2 auditors + critic)": {
+     "score": 0.2717948717948718,
+     "tokens": 6097.461538461538
+    },
     "always llm_ba": {
      "score": 0.5179487179487179,
      "tokens": 1756.1538461538462
@@ -1750,6 +1825,10 @@
      "score": 0.5914379084967321,
      "tokens": 15086.098039215687
     },
+    "GPTLens (2 auditors + critic)": {
+     "score": 0.5758169934640522,
+     "tokens": 4485.71568627451
+    },
     "always llm_ba": {
      "score": 0.6496732026143791,
      "tokens": 1250.5980392156862
@@ -1781,6 +1860,7 @@
     "best-fixed": 0.1,
     "LinUCB": 0.06,
     "base TA mode (n = 3)": 0.0,
+    "GPTLens (2 auditors + critic)": 0.0,
     "always llm_ba": 0.0,
     "always llm_ba_med": 0.1,
     "always llm_qwen_dasp": 0.1,
@@ -1795,6 +1875,7 @@
     "best-fixed": 1.0,
     "LinUCB": 0.92,
     "base TA mode (n = 3)": 0.9,
+    "GPTLens (2 auditors + critic)": 0.9,
     "always llm_ba": 1.0,
     "always llm_ba_med": 1.0,
     "always llm_qwen_dasp": 0.9,
@@ -1809,6 +1890,7 @@
     "best-fixed": 0.9,
     "LinUCB": 0.7,
     "base TA mode (n = 3)": 0.8,
+    "GPTLens (2 auditors + critic)": 0.8,
     "always llm_ba": 0.9,
     "always llm_ba_med": 0.9,
     "always llm_qwen_dasp": 0.9,
@@ -1823,6 +1905,7 @@
     "best-fixed": 0.6923076923076923,
     "LinUCB": 0.7384615384615385,
     "base TA mode (n = 3)": 0.7692307692307693,
+    "GPTLens (2 auditors + critic)": 0.3076923076923077,
     "always llm_ba": 0.6153846153846154,
     "always llm_ba_med": 0.6923076923076923,
     "always llm_qwen_dasp": 0.6923076923076923,
@@ -1837,6 +1920,7 @@
     "best-fixed": 0.45454545454545453,
     "LinUCB": 0.43636363636363634,
     "base TA mode (n = 3)": 0.5454545454545454,
+    "GPTLens (2 auditors + critic)": 0.36363636363636365,
     "always llm_ba": 0.2727272727272727,
     "always llm_ba_med": 0.45454545454545453,
     "always llm_qwen_dasp": 0.6363636363636364,
@@ -1851,6 +1935,7 @@
     "best-fixed": 1.0,
     "LinUCB": 0.96,
     "base TA mode (n = 3)": 1.0,
+    "GPTLens (2 auditors + critic)": 1.0,
     "always llm_ba": 1.0,
     "always llm_ba_med": 1.0,
     "always llm_qwen_dasp": 1.0,
@@ -1865,6 +1950,7 @@
     "best-fixed": 0.8,
     "LinUCB": 0.8,
     "base TA mode (n = 3)": 0.9,
+    "GPTLens (2 auditors + critic)": 0.3,
     "always llm_ba": 0.9,
     "always llm_ba_med": 0.8,
     "always llm_qwen_dasp": 0.4,
@@ -1879,6 +1965,7 @@
     "best-fixed": 1.0,
     "LinUCB": 1.0,
     "base TA mode (n = 3)": 1.0,
+    "GPTLens (2 auditors + critic)": 0.8,
     "always llm_ba": 1.0,
     "always llm_ba_med": 1.0,
     "always llm_qwen_dasp": 1.0,
@@ -1893,6 +1980,7 @@
     "best-fixed": 1.0,
     "LinUCB": 0.86,
     "base TA mode (n = 3)": 1.0,
+    "GPTLens (2 auditors + critic)": 0.9,
     "always llm_ba": 1.0,
     "always llm_ba_med": 1.0,
     "always llm_qwen_dasp": 1.0,
@@ -1907,6 +1995,7 @@
     "best-fixed": 0.7,
     "LinUCB": 0.56,
     "base TA mode (n = 3)": 0.8,
+    "GPTLens (2 auditors + critic)": 0.8,
     "always llm_ba": 0.7,
     "always llm_ba_med": 0.7,
     "always llm_qwen_dasp": 0.8,
@@ -1921,6 +2010,7 @@
     "best-fixed": 0.6363636363636364,
     "LinUCB": 0.8,
     "base TA mode (n = 3)": 0.7272727272727273,
+    "GPTLens (2 auditors + critic)": 0.5454545454545454,
     "always llm_ba": 0.8181818181818182,
     "always llm_ba_med": 0.6363636363636364,
     "always llm_qwen_dasp": 0.8181818181818182,

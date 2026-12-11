@@ -4493,6 +4493,1356 @@
    "seconds": 1.83,
    "provider": "groq",
    "at": "2026-11-26T12:48:06+00:00"
+  },
+  "indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 842,
+   "completion_tokens": 217,
+   "seconds": 13.56,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:49+00:00"
+  },
+  "indep__dapp__openzeppelin_Basic_Attention_Token__BAToken": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"function createTokens\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The line `totalSupply += tokens;` updates totalSupply without using SafeMath's safeAdd, allowing a potential overflow if token caps are miscalculated or manipulated.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 895,
+   "completion_tokens": 246,
+   "seconds": 13.59,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:49+00:00"
+  },
+  "indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"denial_of_service\",\n      \"location\": \"notifyRewardAmounts() loop over stakingTokens\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The function iterates over the dynamic array stakingTokens without any gas limit checks. If many staking tokens are deployed, the loop may exceed block gas limit, causing the function to become uncallable and effectively locking reward distribution.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1203,
+   "completion_tokens": 301,
+   "seconds": 13.83,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"access_control\",\n      \"location\": \"executeCalls, transferEther, plunder, destroy\",\n      \"severity\": \"critical\",\n      \"explanation\": \"All external functions are public and have no restriction, allowing any address to execute arbitrary calls, withdraw all tokens/Ether, or selfdestruct the contract.\"\n    },\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"executeCalls -> _executeCall\",\n      \"severity\": \"high\",\n      \"explanation\": \"executeCalls performs low\u2011level calls to external contracts without a reentrancy guard; a malicious callee could re\u2011enter the contract (e.g., call plunder) before the loop finishes, potentially causing double withdrawals.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1062,
+   "completion_tokens": 458,
+   "seconds": 14.04,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__Trail_of_Bits_OriginDollar__AaveStrategy": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1203,
+   "completion_tokens": 340,
+   "seconds": 14.19,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__SlowMist_Booster_Protocol_\u667a\u80fd\u5b89\u5168\u5ba1\u8ba1\u62a5\u544a__BuybackBooToken": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"front_running\",\n      \"location\": \"buyback function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract calls router.getAmountsOut to estimate output but then executes swapExactTokensForTokens with a minimum amount of 0. An attacker can front\u2011run the transaction and manipulate the pool price between the two calls, causing the contract to receive far fewer BOO tokens than expected.\"\n    },\n    {\n      \"type\": \"other\",\n      \"location\": \"buyback function return value\",\n      \"severity\": \"low\",\n      \"explanation\": \"The function declares a return variable `value` but never assigns to it, always returning the default 0. This may lead to incorrect expectations for callers.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 942,
+   "completion_tokens": 516,
+   "seconds": 14.19,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__Coinbae_Pud_Fi_Strategy_Bacdai__strategy_basis_farm_base": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"harvest()\",\n      \"severity\": \"high\",\n      \"explanation\": \"harvest() makes external calls (claimReward, token transfers, Uniswap swaps, addLiquidity) before any state changes or reentrancy guard. A malicious token contract or router could re-enter the contract and manipulate balances.\"\n    },\n    {\n      \"type\": \"other\",\n      \"location\": \"harvest() token1 transfer\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract uses IERC20(token1).transfer(...) instead of safeTransfer. If token1 is a non\u2011standard ERC20 that returns false on failure, the transfer will not revert, potentially causing loss of funds or a denial\u2011of\u2011service when the subsequent logic expects the transfer to succeed.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1186,
+   "completion_tokens": 507,
+   "seconds": 14.2,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"convertFundsFromInput\",\n      \"severity\": \"high\",\n      \"explanation\": \"The function pulls funds from the user, then calls an external Uniswap contract before pushing the output tokens back. A malicious token or Uniswap pair could re-enter this function (or another function) and manipulate internal balances, leading to potential loss of funds.\"\n    },\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"convertFundsFromOutput\",\n      \"severity\": \"high\",\n      \"explanation\": \"Similar pattern: funds are pulled, then an external Uniswap call is made, and finally refunds and output tokens are pushed. Re\u2011entrancy via a malicious token or Uniswap pair could cause incorrect refunds or double\u2011spending.\"\n    },\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"joinPoolFromInput\",\n      \"severity\": \"medium\",\n      \"explanation\": \"Funds are pulled, then an external liquidity pool call is made, and finally pool tokens are pushed to the user. A malicious pool contract could re\u2011enter and affect balances before the final push.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1364,
+   "completion_tokens": 515,
+   "seconds": 14.22,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__QuillAudits_Bond_Appetit_Bond_Appetit__Investment": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"front_running\",\n      \"location\": \"invest / investETH functions\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract calculates the reward based on the current on\u2011chain price obtained from Uniswap via _amountOut. An attacker can front\u2011run the transaction by altering the Uniswap pool state (e.g., swapping large amounts) just before the victim's invest call, causing the reward calculation to be based on a manipulated price and leading to unfair token distribution.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1562,
+   "completion_tokens": 371,
+   "seconds": 14.32,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__Hacken_Arkania_Protocol__AniaStake": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"unstakeTokens\",\n      \"severity\": \"high\",\n      \"explanation\": \"The contract transfers tokens to the user before updating the user's stake and totalStaked variables. A malicious token contract could re-enter unstakeTokens and manipulate balances.\"\n    },\n    {\n      \"type\": \"other\",\n      \"location\": \"stakes mapping and index 0 handling\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract uses a default index value of 0 for unstaked addresses, but also stores a dummy staker at index 0. This allows an attacker to call stakeTokens with index 0 and receive rewards calculated on an uninitialized Stake, leading to incorrect reward calculations and potential fund misallocation.\"\n    }\n  ],\n  \"confidence\": 0.87\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1248,
+   "completion_tokens": 406,
+   "seconds": 14.27,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"unchecked_low_level_calls\",\n      \"location\": \"sweep function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The call to IERC20(_token).transfer(...) does not check the returned boolean value. If the token contract returns false instead of reverting, the sweep will appear successful while the tokens remain in the contract, leading to potential loss of funds.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 719,
+   "completion_tokens": 268,
+   "seconds": 0.78,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"permit function (nonces[owner]++)\",\n      \"severity\": \"low\",\n      \"explanation\": \"In Solidity 0.6 arithmetic is unchecked, so the increment of nonces[owner] can overflow after 2^256-1 uses, causing the nonce to wrap to 0 and potentially replay old permits.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 666,
+   "completion_tokens": 281,
+   "seconds": 0.83,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:50+00:00"
+  },
+  "indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1019,
+   "completion_tokens": 196,
+   "seconds": 0.75,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"access_control\",\n      \"location\": \"swap function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The swap function allows any external address (except LENDING_POOL, synthetix, and snx) to be called with arbitrary calldata after approving the token amount. A malicious exchange could execute re\u2011entrancy or malicious logic, causing loss of funds or unexpected behavior.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1292,
+   "completion_tokens": 371,
+   "seconds": 1.15,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"uninitialized_storage\",\n      \"location\": \"constructor function GNTAllocation\",\n      \"severity\": \"high\",\n      \"explanation\": \"The function named GNTAllocation is declared as internal and is never executed as a constructor, leaving the state variables gnt, unlockedAt and allocations uninitialized. Calls to unlock will operate with a zero address for gnt and empty allocations, causing unexpected behavior or loss of funds.\"\n    },\n    {\n      \"type\": \"access_control\",\n      \"location\": \"unlock()\",\n      \"severity\": \"medium\",\n      \"explanation\": \"Anyone can call unlock() after the unlock time. If the constructor was never run, allocations mapping is empty, but if it were populated an attacker could trigger the function for any address that has a non\u2011zero allocation without additional checks.\"\n    },\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"unlock()\",\n      \"severity\": \"low\",\n      \"explanation\": \"The function relies on now (block timestamp) to enforce a lock period, which can be manipulated by miners within a reasonable range.\"\n    },\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"unlock() - calculation of toTransfer\",\n      \"severity\": \"low\",\n      \"explanation\": \"The multiplication tokensCreated * allocation is performed without overflow checks. If tokensCreated or allocation were large enough, the product could overflow uint256, resulting in an incorrect transfer amount.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 771,
+   "completion_tokens": 481,
+   "seconds": 1.22,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__consensys_0x_v3_Staking__MixinScheduler": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"function _goToNextEpoch()\",\n      \"severity\": \"low\",\n      \"explanation\": \"The function relies on block.timestamp to determine epoch boundaries. Miners can manipulate timestamps within a reasonable range, potentially allowing them to accelerate or delay epoch transitions.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 656,
+   "completion_tokens": 256,
+   "seconds": 0.92,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__PeckShield_DSG__Random": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"bad_randomness\",\n      \"location\": \"Random.computerSeed\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The seed is derived solely from publicly accessible blockchain variables (timestamp, difficulty, coinbase, gaslimit, block number, msg.sender) which can be manipulated or predicted by miners, making the randomness insecure.\"\n    },\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"Random.computerSeed\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The function uses block.timestamp as a major entropy source; miners can influence timestamp within allowed bounds, leading to potential manipulation of the computed seed.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 458,
+   "completion_tokens": 272,
+   "seconds": 0.93,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.95\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 900,
+   "completion_tokens": 367,
+   "seconds": 1.22,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__PeckShield_Pandora__Random": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"bad_randomness\",\n      \"location\": \"Random.computerSeed\",\n      \"severity\": \"high\",\n      \"explanation\": \"The seed is derived from predictable on-chain variables (block.timestamp, block.gaslimit, block.number, block.coinbase, tx.origin, blockhash of current block) which can be manipulated by miners or the caller, making the randomness insecure.\"\n    },\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"Random.computerSeed\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The function uses block.timestamp as part of the randomness, allowing miners to influence the outcome by adjusting the timestamp within allowed bounds.\"\n    },\n    {\n      \"type\": \"tx_origin\",\n      \"location\": \"Random.computerSeed\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The seed incorporates tx.origin, which can be spoofed through contract calls and may lead to unintended behavior or manipulation.\"\n    },\n    {\n      \"type\": \"front_running\",\n      \"location\": \"Random.computerSeed\",\n      \"severity\": \"medium\",\n      \"explanation\": \"Since the randomness is fully deterministic and based on publicly visible blockchain state, an attacker can predict the output and front\u2011run transactions that depend on it.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 721,
+   "completion_tokens": 392,
+   "seconds": 1.27,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"donate function\",\n      \"severity\": \"high\",\n      \"explanation\": \"The contract forwards Ether to the treasury using a low\u2011level call before updating internal state (record, totalEther, totalAtom). A malicious treasury contract could re\u2011enter donate and cause double accounting or drain funds.\"\n    },\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"donate function (atoms calculation)\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The multiplication `msg.value * atomRate` is performed without overflow checks. With pragma ^0.4.7 the compiler does not include built\u2011in overflow protection, so large inputs can wrap and corrupt accounting.\"\n    }\n  ],\n  \"confidence\": 0.9\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 847,
+   "completion_tokens": 348,
+   "seconds": 1.12,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"transfer() and transferFrom() balance addition\",\n      \"severity\": \"high\",\n      \"explanation\": \"The contract adds _value to balances[_to] without using SafeMath or overflow checks, allowing uint256 overflow which can create tokens out of thin air.\"\n    },\n    {\n      \"type\": \"access_control\",\n      \"location\": \"modifier onlyOwner\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The onlyOwner modifier uses `if (msg.sender != owner) return;` which silently returns instead of reverting, potentially causing functions to exit without signaling failure and allowing callers to assume success.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1316,
+   "completion_tokens": 507,
+   "seconds": 1.31,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"access_control\",\n      \"location\": \"wrapETH and unwrapETH functions (ERC20 allowance handling)\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract uses safeIncreaseAllowance to grant the Curve pool and wrappedStETH contracts allowance without first setting allowance to zero. This can lead to the classic ERC20 allowance race condition where a malicious token contract or spender can front\u2011run the transaction and spend the previous allowance before the increase takes effect, potentially causing loss of funds.\"\n    }\n  ],\n  \"confidence\": 0.87\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1531,
+   "completion_tokens": 462,
+   "seconds": 1.23,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:51+00:00"
+  },
+  "indep__dapp__Trail_of_Bits_Primitive__Transfers": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 398,
+   "completion_tokens": 93,
+   "seconds": 0.6,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:52+00:00"
+  },
+  "indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 394,
+   "completion_tokens": 153,
+   "seconds": 0.56,
+   "provider": "groq",
+   "at": "2026-12-10T06:51:52+00:00"
+  },
+  "indep__dapp__Trail_of_Bits_golem__ERC20": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 387,
+   "completion_tokens": 73,
+   "seconds": 0.39,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:50+00:00"
+  },
+  "indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 914,
+   "completion_tokens": 274,
+   "seconds": 0.81,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:50+00:00"
+  },
+  "indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1225,
+   "completion_tokens": 177,
+   "seconds": 0.87,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:51+00:00"
+  },
+  "indep__dapp__Hacken_Kingdom_Raids__Hero": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 963,
+   "completion_tokens": 173,
+   "seconds": 0.83,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:51+00:00"
+  },
+  "indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"front_running\",\n      \"location\": \"approve function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The approve function allows changing an allowance directly without first setting it to zero, enabling the classic ERC20 allowance race condition where a spender can front\u2011run an approval transaction to spend both the old and new allowance.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1087,
+   "completion_tokens": 247,
+   "seconds": 0.94,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:51+00:00"
+  },
+  "indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 929,
+   "completion_tokens": 175,
+   "seconds": 1.06,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:51+00:00"
+  },
+  "indep__dapp__Hacken_Retreeb__StakingPlatform": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"withdraw(), startStaking(), _percentageTimeRemaining()\",\n      \"severity\": \"low\",\n      \"explanation\": \"The contract relies on block.timestamp for lockup enforcement and reward calculation. Miners can manipulate timestamps within a few seconds, potentially allowing users to withdraw slightly earlier or affect reward amounts.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1504,
+   "completion_tokens": 355,
+   "seconds": 1.09,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:51+00:00"
+  },
+  "indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1038,
+   "completion_tokens": 219,
+   "seconds": 0.9,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:51+00:00"
+  },
+  "indep__dapp__Runtime_V\u0435rification_GnosisSafe__OwnerManager": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"addOwnerWithThreshold / removeOwner\",\n      \"severity\": \"low\",\n      \"explanation\": \"ownerCount is incremented/decremented without overflow checks. In Solidity 0.5.0 arithmetic is unchecked, so a malicious call with a huge number of owners could cause overflow and corrupt ownerCount, potentially breaking threshold logic.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1215,
+   "completion_tokens": 324,
+   "seconds": 1.29,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:51+00:00"
+  },
+  "indep__dapp__consensys_PoolTogether_Pods__TokenDrop": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"access_control\",\n      \"location\": \"initialize function\",\n      \"severity\": \"high\",\n      \"explanation\": \"The contract uses OpenZeppelin Initializable but does not protect the initialize function with the initializer modifier, allowing anyone to call initialize multiple times and reset critical state variables (measure, asset, factory).\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1130,
+   "completion_tokens": 379,
+   "seconds": 1.03,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:52+00:00"
+  },
+  "indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"createNewAtomicSwapContract\",\n      \"severity\": \"high\",\n      \"explanation\": \"The function makes an external call to oracleAddress.call before updating any contract state. A malicious oracle could re-enter createNewAtomicSwapContract and cause multiple contract creations or drain funds.\"\n    },\n    {\n      \"type\": \"unchecked_low_level_calls\",\n      \"location\": \"createNewAtomicSwapContract (oracleAddress.call)\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The low\u2011level call to oracleAddress does not check the returned success flag, so failures are silently ignored and could lead to lost ether or unexpected behavior.\"\n    }\n  ],\n  \"confidence\": 0.93\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1383,
+   "completion_tokens": 449,
+   "seconds": 1.22,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:52+00:00"
+  },
+  "indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"access_control\",\n      \"location\": \"unlock() function / _transfer lock check\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract defines its own private _owner variable separate from the Ownable.owner used by the onlyOwner modifier. After transferOwnership, onlyOwner will refer to the new owner, but the lock check in _transfer compares the sender to the stale _owner variable. This makes the token permanently locked for everyone except the original deployer, and prevents the new owner from unlocking, constituting an access\u2011control logic flaw.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 483,
+   "completion_tokens": 522,
+   "seconds": 1.39,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:52+00:00"
+  },
+  "indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"access_control\",\n      \"location\": \"modifier unlocked()\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract defines its own `owner` variable that shadows the `owner` from OpenZeppelin's `Ownable`. The `onlyOwner` modifier checks `Ownable.owner`, while `unlocked` checks the shadowed `owner`. If ownership is transferred via `Ownable.transferOwnership`, `unlocked` will still treat the original deployer as privileged, allowing the former owner to bypass the lockup even after losing official ownership.\"\n    },\n    {\n      \"type\": \"other\",\n      \"location\": \"function transfer(address _to, uint256 _value) and function transferFrom(address _from, address _to, uint256 _value)\",\n      \"severity\": \"high\",\n      \"explanation\": \"Both functions declare a `returns(bool)` but do not return any value after calling `super.transfer` / `super.transferFrom`. In Solidity 0.4.x this results in the default return value (false) being returned, causing all token transfers to appear to fail and breaking ERC20 compliance.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 623,
+   "completion_tokens": 560,
+   "seconds": 1.45,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:52+00:00"
+  },
+  "indep__dapp__PeckShield_AaveV3__UserConfiguration": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1295,
+   "completion_tokens": 99,
+   "seconds": 0.63,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:52+00:00"
+  },
+  "indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"other\",\n      \"location\": \"removeAdmin function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The while loop accesses admins[i] before checking that i is within bounds. If the address is not found, the condition `while(admins[i] != _adminAddress)` will read out of bounds when i equals admins.length, causing a revert and potentially a denial\u2011of\u2011service.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 619,
+   "completion_tokens": 277,
+   "seconds": 0.96,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:52+00:00"
+  },
+  "indep__dapp__Hacken_Mate__UniswapHandler": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"_swap function deadline\",\n      \"severity\": \"low\",\n      \"explanation\": \"Uses block.timestamp + 120 as deadline for swap, which can be manipulated by miners to affect transaction ordering or cause deadline failures.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 764,
+   "completion_tokens": 252,
+   "seconds": 0.87,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:52+00:00"
+  },
+  "indep__dapp__consensys_DeFi_Saver__CompHelper": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 552,
+   "completion_tokens": 201,
+   "seconds": 0.83,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:52+00:00"
+  },
+  "indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 941,
+   "completion_tokens": 156,
+   "seconds": 0.54,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:52+00:00"
+  },
+  "indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"processPurchase\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The function mints tokens (external call) before forwarding funds, allowing a malicious token contract to re-enter buyTokens and potentially manipulate state such as bucketAmount.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 621,
+   "completion_tokens": 305,
+   "seconds": 0.97,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:53+00:00"
+  },
+  "indep__dapp__openzeppelin_Endaoment__Fund": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"finalizeGrant function\",\n      \"severity\": \"high\",\n      \"explanation\": \"The function transfers ERC20 tokens to external addresses (admin and grant.recipient) before updating the grant's complete flag. A malicious ERC20 token contract could re-enter finalizeGrant (or another function) and cause the same grant to be processed multiple times, leading to double-spending of funds.\"\n    }\n  ],\n  \"confidence\": 0.9\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 843,
+   "completion_tokens": 417,
+   "seconds": 1.26,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:53+00:00"
+  },
+  "indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1505,
+   "completion_tokens": 297,
+   "seconds": 0.87,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:53+00:00"
+  },
+  "indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"unchecked_low_level_calls\",\n      \"location\": \"_handleInitiateDeposit\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract calls l1ERC20.transferFrom(...) and l1ERC20.transfer(...) without checking the returned boolean value. If the ERC20 token returns false instead of reverting, the contract will assume the transfer succeeded, leading to potential loss of funds or inconsistent state.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 592,
+   "completion_tokens": 362,
+   "seconds": 1.21,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:53+00:00"
+  },
+  "indep__dapp__consensys_Rocketpool__RocketTokenRETH": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"other\",\n      \"location\": \"mint / burn functions (price calculation)\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The token minting and burning amounts are calculated using on\u2011chain balances (total ETH balance and rETH supply) that can be altered by preceding deposits or withdrawals in the same block. An attacker can front\u2011run a mint or burn transaction by depositing or withdrawing ETH to manipulate the exchange rate, causing users to receive fewer tokens or less ETH than expected.\"\n    }\n  ],\n  \"confidence\": 0.87\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1235,
+   "completion_tokens": 563,
+   "seconds": 1.58,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:53+00:00"
+  },
+  "indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 763,
+   "completion_tokens": 234,
+   "seconds": 0.7,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:53+00:00"
+  },
+  "indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 625,
+   "completion_tokens": 155,
+   "seconds": 1.18,
+   "provider": "groq",
+   "at": "2026-12-10T06:52:53+00:00"
+  },
+  "indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"sendTokens()\",\n      \"severity\": \"low\",\n      \"explanation\": \"The function relies on block.timestamp to enforce a monthly transfer schedule. Miners can manipulate the timestamp within a small range, potentially allowing early or delayed execution of token distribution.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1334,
+   "completion_tokens": 349,
+   "seconds": 0.99,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:52+00:00"
+  },
+  "indep__dapp__openzeppelin_Notional__EscrowStorage": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1074,
+   "completion_tokens": 194,
+   "seconds": 0.95,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:52+00:00"
+  },
+  "indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1774,
+   "completion_tokens": 273,
+   "seconds": 0.88,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:53+00:00"
+  },
+  "indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"supplyTokenTo\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The function mints shares to the recipient before calling external contracts (token.safeTransferFrom and vault.deposit). A malicious ERC20 token or a malicious Yearn vault could re-enter the contract and call supplyTokenTo again, resulting in double minting of shares.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1642,
+   "completion_tokens": 489,
+   "seconds": 1.34,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:53+00:00"
+  },
+  "indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1663,
+   "completion_tokens": 384,
+   "seconds": 1.4,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:53+00:00"
+  },
+  "indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"emitRLC(uint amount)\",\n      \"severity\": \"high\",\n      \"explanation\": \"State variables rlc_bounty, rlc_team, rlc_reserve and RLCEmitted are updated with plain '+=' operations without SafeMath checks. Large 'amount' values could cause these counters to overflow, corrupt accounting and allow token supply manipulation.\"\n    },\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"bonus(uint amount)\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The calculation 'amount + amount/5' (or '/10') is performed without SafeMath, so a sufficiently large 'amount' could overflow, resulting in an incorrect (lower) token bonus.\"\n    },\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"receiveETH(address beneficiary)\",\n      \"severity\": \"low\",\n      \"explanation\": \"The contract calls external token contract via transferRLC before updating the Backer struct and internal counters. If the token contract is malicious and re-enters, it could cause inconsistent state updates.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 2070,
+   "completion_tokens": 617,
+   "seconds": 1.87,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:53+00:00"
+  },
+  "indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"burn function\",\n      \"severity\": \"high\",\n      \"explanation\": \"balances[msg.sender] -= _value is performed without SafeMath, allowing underflow if _value > balance, which would wrap to a large number and corrupt token balances.\"\n    },\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"buyBBITokens function (totalUsed and etherRaised updates)\",\n      \"severity\": \"high\",\n      \"explanation\": \"totalUsed += tokens and etherRaised += _value are done without SafeMath, enabling overflow if the sums exceed uint256 limits, potentially resetting counters and allowing excess token minting or ether accounting.\"\n    },\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"transfer and transferFrom functions condition checks\",\n      \"severity\": \"medium\",\n      \"explanation\": \"SafeMath.add(balances[msg.sender], _value) is used in a comparison but the addition itself can overflow before the comparison, leading to incorrect allowance checks and possible unauthorized transfers.\"\n    },\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"transfer, transferFrom, buyBBITokens, fallback function\",\n      \"severity\": \"low\",\n      \"explanation\": \"The contract relies on now (block timestamp) for ICO period enforcement; miners can manipulate timestamps within a reasonable range to affect token transfer restrictions.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1753,
+   "completion_tokens": 686,
+   "seconds": 1.76,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:53+00:00"
+  },
+  "indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1490,
+   "completion_tokens": 378,
+   "seconds": 1.25,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:53+00:00"
+  },
+  "indep__dapp__Hacken_Tenderize__Livepeer": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"_withdraw\",\n      \"severity\": \"high\",\n      \"explanation\": \"The function calls external contract livepeer.withdrawStake before transferring the ERC20 token to the user. If livepeer is malicious it could re-enter back into this contract (e.g., via a callback that triggers another withdraw) and manipulate withdrawalLocks, leading to double withdrawal.\"\n    },\n    {\n      \"type\": \"uninitialized_storage\",\n      \"location\": \"withdrawLocks variable\",\n      \"severity\": \"critical\",\n      \"explanation\": \"withdrawLocks is declared but never initialized (no assignment to a concrete WithdrawalLocks.Locks struct). Calls to withdrawLocks.unlock and withdrawLocks.withdraw operate on an empty storage struct, which can cause unexpected behavior or allow an attacker to manipulate lock IDs and withdraw arbitrary funds.\"\n    },\n    {\n      \"type\": \"other\",\n      \"location\": \"ethFees_threshold definition\",\n      \"severity\": \"low\",\n      \"explanation\": \"The threshold is set to 1**17 which evaluates to 1, not the intended 1e17. This causes the contract to attempt fee conversion on any non\u2011zero fee, potentially leading to unnecessary external calls and increased gas costs.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1284,
+   "completion_tokens": 543,
+   "seconds": 1.55,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:54+00:00"
+  },
+  "indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1037,
+   "completion_tokens": 110,
+   "seconds": 0.63,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:54+00:00"
+  },
+  "indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"denial_of_service\",\n      \"location\": \"withdrawETH function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"Uses address.transfer to send ETH to the caller, which forwards only 2300 gas and reverts if the recipient is a contract requiring more gas, potentially locking user funds.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1407,
+   "completion_tokens": 610,
+   "seconds": 2.25,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:54+00:00"
+  },
+  "indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 512,
+   "completion_tokens": 306,
+   "seconds": 2.13,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:54+00:00"
+  },
+  "indep__dapp__openzeppelin_Fei_Protocol__Pool": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1583,
+   "completion_tokens": 355,
+   "seconds": 1.03,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:55+00:00"
+  },
+  "indep__dapp__Hacken_StudentCoin__STCERC20": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"denial_of_service\",\n      \"location\": \"batchTransfer function\",\n      \"severity\": \"low\",\n      \"explanation\": \"The batchTransfer function loops over unbounded arrays and can run out of gas for large inputs, causing a denial of service for that transaction.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 445,
+   "completion_tokens": 232,
+   "seconds": 0.92,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:55+00:00"
+  },
+  "indep__dapp__Trail_of_Bits_ampleforth__MarketOracle": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"other\",\n      \"location\": \"function getPriceAnd24HourVolume - division by volumeSum\",\n      \"severity\": \"high\",\n      \"explanation\": \"If all whitelisted sources are stale or report zero volume, volumeSum remains zero and the contract performs volumeWeightedSum.div(volumeSum), causing a division\u2011by\u2011zero revert and potentially a denial\u2011of\u2011service.\"\n    }\n  ],\n  \"confidence\": 0.9\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 886,
+   "completion_tokens": 319,
+   "seconds": 1.1,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:55+00:00"
+  },
+  "indep__dapp__QuillAudits_Lido_WstETH__WstETH": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"unchecked_low_level_calls\",\n      \"location\": \"wrap(uint256 _stETHAmount)\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract calls stETH.transferFrom without checking the returned boolean. If the external token returns false instead of reverting, the function will have already minted wstETH, resulting in minted tokens without the required underlying stETH.\"\n    },\n    {\n      \"type\": \"unchecked_low_level_calls\",\n      \"location\": \"unwrap(uint256 _wstETHAmount)\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract calls stETH.transfer without checking the returned boolean. If the external token returns false, the wstETH are burned but the user does not receive the corresponding stETH, causing loss of value.\"\n    }\n  ],\n  \"confidence\": 0.93\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 768,
+   "completion_tokens": 654,
+   "seconds": 1.89,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:56+00:00"
+  },
+  "indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"denial_of_service\",\n      \"location\": \"reduceWeight function - ETH transfer\",\n      \"severity\": \"low\",\n      \"explanation\": \"The function uses `msg.sender.transfer(balance)` to send ETH, which forwards only 2300 gas. If the recipient is a contract with a fallback/receive function requiring more gas, the transfer will revert and block the weight reduction, causing a potential denial of service.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1036,
+   "completion_tokens": 431,
+   "seconds": 1.38,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:56+00:00"
+  },
+  "indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"access_control\",\n      \"location\": \"modifier restricted()\",\n      \"severity\": \"low\",\n      \"explanation\": \"The restricted modifier uses an if statement without a revert, so calls from non\u2011owner addresses simply do nothing instead of reverting. This can lead to unexpected silent failures and makes it easy to mistake a successful call for a successful state change.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 403,
+   "completion_tokens": 279,
+   "seconds": 0.95,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:57+00:00"
+  },
+  "indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"constructor TokenERC20\",\n      \"severity\": \"high\",\n      \"explanation\": \"totalSupply = initialSupply * 10 ** uint256(decimals) can overflow for large initialSupply because Solidity 0.4.16 does not have built\u2011in overflow checks and SafeMath is not used.\"\n    },\n    {\n      \"type\": \"access_control\",\n      \"location\": \"function approve\",\n      \"severity\": \"medium\",\n      \"explanation\": \"Standard ERC20 approve race condition: allowance can be changed by a spender between the time it is read and the time it is set, allowing double spend if the spender front\u2011runs a transaction that changes the allowance.\"\n    },\n    {\n      \"type\": \"unchecked_low_level_calls\",\n      \"location\": \"function approveAndCall\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract makes an external call to spender.receiveApproval after updating allowance without any re\u2011entrancy guard. A malicious spender could re\u2011enter the token contract and manipulate state (e.g., call transferFrom) before the original call finishes.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1072,
+   "completion_tokens": 568,
+   "seconds": 5.1,
+   "provider": "groq",
+   "at": "2026-12-10T06:53:57+00:00"
+  },
+  "indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"other\",\n      \"location\": \"receiveApproval (and viewUserTokenAmount / sharesToToken)\",\n      \"severity\": \"high\",\n      \"explanation\": \"The function parses the pool id from calldata without validating that the pool exists. If an attacker supplies a non\u2011existent pool id, pool[_pool].tokenPerShare will be zero (default), causing a division by zero in the calculation `_amount * basisPoints / pool[_pool].tokenPerShare` (and similarly in viewUserTokenAmount). This reverts the transaction and can be used to lock the contract or cause denial of service for other users.\"\n    }\n  ],\n  \"confidence\": 0.93\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1579,
+   "completion_tokens": 547,
+   "seconds": 1.64,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:53+00:00"
+  },
+  "indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"lastTimeRewardApplicable, rewardPerToken, notifyRewardAmount, setDuration\",\n      \"severity\": \"low\",\n      \"explanation\": \"The contract relies on block.timestamp for reward calculations and period management, which can be manipulated by miners within a reasonable range, potentially affecting reward distribution.\"\n    },\n    {\n      \"type\": \"unchecked_low_level_calls\",\n      \"location\": \"getReward\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The ERC20 transfer is called without checking its return value. If the token contract returns false or does not revert on failure, rewards may be marked as paid while the transfer did not occur.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1179,
+   "completion_tokens": 593,
+   "seconds": 1.76,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:54+00:00"
+  },
+  "indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1307,
+   "completion_tokens": 239,
+   "seconds": 0.96,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:54+00:00"
+  },
+  "indep__dapp__PeckShield_AirSwap__Swap": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1642,
+   "completion_tokens": 369,
+   "seconds": 1.24,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:54+00:00"
+  },
+  "indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"transferFrom function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The function updates balances with direct `balanceOf[dst] += wad;` without using SafeMath. If `balanceOf[dst]` is close to `2^256-1`, adding `wad` can overflow, corrupting balances.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1226,
+   "completion_tokens": 391,
+   "seconds": 1.22,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:54+00:00"
+  },
+  "indep__dapp__PeckShield_Duet__DYTokenERC20": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 961,
+   "completion_tokens": 185,
+   "seconds": 0.82,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:55+00:00"
+  },
+  "indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 396,
+   "completion_tokens": 219,
+   "seconds": 0.83,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:55+00:00"
+  },
+  "indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"function giveKudos\",\n      \"severity\": \"high\",\n      \"explanation\": \"project.kudosTotal, project.kudosByUser[msg.sender] and giver.kudosGiven are incremented without overflow checks; with large kudos values they can wrap around, allowing unlimited kudos.\"\n    },\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"modifier duringVote\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The vote period relies on block.timestamp (now), which miners can manipulate within a reasonable range to affect vote eligibility.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1466,
+   "completion_tokens": 445,
+   "seconds": 1.23,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:55+00:00"
+  },
+  "indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"buyTokens function, line calculating `tokens = weiAmount * getIcoPrice();`\",\n      \"severity\": \"high\",\n      \"explanation\": \"Multiplication of `weiAmount` by the ICO price is performed without SafeMath, allowing a uint256 overflow if a very large contribution is sent, which could result in an incorrect token amount being transferred.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 848,
+   "completion_tokens": 288,
+   "seconds": 1.01,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:55+00:00"
+  },
+  "indep__dapp__QuillAudits_1inch_token__ERC20Permit": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 629,
+   "completion_tokens": 186,
+   "seconds": 0.73,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:55+00:00"
+  },
+  "indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"for loops in setInitialParams, addMaintainers, removeMaintainers\",\n      \"severity\": \"low\",\n      \"explanation\": \"The loop counters use unchecked addition (i++) on a uint in Solidity 0.4.24 without SafeMath, which could overflow if the input array length is extremely large, causing an infinite loop or out\u2011of\u2011bounds behavior.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 934,
+   "completion_tokens": 402,
+   "seconds": 1.27,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:55+00:00"
+  },
+  "indep__dapp__Inspex_YES_contracts__MarketImpl": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1053,
+   "completion_tokens": 173,
+   "seconds": 0.58,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:55+00:00"
+  },
+  "indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"transfer() and transferFrom() balance addition\",\n      \"severity\": \"high\",\n      \"explanation\": \"The contract adds _value to the recipient's balance without overflow checks. An attacker can cause the recipient's balance to wrap around by sending a value that makes balances[_to] exceed 2^256-1, leading to token creation or loss of accounting integrity.\"\n    },\n    {\n      \"type\": \"access_control\",\n      \"location\": \"modifier onlyOwner\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The onlyOwner modifier uses `if (msg.sender != owner) return;` which silently exits the function instead of reverting. This can lead to unexpected behavior where non\u2011owners call owner\u2011only functions and receive no error, potentially masking unauthorized attempts.\"\n    }\n  ],\n  \"confidence\": 0.93\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1316,
+   "completion_tokens": 583,
+   "seconds": 1.81,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:55+00:00"
+  },
+  "indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1278,
+   "completion_tokens": 287,
+   "seconds": 1.08,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:56+00:00"
+  },
+  "indep__dapp__Inspex_Otoro__Revealable": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"denial_of_service\",\n      \"location\": \"function getShuffledId\",\n      \"severity\": \"high\",\n      \"explanation\": \"The function allocates a dynamic array of size maxSupply+1 and iterates from 1 to maxSupply in two loops. If maxSupply is large, the gas required will exceed block gas limits, causing the function to be uncallable and potentially locking token metadata retrieval.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1051,
+   "completion_tokens": 280,
+   "seconds": 0.85,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:56+00:00"
+  },
+  "indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"adoptMonsta()\",\n      \"severity\": \"high\",\n      \"explanation\": \"The function transfers excess BNB to msg.sender before updating the adopter mapping and total counters, allowing a malicious contract to re-enter adoptMonsta and potentially adopt multiple times before the state is updated.\"\n    },\n    {\n      \"type\": \"denial_of_service\",\n      \"location\": \"giveaway(address[] calldata _addresses)\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The loop iterates over an unbounded array provided by the owner; if the array is too large, the transaction may run out of gas and block the function from executing, causing a DoS on the giveaway mechanism.\"\n    },\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"adoptMonsta() require(now <= PRESALE_END_TIMESTAMP)\",\n      \"severity\": \"low\",\n      \"explanation\": \"The function relies on block.timestamp (now) for the presale deadline, which can be manipulated by miners within a reasonable range, potentially allowing extension or premature ending of the presale.\"\n    }\n  ],\n  \"confidence\": 0.93\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 916,
+   "completion_tokens": 466,
+   "seconds": 1.37,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:56+00:00"
+  },
+  "indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"denial_of_service\",\n      \"location\": \"onExecuteAffirmation\",\n      \"severity\": \"medium\",\n      \"explanation\": \"Uses .transfer to send Ether which forwards only 2300 gas; if the recipient is a contract requiring more gas, the transfer will revert and can block bridge withdrawals, leading to a denial of service.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 758,
+   "completion_tokens": 318,
+   "seconds": 1.05,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:56+00:00"
+  },
+  "indep__dapp__Runtime_V\u0435rification_ElementFinance__YVaultAssetProxy": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1394,
+   "completion_tokens": 464,
+   "seconds": 1.73,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:56+00:00"
+  },
+  "indep__dapp__Hacken_Crodex__StakingRewardsFactory": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 789,
+   "completion_tokens": 358,
+   "seconds": 0.98,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:56+00:00"
+  },
+  "indep__dapp__consensys_Balancer_Finance__BNum": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.98\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1194,
+   "completion_tokens": 108,
+   "seconds": 0.62,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:57+00:00"
+  },
+  "indep__dapp__QuillAudits_coalichain__Main": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"createBallot\",\n      \"severity\": \"low\",\n      \"explanation\": \"The function updates state (pushes new ballot address) before calling ZuzToken.transferFrom, an external call that could re-enter the contract if the token is malicious. This ordering could allow re\u2011entrancy attacks on state that is assumed to be final.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 817,
+   "completion_tokens": 393,
+   "seconds": 1.26,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:57+00:00"
+  },
+  "indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 519,
+   "completion_tokens": 215,
+   "seconds": 2.01,
+   "provider": "groq",
+   "at": "2026-12-10T06:54:59+00:00"
+  },
+  "indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1051,
+   "completion_tokens": 204,
+   "seconds": 0.85,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:54+00:00"
+  },
+  "indep__oz__access_AccessControlEnumerable": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 556,
+   "completion_tokens": 98,
+   "seconds": 0.42,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:55+00:00"
+  },
+  "indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"other\",\n      \"location\": \"approve function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The approve function allows changing an allowance without first setting it to zero, enabling a race condition where a spender can use the old allowance before it is updated, leading to possible double-spend of tokens.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 956,
+   "completion_tokens": 236,
+   "seconds": 0.99,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:55+00:00"
+  },
+  "indep__dapp__Hacken_CGU__CGUToken": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1053,
+   "completion_tokens": 373,
+   "seconds": 1.25,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:55+00:00"
+  },
+  "indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1166,
+   "completion_tokens": 215,
+   "seconds": 0.78,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:55+00:00"
+  },
+  "indep__oz__access_Ownable": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 522,
+   "completion_tokens": 74,
+   "seconds": 0.53,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:55+00:00"
+  },
+  "indep__dapp__Hacken_Ground_Zero__IDO": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"reentrancy\",\n      \"location\": \"function claim()\",\n      \"severity\": \"high\",\n      \"explanation\": \"The claim function transfers GZT tokens to the caller before updating the participant's state (claimedLastTime and hasClaimed). A malicious ERC20 token with a crafted transfer callback could re-enter claim and withdraw more tokens than allowed.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1555,
+   "completion_tokens": 302,
+   "seconds": 1.27,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:56+00:00"
+  },
+  "indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"front_running\",\n      \"location\": \"setAllowance function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The contract calls ERC20 approve without first setting allowance to 0, allowing a spender to front\u2011run and use the old allowance before it is changed, leading to a potential double\u2011spend.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 415,
+   "completion_tokens": 225,
+   "seconds": 0.73,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:56+00:00"
+  },
+  "indep__oz__crosschain_amb_LibAMB": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 403,
+   "completion_tokens": 101,
+   "seconds": 0.57,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:56+00:00"
+  },
+  "indep__oz__access_Ownable2Step": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 475,
+   "completion_tokens": 202,
+   "seconds": 0.84,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:56+00:00"
+  },
+  "indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"other\",\n      \"location\": \"approve / increaseAllowance / decreaseAllowance\",\n      \"severity\": \"low\",\n      \"explanation\": \"Standard ERC20 approve pattern is vulnerable to the well\u2011known allowance race condition where a spender can use both the old and new allowance if the owner changes it without first setting it to zero\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1233,
+   "completion_tokens": 200,
+   "seconds": 1.37,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:56+00:00"
+  },
+  "indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 422,
+   "completion_tokens": 96,
+   "seconds": 0.68,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:56+00:00"
+  },
+  "indep__oz__crosschain_optimism_LibOptimism": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 412,
+   "completion_tokens": 76,
+   "seconds": 0.5,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:56+00:00"
+  },
+  "indep__dapp__Trail_of_Bits_88mph__xMPH": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"denial_of_service\",\n      \"location\": \"_withdraw function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The withdraw function requires totalSupply() >= _shareAmount + MIN_AMOUNT, preventing users from withdrawing the last MIN_AMOUNT shares and potentially locking funds in the contract.\"\n    },\n    {\n      \"type\": \"unchecked_low_level_calls\",\n      \"location\": \"_deposit and _distributeReward functions\",\n      \"severity\": \"low\",\n      \"explanation\": \"Calls to mph.transferFrom are made without checking the returned boolean value, which could allow silent failures if the token does not revert on error.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1569,
+   "completion_tokens": 443,
+   "seconds": 1.26,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:56+00:00"
+  },
+  "indep__oz__crosschain_arbitrum_LibArbitrumL2": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 469,
+   "completion_tokens": 65,
+   "seconds": 0.5,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:56+00:00"
+  },
+  "indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 554,
+   "completion_tokens": 263,
+   "seconds": 0.9,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:57+00:00"
+  },
+  "indep__oz__finance_VestingWallet": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"vestedAmount / _vestingSchedule functions\",\n      \"severity\": \"low\",\n      \"explanation\": \"The contract uses block.timestamp to calculate vested amounts, which can be manipulated by miners within a ~15 second window, potentially allowing slight front\u2011running of vesting releases.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 892,
+   "completion_tokens": 271,
+   "seconds": 0.93,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:57+00:00"
+  },
+  "indep__oz__governance_extensions_GovernorPreventLateQuorum": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 703,
+   "completion_tokens": 179,
+   "seconds": 0.82,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:57+00:00"
+  },
+  "indep__oz__governance_extensions_GovernorVotes": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 507,
+   "completion_tokens": 168,
+   "seconds": 0.71,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:57+00:00"
+  },
+  "indep__oz__governance_extensions_GovernorVotesComp": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 508,
+   "completion_tokens": 145,
+   "seconds": 0.68,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:57+00:00"
+  },
+  "indep__dapp__consensys_Skale_Token__DelegationRequestManager": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"createRequest function, line with `require(holderBalance >= amount + lockedToDelegate, ...)`\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The addition `amount + lockedToDelegate` is performed without overflow checks. In Solidity 0.5.x this can wrap on overflow, potentially allowing a delegation request to pass the balance check with crafted values.\"\n    },\n    {\n      \"type\": \"timestamp_dependence\",\n      \"location\": \"createRequest function, line with `now` passed to `delegationController.addDelegation`\",\n      \"severity\": \"low\",\n      \"explanation\": \"The contract uses `now` (block.timestamp) as a parameter influencing delegation logic. Miners can manipulate the timestamp within a reasonable range, which may affect time\u2011sensitive behavior.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1046,
+   "completion_tokens": 396,
+   "seconds": 1.74,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:57+00:00"
+  },
+  "indep__oz__governance_extensions_GovernorTimelockControl": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1160,
+   "completion_tokens": 127,
+   "seconds": 0.64,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:57+00:00"
+  },
+  "indep__oz__proxy_Clones": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 869,
+   "completion_tokens": 102,
+   "seconds": 0.67,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__dapp__Runtime_V\u0435rification_Stakefish_BatchDeposit__BatchDeposits": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"denial_of_service\",\n      \"location\": \"withdraw function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The withdraw function uses `receiver.transfer(amount)`, which forwards only 2300 gas and reverts on failure. If the receiver is a contract with a fallback that requires more gas, the transfer will fail and block the owner from withdrawing funds, causing a denial of service.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1190,
+   "completion_tokens": 398,
+   "seconds": 1.91,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__oz__governance_extensions_GovernorTimelockCompound": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"access_control\",\n      \"location\": \"__acceptAdmin function\",\n      \"severity\": \"medium\",\n      \"explanation\": \"The function __acceptAdmin is public and allows any caller to invoke the timelock's acceptAdmin(). If an attacker can become the pending admin of the CompoundTimelock (e.g., via a separate governance action), they could call this function and seize admin rights over the timelock, compromising the governance flow.\"\n    }\n  ],\n  \"confidence\": 0.92\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1291,
+   "completion_tokens": 560,
+   "seconds": 1.55,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__oz__proxy_utils_UUPSUpgradeable": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 562,
+   "completion_tokens": 122,
+   "seconds": 0.48,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__oz__security_PullPayment": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 425,
+   "completion_tokens": 84,
+   "seconds": 0.63,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__oz__proxy_Proxy": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 491,
+   "completion_tokens": 168,
+   "seconds": 1.0,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__oz__proxy_ERC1967_ERC1967Proxy": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 389,
+   "completion_tokens": 128,
+   "seconds": 1.04,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__oz__governance_utils_Votes": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1436,
+   "completion_tokens": 188,
+   "seconds": 0.88,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__oz__token_ERC1155_extensions_ERC1155Pausable": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 420,
+   "completion_tokens": 156,
+   "seconds": 0.69,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__oz__token_ERC20_extensions_ERC20Burnable": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 389,
+   "completion_tokens": 147,
+   "seconds": 0.64,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:58+00:00"
+  },
+  "indep__oz__token_ERC20_presets_ERC20PresetFixedSupply": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 363,
+   "completion_tokens": 107,
+   "seconds": 0.42,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:59+00:00"
+  },
+  "indep__oz__token_ERC721_extensions_ERC721Burnable": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 377,
+   "completion_tokens": 145,
+   "seconds": 0.5,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:59+00:00"
+  },
+  "indep__oz__token_ERC721_utils_ERC721Holder": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 359,
+   "completion_tokens": 100,
+   "seconds": 0.41,
+   "provider": "groq",
+   "at": "2026-12-10T06:55:59+00:00"
+  },
+  "indep__oz__metatx_ERC2771Context": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 579,
+   "completion_tokens": 129,
+   "seconds": 0.49,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:00+00:00"
+  },
+  "indep__oz__governance_IGovernor": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 1.0\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1119,
+   "completion_tokens": 49,
+   "seconds": 0.82,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:55+00:00"
+  },
+  "indep__oz__security_ReentrancyGuard": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 1.0\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 473,
+   "completion_tokens": 69,
+   "seconds": 0.5,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:56+00:00"
+  },
+  "indep__oz__utils_Create2": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.98\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 566,
+   "completion_tokens": 93,
+   "seconds": 0.4,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:56+00:00"
+  },
+  "indep__oz__utils_Base64": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 740,
+   "completion_tokens": 103,
+   "seconds": 0.64,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:56+00:00"
+  },
+  "indep__oz__token_ERC20_extensions_ERC20Pausable": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 386,
+   "completion_tokens": 92,
+   "seconds": 0.63,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:56+00:00"
+  },
+  "indep__oz__token_ERC20_extensions_ERC20Snapshot": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 981,
+   "completion_tokens": 159,
+   "seconds": 0.84,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__token_ERC721_extensions_ERC721URIStorage": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 625,
+   "completion_tokens": 118,
+   "seconds": 0.73,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__token_ERC1155_extensions_ERC1155Supply": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 597,
+   "completion_tokens": 117,
+   "seconds": 0.47,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__utils_escrow_Escrow": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 504,
+   "completion_tokens": 157,
+   "seconds": 0.74,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__token_ERC20_extensions_ERC20Permit": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 688,
+   "completion_tokens": 115,
+   "seconds": 0.64,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__utils_escrow_RefundEscrow": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 657,
+   "completion_tokens": 209,
+   "seconds": 0.8,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__utils_cryptography_EIP712": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 809,
+   "completion_tokens": 127,
+   "seconds": 0.98,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__utils_introspection_ERC165Storage": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 414,
+   "completion_tokens": 128,
+   "seconds": 0.69,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__utils_introspection_ERC1820Implementer": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 457,
+   "completion_tokens": 155,
+   "seconds": 0.66,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__utils_introspection_ERC165Checker": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 750,
+   "completion_tokens": 173,
+   "seconds": 0.75,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__utils_cryptography_MerkleProof": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1369,
+   "completion_tokens": 141,
+   "seconds": 0.82,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:57+00:00"
+  },
+  "indep__oz__utils_StorageSlot": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 643,
+   "completion_tokens": 69,
+   "seconds": 0.48,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:58+00:00"
+  },
+  "indep__oz__utils_ShortStrings": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 770,
+   "completion_tokens": 146,
+   "seconds": 0.74,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:58+00:00"
+  },
+  "indep__oz__utils_structs_BitMaps": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 536,
+   "completion_tokens": 81,
+   "seconds": 0.53,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:58+00:00"
+  },
+  "indep__oz__token_ERC721_extensions_ERC721Enumerable": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.95\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1061,
+   "completion_tokens": 133,
+   "seconds": 0.75,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:58+00:00"
+  },
+  "indep__oz__utils_Address": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.98\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1053,
+   "completion_tokens": 50,
+   "seconds": 0.59,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:58+00:00"
+  },
+  "indep__oz__utils_Timers": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 700,
+   "completion_tokens": 66,
+   "seconds": 0.53,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:59+00:00"
+  },
+  "indep__oz__utils_structs_DoubleEndedQueue": {
+   "raw": "{\n  \"vulnerabilities\": [\n    {\n      \"type\": \"integer_overflow\",\n      \"location\": \"pushBack / pushFront / popBack / popFront (unchecked index arithmetic)\",\n      \"severity\": \"high\",\n      \"explanation\": \"The library uses int128 indices for the deque and performs increment/decrement inside unchecked blocks. If more than 2^127 elements are pushed, the index will wrap around silently, corrupting the queue state and potentially allowing out\u2011of\u2011bounds reads/writes.\"\n    }\n  ],\n  \"confidence\": 0.97\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 909,
+   "completion_tokens": 239,
+   "seconds": 1.64,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:59+00:00"
+  },
+  "indep__oz__utils_structs_EnumerableSet": {
+   "raw": "{\n  \"vulnerabilities\": [],\n  \"confidence\": 0.99\n}",
+   "finish_reason": "stop",
+   "prompt_tokens": 1335,
+   "completion_tokens": 111,
+   "seconds": 0.85,
+   "provider": "groq",
+   "at": "2026-12-10T06:56:59+00:00"
   }
  }
 }

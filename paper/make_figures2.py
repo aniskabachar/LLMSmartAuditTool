@@ -105,8 +105,8 @@ def fig_convergence(tag="main269"):
 # ── Pareto ───────────────────────────────────────────────────────────────────
 
 SHORT = {"base TA mode (n = 3)": "TA mode", "base TA mode, round 1": "TA round 1", "all analysers": "All 13",
-         "always llm_ba": "BA (llm_ba)", "always llm_ba_med": "llm_ba_med", "always llm_ba_dasp": "llm_ba_dasp",
-         "always llm_qwen_dasp": "Qwen-DASP", "always llm_qwen_ba": "Qwen-BA", "always llm_qwen_think": "Qwen-think",
+         "always llm_ba": "BA mode (llm_ba)", "always llm_ba_med": "llm_ba_med", "always llm_ba_dasp": "llm_ba_dasp",
+         "always llm_qwen_dasp": "llm_qwen_dasp", "always llm_qwen_ba": "llm_qwen_ba", "always llm_qwen_think": "llm_qwen_think",
          "always slither": "Slither", "always spec_0": "spec_0", "SL-subset-28f": "SL-subset-28f",
          "greedy-cheapest": "Greedy cheapest", "cost-greedy": "Cost-greedy", "best-fixed": "Best fixed"}
 
@@ -314,7 +314,7 @@ def fig_external(tag="paper_emb"):
         return
     pt = a["breakdown"]["per_type"]
     meth = (("PPO", BLUE, "PPO coordinator"), ("base TA mode (n = 3)", ORANGE, "TA mode"),
-            ("always llm_ba", AQUA, "BA mode"))
+            ("always llm_ba", AQUA, "BA mode (llm_ba)"))
     types = sorted(pt, key=lambda k: pt[k]["PPO"])
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.9), gridspec_kw={"width_ratios": [1.15, 1]})
     ax = axes[0]

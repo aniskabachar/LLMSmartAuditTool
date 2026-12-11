@@ -1,0 +1,6172 @@
+{
+ "tasks/easy/BECToken.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "batchTransfer",
+    1
+   ]
+  ]
+ },
+ "tasks/hard/ERC20.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "front_running",
+    "approve",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/arbitrary_location_write_simple.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "access_control",
+    "PopBonusCode",
+    0
+   ]
+  ]
+ },
+ "tasks/hard/auction.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "denial_of_service",
+    "bid",
+    2
+   ]
+  ]
+ },
+ "tasks/hard/blackjack.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "deal",
+    0
+   ],
+   [
+    "bad_randomness",
+    "deal",
+    1
+   ],
+   [
+    "bad_randomness",
+    "deal",
+    2
+   ]
+  ]
+ },
+ "tasks/hard/crypto_roulette.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "other",
+    "play",
+    1
+   ]
+  ]
+ },
+ "tasks/hard/dos_address.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "denial_of_service",
+    "emptyCreditors",
+    0
+   ]
+  ]
+ },
+ "tasks/hard/dos_number.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "denial_of_service",
+    "insertNnumbers",
+    0
+   ],
+   [
+    "denial_of_service",
+    "insertNnumbers",
+    1
+   ],
+   [
+    "denial_of_service",
+    "insertNnumbers",
+    2
+   ]
+  ]
+ },
+ "tasks/hard/dos_simple.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "denial_of_service",
+    "ifillArray",
+    1
+   ],
+   [
+    "denial_of_service",
+    "ifillArray",
+    2
+   ],
+   [
+    "denial_of_service",
+    "ifillArray",
+    3
+   ]
+  ]
+ },
+ "tasks/hard/eth_tx_order_dependence_minimal.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "front_running",
+    "claimReward",
+    2
+   ],
+   [
+    "front_running",
+    "setReward",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/ether_lotto.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "play",
+    2
+   ]
+  ]
+ },
+ "tasks/hard/etheraffle.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "chooseWinner",
+    0
+   ],
+   [
+    "bad_randomness",
+    "chooseWinner",
+    1
+   ],
+   [
+    "bad_randomness",
+    "chooseWinner",
+    2
+   ],
+   [
+    "bad_randomness",
+    "chooseWinner",
+    9
+   ],
+   [
+    "bad_randomness",
+    "endRaffle",
+    11
+   ]
+  ]
+ },
+ "tasks/medium/etherpot_lotto.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "cash",
+    7
+   ],
+   [
+    "unchecked_low_level_calls",
+    "fallback",
+    4
+   ]
+  ]
+ },
+ "tasks/easy/etherstore.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawFunds",
+    3
+   ]
+  ]
+ },
+ "tasks/medium/governmental_survey.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "invest",
+    3
+   ]
+  ]
+ },
+ "tasks/hard/guess_the_random_number.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "GuessTheRandomNumberChallenge",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/integer_overflow_1.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "integer_overflow",
+    "add",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/integer_overflow_add.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/integer_overflow_benign_1.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/integer_overflow_mapping_sym_1.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "integer_overflow",
+    "init",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/integer_overflow_minimal.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/integer_overflow_mul.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/integer_overflow_multitx_multifunc_feasible.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    2
+   ]
+  ]
+ },
+ "tasks/easy/integer_overflow_multitx_onefunc_feasible.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    3
+   ]
+  ]
+ },
+ "tasks/medium/king_of_the_ether_throne.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "claimThrone",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimThrone",
+    6
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimThrone",
+    11
+   ],
+   [
+    "unchecked_low_level_calls",
+    "sweepCommission",
+    0
+   ]
+  ]
+ },
+ "tasks/hard/list_dos.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "denial_of_service",
+    "lendGovernmentMoney",
+    8
+   ],
+   [
+    "denial_of_service",
+    "lendGovernmentMoney",
+    9
+   ]
+  ]
+ },
+ "tasks/hard/lottery.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "makeBet",
+    0
+   ],
+   [
+    "bad_randomness",
+    "makeBet",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/lotto.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "sendToWinner",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "withdrawLeftOver",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/mapping_write.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "access_control",
+    "set",
+    2
+   ]
+  ]
+ },
+ "tasks/easy/mycontract.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "sendTo",
+    0
+   ]
+  ]
+ },
+ "tasks/hard/name_registrar.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "other",
+    "register",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/odds_and_evens.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "front_running",
+    "play",
+    1
+   ]
+  ]
+ },
+ "tasks/hard/old_blockhash.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "settle",
+    1
+   ]
+  ]
+ },
+ "tasks/hard/open_address_lottery.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "other",
+    "forceReseed",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/overflow_simple_add.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "integer_overflow",
+    "add",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/overflow_single_tx.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "overflowaddtostate",
+    0
+   ],
+   [
+    "integer_overflow",
+    "overflowlocalonly",
+    0
+   ],
+   [
+    "integer_overflow",
+    "overflowmulocalonly",
+    0
+   ],
+   [
+    "integer_overflow",
+    "overflowmultostate",
+    0
+   ],
+   [
+    "integer_overflow",
+    "underflowlocalonly",
+    0
+   ],
+   [
+    "integer_overflow",
+    "underflowtostate",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/phishable.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "withdrawAll",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/proxy.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "access_control",
+    "forward",
+    0
+   ]
+  ]
+ },
+ "tasks/hard/random_number_generator.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "random",
+    1
+   ],
+   [
+    "bad_randomness",
+    "random",
+    2
+   ],
+   [
+    "bad_randomness",
+    "random",
+    3
+   ]
+  ]
+ },
+ "tasks/easy/reentrance.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdraw",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/reentrancy_dao.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawAll",
+    3
+   ]
+  ]
+ },
+ "tasks/easy/reentrancy_simple.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawBalance",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/roulette.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "fallback",
+    1
+   ],
+   [
+    "timestamp_dependence",
+    "fallback",
+    2
+   ]
+  ]
+ },
+ "tasks/hard/send_loop.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "denial_of_service",
+    "refundAll",
+    3
+   ]
+  ]
+ },
+ "tasks/easy/simple_dao.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdraw",
+    1
+   ]
+  ]
+ },
+ "tasks/hard/smart_billions.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "betOf",
+    4
+   ],
+   [
+    "bad_randomness",
+    "calcHashes",
+    0
+   ],
+   [
+    "bad_randomness",
+    "won",
+    19
+   ]
+  ]
+ },
+ "tasks/easy/spank_chain_payment.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "LCOpenTimeout",
+    3
+   ],
+   [
+    "reentrancy",
+    "LCOpenTimeout",
+    5
+   ]
+  ]
+ },
+ "tasks/medium/timed_crowdsale.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "isSaleFinished",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/timelock.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "integer_overflow",
+    "increaseLockTime",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/token.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "integer_overflow",
+    "transfer",
+    0
+   ],
+   [
+    "integer_overflow",
+    "transfer",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/tokensalechallenge.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "buy",
+    0
+   ],
+   [
+    "integer_overflow",
+    "buy",
+    1
+   ],
+   [
+    "integer_overflow",
+    "sell",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/unchecked_return_value.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "callnotchecked",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/wallet_02_refund_nosub.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "access_control",
+    "refund",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/wallet_04_confused_sign.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "access_control",
+    "withdraw",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/0x01f8c4e3fa3edeb29e514cba738d87ce8c091d3f.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x07f7ecb66d788ab01dc93b9b71a88401de7d0f2e.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "donateToWhale",
+    0
+   ],
+   [
+    "unchecked_low_level_calls",
+    "loseWager",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/0x0cbe050f75bc8f8c2d6c0d249fea125fd6e1acc9.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "callAddress",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/0x19cf8481ea15427a98ba3cdd6d9e14690011ab10.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "PartialFundsTransfer",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/0x23a91059fdc9579a9fbd0edc5f2ea0bfdb70deb4.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "CashOut",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x2972d548497286d18e92b5fa1f8f9139e5653fd2.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "transfer",
+    5
+   ]
+  ]
+ },
+ "tasks/medium/0x39cfd754c85023648bf003bea2dd498c5612abfa.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "WithdrawToHolder",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "WithdrawToken",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/0x3a0e9acd953ffc0dd18d63603488846a6b8b2b01.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "WithdrawToHolder",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "WithdrawToken",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x4051334adc52057aca763453820cb0e045076ef3.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "transfer",
+    5
+   ]
+  ]
+ },
+ "tasks/easy/0x4320e6f8c05b27ab4707cd1f6d5ce6f3e4b3a5a1.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "transfer",
+    6
+   ]
+  ]
+ },
+ "tasks/medium/0x4b71ad9c1a84b9b643aa54fdd66e2dec96e8b152.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "transfer",
+    5
+   ]
+  ]
+ },
+ "tasks/easy/0x4e73b32ed6c35f570686b89848e5f39f20ecc106.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x524960d55174d912768678d8c606b4d50b79d7b1.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "transfer",
+    7
+   ]
+  ]
+ },
+ "tasks/medium/0x52d2e0f9b01101a59b38a3d05c80b7618aeed984.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "getTokens",
+    3
+   ]
+  ]
+ },
+ "tasks/easy/0x561eac93c92360949ab1f1403323e6db345cbf31.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x5aa88d2901c68fda244f1d0584400368d2c8e739.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x610495793564aed0f9c7fc48dc4c7c9151d34fd6.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "sendMoney",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/0x627fa62ccbb1c1b04ffaecd72a53e37fc0e17839.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "WithdrawToHolder",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x663e4229142a27f00bafb5d087e1e730648314c3.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "giveBirth",
+    24
+   ],
+   [
+    "unchecked_low_level_calls",
+    "withdrawBalance",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "withdrawBalance",
+    3
+   ]
+  ]
+ },
+ "tasks/medium/0x70f9eddb3931491aab1aeafbc1e7f1ca2a012db4.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/0x7541b76cb60f4c60af330c208b0623b7f54bf615.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/0x78c2a1e91b52bca4130b6ed9edd9fbcfd4671c37.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x7a4349a749e59a5736efb7826ee3496a2dfd5489.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/0x7a8721a9d64c74da899424c1b52acbf58ddc9782.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "CashOut",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/0x7b368c4e805c3870b6c49a3f1f49f69af8662cf3.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/0x7d09edb07d23acb532a82be3da5c17d9d85806b4.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "donateToWhale",
+    0
+   ],
+   [
+    "unchecked_low_level_calls",
+    "loseWager",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/0x806a6bd219f162442d992bdc4ee6eba1f2c5a707.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x84d9ec85c9c568eb332b7226a8f826d897e0a4a8.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "execute",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/0x89c1b3807d4c67df034fffb62f3509561218d30b.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "deliver",
+    6
+   ],
+   [
+    "unchecked_low_level_calls",
+    "deliver",
+    13
+   ],
+   [
+    "unchecked_low_level_calls",
+    "deliver",
+    16
+   ],
+   [
+    "unchecked_low_level_calls",
+    "deliver",
+    23
+   ]
+  ]
+ },
+ "tasks/easy/0x8c7777c45481dba411450c228cb692ac3d550344.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "CashOut",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x8fd1e427396ddb511533cf9abdbebd0a7e08da35.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "WithdrawToHolder",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "WithdrawToken",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/0x93c32845fae42c83a70e5f06214c8433665c2ab5.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    2
+   ]
+  ]
+ },
+ "tasks/easy/0x941d225236464a25eb18076df7da6a91d0f95e9e.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "CashOut",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0x958a8f594101d2c0485a52319f29b2647f2ebc06.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "execute",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/0x96edbe868531bd23a6c05e9d0c424ea64fb1b78b.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/0x9d06cbafa865037a01d322d3f4222fa3e04e5488.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "tokens_buy",
+    7
+   ],
+   [
+    "unchecked_low_level_calls",
+    "withdraw",
+    3
+   ]
+  ]
+ },
+ "tasks/medium/0xa1fceeff3acc57d257b917e30c4df661401d6431.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "transfer",
+    7
+   ]
+  ]
+ },
+ "tasks/medium/0xa46edd6a9a93feec36576ee5048146870ea2c3ae.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "transfer",
+    5
+   ]
+  ]
+ },
+ "tasks/easy/0xaae1f51cf3339f18b6d3f3bdc75a5facd744b0b8.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0xb0510d68f210b7db66e8c7c814f22680f2b8d1d6.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "fallback",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "fundPuppets",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "fundPuppets",
+    3
+   ],
+   [
+    "unchecked_low_level_calls",
+    "fundPuppets",
+    4
+   ],
+   [
+    "unchecked_low_level_calls",
+    "fundPuppets",
+    5
+   ]
+  ]
+ },
+ "tasks/medium/0xb11b2fed6c9354f7aa2f658d3b4d7b31d8a13b77.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "proxy",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/0xb37f18af15bafb869a065b61fc83cfc44ed9cc27.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "sendMoney",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/0xb5e1b1ee15c6fa0e48fce100125569d430f1bd12.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "CashOut",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0xb620cee6b52f96f3c6b253e6eea556aa2d214a99.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "callFirstTarget",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "callSecondTarget",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "winPrize",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/0xb7c5c5aa4d42967efe906e1b66cb8df9cebf04f7.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "withdraw",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/0xb93430ce38ac4a6bb47fb1fc085ea669353fd89e.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "CashOut",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/0xbaa3de6504690efb064420d89e871c27065cdd52.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "proxy",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/0xbaf51e761510c1a11bf48dd87c0307ac8a8c8a4f.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "CashOut",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/0xbe4041d55db380c5ae9d4a9b9703f1ed4e7e3888.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/0xbebbfe5b549f5db6e6c78ca97cac19d1fb03082c.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "proxy",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/0xcead721ef5b11f1a7b530171aab69b16c5e66b6e.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/0xd2018bfaa266a9ec0a1a84b061640faa009def76.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/0xf015c35649c82f5467c9c74b7f28ee67665aad68.sol": {
+  "from": "markers-own",
+  "stmts": [
+   [
+    "reentrancy",
+    "Collect",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/0xf2570186500a46986f3139f65afedc2afe4f445d.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "makeOldFucks",
+    4
+   ]
+  ]
+ },
+ "tasks/medium/0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/Axioms.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "distributeAirdrop",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "distributeAirdrop",
+    3
+   ],
+   [
+    "unchecked_low_level_calls",
+    "distributeAirdrop",
+    4
+   ]
+  ]
+ },
+ "tasks/hard/BankOfEther.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "kill",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/CreditDepositBank_Attack.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "credit",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "withdraw",
+    1
+   ]
+  ]
+ },
+ "tasks/hard/Delegation.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "fallback",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/ERC223Token.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "front_running",
+    "claimReward_TOD4",
+    2
+   ],
+   [
+    "front_running",
+    "getReward_TOD15",
+    0
+   ],
+   [
+    "front_running",
+    "getReward_TOD19",
+    0
+   ],
+   [
+    "front_running",
+    "getReward_TOD25",
+    0
+   ]
+  ]
+ },
+ "tasks/hard/EthRoulette.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "kill",
+    1
+   ]
+  ]
+ },
+ "tasks/medium/Etheramid_Attack.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "enter",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/Ethmoon.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "pay",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "pay",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "pay",
+    3
+   ]
+  ]
+ },
+ "tasks/medium/ForTheBlockchain.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "front_running",
+    "claimReward_TOD10",
+    2
+   ],
+   [
+    "front_running",
+    "claimReward_TOD4",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/HelpMeSave.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "withdraw",
+    3
+   ]
+  ]
+ },
+ "tasks/medium/MultiTokenNetwork.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "allWalletBalances",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "allWalletBalances",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "allWalletBalances",
+    3
+   ]
+  ]
+ },
+ "tasks/medium/Ownable.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "claimPrize",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimPrize",
+    3
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimPrize",
+    4
+   ]
+  ]
+ },
+ "tasks/medium/QuarterMachine.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "purchase",
+    5
+   ]
+  ]
+ },
+ "tasks/hard/SuicideMultiTxFeasible.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "run",
+    2
+   ]
+  ]
+ },
+ "tasks/hard/SuicideMultiTxInfeasible.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "run",
+    2
+   ]
+  ]
+ },
+ "tasks/easy/etherbank.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawBalance",
+    1
+   ],
+   [
+    "reentrancy",
+    "withdrawBalance",
+    2
+   ]
+  ]
+ },
+ "tasks/easy/insecure_transfer.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "transfer",
+    2
+   ]
+  ]
+ },
+ "tasks/medium/lottopollo.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "payOut",
+    0
+   ],
+   [
+    "timestamp_dependence",
+    "randomGen",
+    0
+   ]
+  ]
+ },
+ "tasks/medium/mishandled.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "withdrawBalance",
+    2
+   ]
+  ]
+ },
+ "tasks/hard/multi_delegatecall.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "multiDelegatecall",
+    4
+   ]
+  ]
+ },
+ "tasks/hard/owner_example.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "fallback",
+    0
+   ]
+  ]
+ },
+ "tasks/easy/reentrancy_bonus.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "getFirstWithdrawalBonus",
+    2
+   ]
+  ]
+ },
+ "tasks/easy/reentrancy_cross_function.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawBalance",
+    1
+   ]
+  ]
+ },
+ "tasks/easy/reentrancy_insecure.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawBalance",
+    1
+   ]
+  ]
+ },
+ "tasks/hard/storage_example.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "performOperation",
+    0
+   ]
+  ]
+ },
+ "tasks/hard/theRun.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "random",
+    3
+   ]
+  ]
+ },
+ "tasks/hard/vulnerableBlockHashGame.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "checkWinner",
+    0
+   ]
+  ]
+ },
+ "tasks/hard/wallet_delegatecall.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "hasConfirmed",
+    0
+   ],
+   [
+    "access_control",
+    "isOwner",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/BECToken.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "batchTransfer",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/insecure_transfer.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "transfer",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/integer_overflow_add.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/integer_overflow_benign_1.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/integer_overflow_minimal.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/integer_overflow_mul.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/integer_overflow_multitx_multifunc_feasible.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/integer_overflow_multitx_onefunc_feasible.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "run",
+    3
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/overflow_single_tx.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "overflowaddtostate",
+    0
+   ],
+   [
+    "integer_overflow",
+    "overflowlocalonly",
+    0
+   ],
+   [
+    "integer_overflow",
+    "overflowmulocalonly",
+    0
+   ],
+   [
+    "integer_overflow",
+    "overflowmultostate",
+    0
+   ],
+   [
+    "integer_overflow",
+    "underflowlocalonly",
+    0
+   ],
+   [
+    "integer_overflow",
+    "underflowtostate",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_arithmetic/tokensalechallenge.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "integer_overflow",
+    "buy",
+    0
+   ],
+   [
+    "integer_overflow",
+    "buy",
+    1
+   ],
+   [
+    "integer_overflow",
+    "sell",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_bad_randomness/blackjack.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "deal",
+    0
+   ],
+   [
+    "bad_randomness",
+    "deal",
+    1
+   ],
+   [
+    "bad_randomness",
+    "deal",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_bad_randomness/etheraffle.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "chooseWinner",
+    0
+   ],
+   [
+    "bad_randomness",
+    "chooseWinner",
+    1
+   ],
+   [
+    "bad_randomness",
+    "chooseWinner",
+    2
+   ],
+   [
+    "bad_randomness",
+    "chooseWinner",
+    9
+   ],
+   [
+    "bad_randomness",
+    "endRaffle",
+    11
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_bad_randomness/guess_the_random_number.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "GuessTheRandomNumberChallenge",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_bad_randomness/lottery.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "makeBet",
+    0
+   ],
+   [
+    "bad_randomness",
+    "makeBet",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_bad_randomness/old_blockhash.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "settle",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_bad_randomness/random_number_generator.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "random",
+    1
+   ],
+   [
+    "bad_randomness",
+    "random",
+    2
+   ],
+   [
+    "bad_randomness",
+    "random",
+    3
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_bad_randomness/smart_billions.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "betOf",
+    4
+   ],
+   [
+    "bad_randomness",
+    "calcHashes",
+    0
+   ],
+   [
+    "bad_randomness",
+    "won",
+    19
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_bad_randomness/theRun.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "random",
+    3
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_bad_randomness/vulnerableBlockHashGame.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "bad_randomness",
+    "checkWinner",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_gasless_send/Axioms.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "distributeAirdrop",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "distributeAirdrop",
+    3
+   ],
+   [
+    "unchecked_low_level_calls",
+    "distributeAirdrop",
+    4
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_gasless_send/CreditDepositBank_Attack.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "credit",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "withdraw",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_gasless_send/Etheramid_Attack.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "enter",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_gasless_send/Ethmoon.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "pay",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "pay",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "pay",
+    3
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_gasless_send/HelpMeSave.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "withdraw",
+    3
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_gasless_send/MultiTokenNetwork.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "allWalletBalances",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "allWalletBalances",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "allWalletBalances",
+    3
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_gasless_send/Ownable.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "claimPrize",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimPrize",
+    3
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimPrize",
+    4
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_gasless_send/QuarterMachine.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "purchase",
+    5
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_reentrancy/etherbank.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawBalance",
+    1
+   ],
+   [
+    "reentrancy",
+    "withdrawBalance",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_reentrancy/etherstore.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawFunds",
+    3
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_reentrancy/reentrance.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdraw",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_reentrancy/reentrancy_bonus.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "getFirstWithdrawalBonus",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_reentrancy/reentrancy_cross_function.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawBalance",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_reentrancy/reentrancy_dao.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawAll",
+    3
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_reentrancy/reentrancy_insecure.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawBalance",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_reentrancy/reentrancy_simple.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdrawBalance",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_reentrancy/simple_dao.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "reentrancy",
+    "withdraw",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_time_manipulation/ether_lotto.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "play",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_time_manipulation/governmental_survey.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "invest",
+    3
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_time_manipulation/lottopollo.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "payOut",
+    0
+   ],
+   [
+    "timestamp_dependence",
+    "randomGen",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_time_manipulation/roulette.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "fallback",
+    1
+   ],
+   [
+    "timestamp_dependence",
+    "fallback",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_time_manipulation/timed_crowdsale.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "isSaleFinished",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_TOD/ERC223Token.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "front_running",
+    "claimReward_TOD4",
+    2
+   ],
+   [
+    "front_running",
+    "getReward_TOD15",
+    0
+   ],
+   [
+    "front_running",
+    "getReward_TOD19",
+    0
+   ],
+   [
+    "front_running",
+    "getReward_TOD25",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_TOD/eth_tx_order_dependence_minimal.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "front_running",
+    "claimReward",
+    2
+   ],
+   [
+    "front_running",
+    "setReward",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_TOD/ForTheBlockchain.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "front_running",
+    "claimReward_TOD10",
+    2
+   ],
+   [
+    "front_running",
+    "claimReward_TOD4",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_TOD/odds_and_evens.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "front_running",
+    "play",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_tx_origin/mycontract.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "sendTo",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_tx_origin/phishable.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "withdrawAll",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "transfer",
+    6
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/0xf2570186500a46986f3139f65afedc2afe4f445d.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "makeOldFucks",
+    4
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "Command",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/etherpot_lotto.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "cash",
+    7
+   ],
+   [
+    "unchecked_low_level_calls",
+    "fallback",
+    4
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/king_of_the_ether_throne.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "claimThrone",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimThrone",
+    6
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimThrone",
+    11
+   ],
+   [
+    "unchecked_low_level_calls",
+    "sweepCommission",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/lotto.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "sendToWinner",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "withdrawLeftOver",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/mishandled.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "withdrawBalance",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unchecked_send/unchecked_return_value.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "callnotchecked",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_delegatecall/Delegation.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "fallback",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_delegatecall/FibonacciBalance.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "fallback",
+    0
+   ],
+   [
+    "access_control",
+    "withdraw",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_delegatecall/multi_delegatecall.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "multiDelegatecall",
+    4
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_delegatecall/owner_example.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "fallback",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_delegatecall/proxy.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "forward",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_delegatecall/storage_example.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "performOperation",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_delegatecall/wallet_delegatecall.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "hasConfirmed",
+    0
+   ],
+   [
+    "access_control",
+    "isOwner",
+    0
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_suicide/BankOfEther.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "kill",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_suicide/EthRoulette.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "kill",
+    1
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_suicide/SuicideMultiTxFeasible.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "run",
+    2
+   ]
+  ]
+ },
+ "evaluation/benchmark/Labeled/proc_unsafe_suicide/SuicideMultiTxInfeasible.sol": {
+  "from": "markers-matched",
+  "stmts": [
+   [
+    "access_control",
+    "run",
+    2
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-OriginDollar/origin-dollar-81431fd3b2aa4c518ffc389844f9708c00b516f0/contracts/contracts/strategies/AaveStrategy.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "withdraw",
+    0
+   ],
+   [
+    "access_control",
+    "withdraw",
+    1
+   ],
+   [
+    "access_control",
+    "withdraw",
+    2
+   ],
+   [
+    "access_control",
+    "withdraw",
+    3
+   ],
+   [
+    "access_control",
+    "withdraw",
+    4
+   ],
+   [
+    "access_control",
+    "withdraw",
+    5
+   ],
+   [
+    "access_control",
+    "withdraw",
+    6
+   ],
+   [
+    "access_control",
+    "withdraw",
+    7
+   ],
+   [
+    "denial_of_service",
+    "safeApproveAllTokens",
+    2
+   ],
+   [
+    "denial_of_service",
+    "safeApproveAllTokens",
+    3
+   ],
+   [
+    "denial_of_service",
+    "safeApproveAllTokens",
+    4
+   ],
+   [
+    "denial_of_service",
+    "safeApproveAllTokens",
+    5
+   ],
+   [
+    "denial_of_service",
+    "safeApproveAllTokens",
+    6
+   ],
+   [
+    "denial_of_service",
+    "safeApproveAllTokens",
+    7
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Bond Appetit-Bond Appetit/bondappetit-protocol-355180f0aca0b29d60d808f761052956b7a3a159/contracts/Investment.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "_governanceTokenPrice",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/SlowMist-Booster-Protocol_\u667a\u80fd\u5b89\u5168\u5ba1\u8ba1\u62a5\u544a/boosterProtocol-946b15629c410d706856584f3aa04001d6a55bd2/contracts/utils/BuybackBooToken.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "buyback",
+    21
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinbae-Pud.Fi Strategy_Bacdai/StrategyBasisBacDaiLp0x31dfcB1C5dF01A27F8b0b5F9cD1585FE92C7970e/contracts/strategies/strategy-basis-farm-base.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    0
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    3
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    4
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    5
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    6
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    7
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    8
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    9
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    10
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    11
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    12
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    13
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    14
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    15
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    16
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    17
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    18
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    19
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    20
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    21
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    22
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    23
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    24
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    25
+   ],
+   [
+    "unchecked_low_level_calls",
+    "harvest",
+    26
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Basic_Attention_Token/basic-attention-token-crowdsale-17a5f8440a256a6dc5d8dd894b9615182c2901b2/BAToken.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "refund",
+    6
+   ],
+   [
+    "integer_overflow",
+    "refund",
+    7
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-GrowthDeFi WHEAT/wheat-v1-core-8360ac0a537589bb974e8a5a169bb3e7c95d2857/contracts/Exchange.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "reentrancy",
+    "convertFundsFromInput",
+    0
+   ],
+   [
+    "reentrancy",
+    "convertFundsFromInput",
+    1
+   ],
+   [
+    "reentrancy",
+    "convertFundsFromInput",
+    2
+   ],
+   [
+    "reentrancy",
+    "convertFundsFromInput",
+    3
+   ],
+   [
+    "reentrancy",
+    "convertFundsFromInput",
+    4
+   ],
+   [
+    "reentrancy",
+    "convertFundsFromInput",
+    5
+   ],
+   [
+    "reentrancy",
+    "convertFundsFromInput",
+    6
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-1inch_Liquidity_Protocol/liquidity-protocol-d3652c992073efed6367ff93f9e8a18dcbd80e9c/contracts/inch/GovernanceMothership.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "other",
+    "notifyFor",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-PoolTogether_LootBox_and_MultipleWinners_Strategy/loot-box-2cbea5a85d53c555e28791df5b264d7b32779eea/contracts/LootBox.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "transferEther",
+    0
+   ],
+   [
+    "access_control",
+    "transferEther",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Arkania Protocol/Code-4fe28aed2e2549ba649ed2edb6a11ef7d2ac73fd/AniaStake.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "redistributeRewards",
+    1
+   ],
+   [
+    "denial_of_service",
+    "redistributeRewards",
+    2
+   ],
+   [
+    "denial_of_service",
+    "redistributeRewards",
+    3
+   ],
+   [
+    "denial_of_service",
+    "redistributeRewards",
+    4
+   ],
+   [
+    "denial_of_service",
+    "redistributeRewards",
+    5
+   ],
+   [
+    "denial_of_service",
+    "redistributeRewards",
+    6
+   ],
+   [
+    "denial_of_service",
+    "redistributeRewards",
+    7
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Yearn Finance-Generic Lender/yearnV2-generic-lender-strat-979ef2f0e5da39ca59a5907c37ba2064fcd6be82/contracts/GenericLender/GenericLenderBase.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "sweep",
+    4
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-YieldProtocol/fyDai-4422fda75931f2bfea49f5041ec90dc026e5c03d/contracts/helpers/ERC20Permit.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "permit",
+    0
+   ],
+   [
+    "front_running",
+    "permit",
+    1
+   ],
+   [
+    "front_running",
+    "permit",
+    2
+   ],
+   [
+    "front_running",
+    "permit",
+    3
+   ],
+   [
+    "front_running",
+    "permit",
+    4
+   ],
+   [
+    "front_running",
+    "permit",
+    5
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-SNX FlashBurn Smart Contract Audit/flashburn-3aa02a3d63d9e0110a5b6669a4a4011ceee3cf2b/packages/contracts/contracts/SNXFlashLoanTool.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "reentrancy",
+    "swap",
+    2
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Golem_Network_Token/golem-crowdfunding-50100b27a7c6841ed430a028d100f5d45ba08fb1/GNTAllocation.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    0
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    1
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    2
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    3
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    4
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    5
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    6
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    7
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    8
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    9
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    10
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    11
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    12
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    13
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    14
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    15
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    16
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    17
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    18
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    19
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    20
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    21
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    22
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    23
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    24
+   ],
+   [
+    "integer_overflow",
+    "GNTAllocation",
+    25
+   ],
+   [
+    "integer_overflow",
+    "unlock",
+    0
+   ],
+   [
+    "integer_overflow",
+    "unlock",
+    1
+   ],
+   [
+    "integer_overflow",
+    "unlock",
+    2
+   ],
+   [
+    "integer_overflow",
+    "unlock",
+    3
+   ],
+   [
+    "integer_overflow",
+    "unlock",
+    4
+   ],
+   [
+    "integer_overflow",
+    "unlock",
+    5
+   ],
+   [
+    "timestamp_dependence",
+    "GNTAllocation",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-Pandora/smart-contract-d0aa3193b8ffcd7fc84481c30e16283837319719/contracts/0.8.x/contracts/libraries/Random.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "bad_randomness",
+    "computerSeed",
+    0
+   ],
+   [
+    "bad_randomness",
+    "computerSeed",
+    1
+   ],
+   [
+    "bad_randomness",
+    "computerSeed",
+    2
+   ],
+   [
+    "bad_randomness",
+    "computerSeed",
+    3
+   ],
+   [
+    "bad_randomness",
+    "computerSeed",
+    4
+   ],
+   [
+    "bad_randomness",
+    "computerSeed",
+    5
+   ],
+   [
+    "bad_randomness",
+    "computerSeed",
+    6
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-dharma-smartwallet/dharma-smart-wallet-b1d510d03b97a9c8457b9c0b9c91568a09ccc95d/contracts/factories/smart-wallet/DharmaSmartWalletFactoryV1.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    0
+   ],
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    1
+   ],
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    2
+   ],
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    3
+   ],
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    4
+   ],
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    5
+   ],
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    6
+   ],
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    7
+   ],
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    8
+   ],
+   [
+    "denial_of_service",
+    "_getSaltAndTarget",
+    9
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Inspex-SpookySwap Integration & Fantom Expansion/bsc-alpaca-contract-4553a34a6dcfcfbf7aebc693bb5c5c6074c73129/contracts/6/protocol/strategies/spookyswap/SpookySwapStrategyAddBaseTokenOnly.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "execute",
+    0
+   ],
+   [
+    "front_running",
+    "execute",
+    1
+   ],
+   [
+    "front_running",
+    "execute",
+    2
+   ],
+   [
+    "front_running",
+    "execute",
+    3
+   ],
+   [
+    "front_running",
+    "execute",
+    4
+   ],
+   [
+    "front_running",
+    "execute",
+    5
+   ],
+   [
+    "front_running",
+    "execute",
+    6
+   ],
+   [
+    "front_running",
+    "execute",
+    7
+   ],
+   [
+    "front_running",
+    "execute",
+    8
+   ],
+   [
+    "front_running",
+    "execute",
+    9
+   ],
+   [
+    "front_running",
+    "execute",
+    10
+   ],
+   [
+    "front_running",
+    "execute",
+    11
+   ],
+   [
+    "front_running",
+    "execute",
+    12
+   ],
+   [
+    "front_running",
+    "execute",
+    13
+   ],
+   [
+    "front_running",
+    "execute",
+    14
+   ],
+   [
+    "front_running",
+    "execute",
+    15
+   ],
+   [
+    "front_running",
+    "execute",
+    16
+   ],
+   [
+    "front_running",
+    "execute",
+    17
+   ],
+   [
+    "front_running",
+    "execute",
+    18
+   ],
+   [
+    "front_running",
+    "execute",
+    19
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Solidified-Aztec Lido Bridge/aztec-connect-bridges-d5aca13d4d0a17b21eeddf77f49f4c6613461fb0/src/bridges/lido/LidoBridge.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "wrapETH",
+    4
+   ],
+   [
+    "unchecked_low_level_calls",
+    "wrapETH",
+    5
+   ],
+   [
+    "unchecked_low_level_calls",
+    "wrapETH",
+    6
+   ],
+   [
+    "unchecked_low_level_calls",
+    "wrapETH",
+    8
+   ],
+   [
+    "unchecked_low_level_calls",
+    "wrapETH",
+    9
+   ],
+   [
+    "unchecked_low_level_calls",
+    "wrapETH",
+    10
+   ],
+   [
+    "unchecked_low_level_calls",
+    "wrapETH",
+    11
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-COSMOS_Fundraiser/fundraiser-lib-693cf3f32e9fd679216372876dda86fa57a3277e/src/truffle/contracts/Fundraiser.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "Fundraiser",
+    0
+   ],
+   [
+    "integer_overflow",
+    "Fundraiser",
+    1
+   ],
+   [
+    "integer_overflow",
+    "Fundraiser",
+    2
+   ],
+   [
+    "integer_overflow",
+    "Fundraiser",
+    3
+   ],
+   [
+    "integer_overflow",
+    "Fundraiser",
+    4
+   ],
+   [
+    "integer_overflow",
+    "adjustRate",
+    0
+   ],
+   [
+    "integer_overflow",
+    "donate",
+    0
+   ],
+   [
+    "integer_overflow",
+    "donate",
+    1
+   ],
+   [
+    "integer_overflow",
+    "donate",
+    2
+   ],
+   [
+    "integer_overflow",
+    "donate",
+    3
+   ],
+   [
+    "integer_overflow",
+    "donate",
+    4
+   ],
+   [
+    "integer_overflow",
+    "donate",
+    5
+   ],
+   [
+    "integer_overflow",
+    "donate",
+    6
+   ],
+   [
+    "integer_overflow",
+    "donate",
+    7
+   ],
+   [
+    "integer_overflow",
+    "fallback",
+    0
+   ],
+   [
+    "integer_overflow",
+    "halt",
+    0
+   ],
+   [
+    "integer_overflow",
+    "halt",
+    1
+   ],
+   [
+    "integer_overflow",
+    "kill",
+    0
+   ],
+   [
+    "integer_overflow",
+    "unhalt",
+    0
+   ],
+   [
+    "integer_overflow",
+    "unhalt",
+    1
+   ],
+   [
+    "reentrancy",
+    "donate",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-0x_v3_Staking/0x-monorepo-b8e01d7be535196a3145a431291183ecfbb333c6/contracts/staking/contracts/src/sys/MixinScheduler.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "_goToNextEpoch",
+    2
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-DSG/core-6f607f77698936e132e4e9b5cb4d75580636d919/contracts/libraries/Random.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "bad_randomness",
+    "computerSeed",
+    0
+   ],
+   [
+    "bad_randomness",
+    "computerSeed",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-Primitive/rmm-core-5dcf4306fc32fb9a4e3c154deb86f6b9d513c344/contracts/libraries/Transfers.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "safeTransfer",
+    0
+   ],
+   [
+    "unchecked_low_level_calls",
+    "safeTransfer",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Runtime_V\u0435rification-GnosisSafe/safe-contracts-427d6f7e779431333c54bcb4d4cde31e4d57ce96/contracts/base/OwnerManager.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "addOwnerWithThreshold",
+    0
+   ],
+   [
+    "front_running",
+    "addOwnerWithThreshold",
+    1
+   ],
+   [
+    "front_running",
+    "addOwnerWithThreshold",
+    2
+   ],
+   [
+    "front_running",
+    "addOwnerWithThreshold",
+    3
+   ],
+   [
+    "front_running",
+    "addOwnerWithThreshold",
+    4
+   ],
+   [
+    "front_running",
+    "addOwnerWithThreshold",
+    5
+   ],
+   [
+    "front_running",
+    "addOwnerWithThreshold",
+    6
+   ],
+   [
+    "integer_overflow",
+    "addOwnerWithThreshold",
+    4
+   ],
+   [
+    "integer_overflow",
+    "removeOwner",
+    0
+   ],
+   [
+    "integer_overflow",
+    "removeOwner",
+    5
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/SlowMist-ForTube2.0 Smart Contract Security Audit Report/bond-854527d0ea7ad2ddd3504b4d4ae3fcb57cb6445d/contracts/PRA.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "reentrancy",
+    "lock",
+    0
+   ],
+   [
+    "reentrancy",
+    "lock",
+    1
+   ],
+   [
+    "reentrancy",
+    "lock",
+    2
+   ],
+   [
+    "reentrancy",
+    "lock",
+    3
+   ],
+   [
+    "reentrancy",
+    "lock",
+    4
+   ],
+   [
+    "reentrancy",
+    "lock",
+    5
+   ],
+   [
+    "reentrancy",
+    "lock",
+    6
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Kyber Network-V1/dao_sc-616906abeed505f8d29186e147eb6736a914f49a/EpochVotingPowerStrategy.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "handleWithdrawal",
+    0
+   ],
+   [
+    "denial_of_service",
+    "handleWithdrawal",
+    1
+   ],
+   [
+    "denial_of_service",
+    "handleWithdrawal",
+    2
+   ],
+   [
+    "denial_of_service",
+    "handleWithdrawal",
+    3
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Retreeb/staking-platform-de6c61f7559d9405ff6a764e8c0becdae8630ff7/StakingPlatform.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "_percentageTimeRemaining",
+    2
+   ],
+   [
+    "timestamp_dependence",
+    "_percentageTimeRemaining",
+    4
+   ],
+   [
+    "timestamp_dependence",
+    "_updateRewards",
+    1
+   ],
+   [
+    "timestamp_dependence",
+    "deposit",
+    4
+   ],
+   [
+    "timestamp_dependence",
+    "startStaking",
+    2
+   ],
+   [
+    "timestamp_dependence",
+    "startStaking",
+    3
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/ImmuneBytes-LeadWallet Final Audit Report/LEAD-Stake-DApp-Backend-298d3157c32147bf5432b376e39b436381d5e8e8/ERC20.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "transfer",
+    0
+   ],
+   [
+    "access_control",
+    "transfer",
+    1
+   ],
+   [
+    "access_control",
+    "transfer",
+    2
+   ],
+   [
+    "access_control",
+    "transfer",
+    3
+   ],
+   [
+    "access_control",
+    "transfer",
+    4
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-AAVE-ParaSwap Adapter/aave-protocol-v2-14e2ab47d95f42ec5ee486f367067e78a7588878/contracts/adapters/BaseParaSwapAdapter.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "_pullAToken",
+    3
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Solidity_Finance-OKLG - Smart Contract/contracts-e167d0d742d21bcc62d7a5b770a1f0ed1cf31eca/contracts/OKLGAtomicSwap.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "setOracleAddress",
+    4
+   ],
+   [
+    "denial_of_service",
+    "setOracleAddress",
+    5
+   ],
+   [
+    "denial_of_service",
+    "setOracleAddress",
+    6
+   ],
+   [
+    "denial_of_service",
+    "setOracleAddress",
+    7
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Chainsulting-DSLA Protocol-project1/Stacktical/DSLA Token Smart Contract/contracts/DSLA/LockupToken.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "constructor",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-Kalmar/leverage-yield-contracts-ad08aef5a2281639a3226f31d4d8d5aaba73967e/contracts/MasterChefGoblinConfig.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "isStable",
+    12
+   ],
+   [
+    "integer_overflow",
+    "isStable",
+    13
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-PoolTogether_Pods/pods-v3-contracts-879dc8b911fc506dd6bead1f36eade919ccfea57/contracts/TokenDrop.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "initialize",
+    0
+   ],
+   [
+    "access_control",
+    "initialize",
+    1
+   ],
+   [
+    "access_control",
+    "initialize",
+    2
+   ],
+   [
+    "reentrancy",
+    "claim",
+    0
+   ],
+   [
+    "reentrancy",
+    "claim",
+    1
+   ],
+   [
+    "reentrancy",
+    "claim",
+    2
+   ],
+   [
+    "reentrancy",
+    "claim",
+    3
+   ],
+   [
+    "reentrancy",
+    "claim",
+    4
+   ],
+   [
+    "reentrancy",
+    "claim",
+    5
+   ],
+   [
+    "reentrancy",
+    "claim",
+    6
+   ],
+   [
+    "reentrancy",
+    "claim",
+    7
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinfabrik-Avalaunch Audit Allocation Staking and Sales/xava-protocol-fd252f8b9b0283d245d9d561130fe789ff08dfe9/contracts/Admin.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "removeAdmin",
+    0
+   ],
+   [
+    "denial_of_service",
+    "removeAdmin",
+    1
+   ],
+   [
+    "denial_of_service",
+    "removeAdmin",
+    2
+   ],
+   [
+    "denial_of_service",
+    "removeAdmin",
+    3
+   ],
+   [
+    "denial_of_service",
+    "removeAdmin",
+    4
+   ],
+   [
+    "denial_of_service",
+    "removeAdmin",
+    5
+   ],
+   [
+    "denial_of_service",
+    "removeAdmin",
+    6
+   ],
+   [
+    "denial_of_service",
+    "removeAdmin",
+    7
+   ],
+   [
+    "denial_of_service",
+    "removeAdmin",
+    8
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Rocketpool/rocketpool-2.5-Tokenomics-updates/contracts/contract/token/RocketTokenRETH.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "burn",
+    0
+   ],
+   [
+    "front_running",
+    "burn",
+    1
+   ],
+   [
+    "front_running",
+    "burn",
+    2
+   ],
+   [
+    "front_running",
+    "burn",
+    3
+   ],
+   [
+    "front_running",
+    "burn",
+    4
+   ],
+   [
+    "front_running",
+    "burn",
+    5
+   ],
+   [
+    "front_running",
+    "burn",
+    6
+   ],
+   [
+    "front_running",
+    "burn",
+    7
+   ],
+   [
+    "front_running",
+    "burn",
+    8
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-AaveV3/code/aave-v3-core-14f6148e21b477d78347db6a1603039c9559e275/contracts/protocol/libraries/configuration/UserConfiguration.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "isUsingAsCollateralOne",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-DeFi_Saver/defisaver-v3-contracts-cb29669a84c2d6fffaf2231c0938eb407c060919/contracts/actions/compound/helpers/CompHelper.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "enterMarket",
+    0
+   ],
+   [
+    "unchecked_low_level_calls",
+    "enterMarket",
+    1
+   ],
+   [
+    "unchecked_low_level_calls",
+    "enterMarket",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "exitMarket",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Endaoment/endaoment-contracts-f60aa253d3d869ad6460877f23e6092acb313add/Fund.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "reentrancy",
+    "finalizeGrant",
+    0
+   ],
+   [
+    "reentrancy",
+    "finalizeGrant",
+    1
+   ],
+   [
+    "reentrancy",
+    "finalizeGrant",
+    2
+   ],
+   [
+    "reentrancy",
+    "finalizeGrant",
+    3
+   ],
+   [
+    "reentrancy",
+    "finalizeGrant",
+    4
+   ],
+   [
+    "reentrancy",
+    "finalizeGrant",
+    5
+   ],
+   [
+    "reentrancy",
+    "finalizeGrant",
+    6
+   ],
+   [
+    "reentrancy",
+    "finalizeGrant",
+    7
+   ],
+   [
+    "reentrancy",
+    "finalizeGrant",
+    8
+   ],
+   [
+    "reentrancy",
+    "finalizeGrant",
+    9
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Decentraland_MANA_Token/mana-a13905356378cc0153dd3c2153c8ceae6400970d/ContinuousCrowdsale.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "buyTokens",
+    6
+   ],
+   [
+    "integer_overflow",
+    "checkContinuousPurchase",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinspect-Incognito Audit/bridge-eth-4879219669a38d601265582f815596b6775855b6/bridge/contracts/transparentUpgraded.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "claim",
+    0
+   ],
+   [
+    "access_control",
+    "claim",
+    1
+   ],
+   [
+    "access_control",
+    "claim",
+    2
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Optimism/contracts-18e128343731b9bde23812ce932e24d81440b6b7/contracts/optimistic-ethereum/OVM/bridge/tokens/OVM_L1ERC20Gateway.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "_handleFinalizeWithdrawal",
+    0
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_handleInitiateDeposit",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/New_Alchemy_Security_Audit-ICOVO Smart Contract Audit/DAICOVO-417b33a6159a21df73221dbdc942cbd73a9c2b06/IndividuallyCappedCrowdsale.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "setGroupCap",
+    0
+   ],
+   [
+    "denial_of_service",
+    "setGroupCap",
+    1
+   ],
+   [
+    "denial_of_service",
+    "setGroupCap",
+    2
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Yearn Finance-Yearn Protocol V1/yearn-protocol-9ff0dc0ea73642c529383d0675930a41bf033295/contracts/vaults/yWETH.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "reentrancy",
+    "depositETH",
+    0
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    1
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    2
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    3
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    4
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    5
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    6
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    7
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    8
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    9
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    10
+   ],
+   [
+    "reentrancy",
+    "depositETH",
+    11
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    0
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    1
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    2
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    3
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    4
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    5
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    6
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    7
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    8
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    9
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    10
+   ],
+   [
+    "reentrancy",
+    "withdrawETH",
+    11
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Recoverable_Wallet/recoverable-wallet-2207f5a7cc3b2607f7f97a769fbca7fe9235952b/contracts/source/recoverable-wallet.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "accept_ownership",
+    0
+   ],
+   [
+    "front_running",
+    "accept_ownership",
+    1
+   ],
+   [
+    "front_running",
+    "accept_ownership",
+    2
+   ],
+   [
+    "front_running",
+    "accept_ownership",
+    3
+   ],
+   [
+    "front_running",
+    "add_recovery_address",
+    0
+   ],
+   [
+    "front_running",
+    "add_recovery_address",
+    1
+   ],
+   [
+    "front_running",
+    "add_recovery_address",
+    2
+   ],
+   [
+    "front_running",
+    "cancel_ownership_transfer",
+    0
+   ],
+   [
+    "front_running",
+    "cancel_ownership_transfer",
+    1
+   ],
+   [
+    "front_running",
+    "cancel_ownership_transfer",
+    2
+   ],
+   [
+    "front_running",
+    "cancel_recovery",
+    0
+   ],
+   [
+    "front_running",
+    "cancel_recovery",
+    1
+   ],
+   [
+    "front_running",
+    "finish_recovery",
+    0
+   ],
+   [
+    "front_running",
+    "finish_recovery",
+    1
+   ],
+   [
+    "front_running",
+    "finish_recovery",
+    2
+   ],
+   [
+    "front_running",
+    "finish_recovery",
+    3
+   ],
+   [
+    "front_running",
+    "remove_recovery_address",
+    0
+   ],
+   [
+    "front_running",
+    "remove_recovery_address",
+    1
+   ],
+   [
+    "front_running",
+    "start_ownership_transfer",
+    0
+   ],
+   [
+    "front_running",
+    "start_ownership_transfer",
+    1
+   ],
+   [
+    "front_running",
+    "start_ownership_transfer",
+    2
+   ],
+   [
+    "front_running",
+    "start_recovery",
+    0
+   ],
+   [
+    "front_running",
+    "start_recovery",
+    1
+   ],
+   [
+    "front_running",
+    "start_recovery",
+    2
+   ],
+   [
+    "front_running",
+    "start_recovery",
+    3
+   ],
+   [
+    "front_running",
+    "start_recovery",
+    4
+   ],
+   [
+    "front_running",
+    "start_recovery",
+    5
+   ],
+   [
+    "front_running",
+    "start_recovery",
+    6
+   ],
+   [
+    "front_running",
+    "start_recovery",
+    7
+   ],
+   [
+    "front_running",
+    "start_recovery",
+    8
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-BitSliced Smart Contract/SLICED-Smart-Contract-d243190125c15dbe9628a844f764a5d0e484f3a0/Sliced.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "timestamp_dependence",
+    "sendTokens",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinfabrik-Worldbit Token Sale Smart Contract Audit/ico-445cc0c28894a85cb58f54631666deafdd35d859/contracts/TokenTranchePricing.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    0
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    1
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    2
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    3
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    4
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    5
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    6
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    7
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    8
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    9
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    10
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    11
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    12
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    13
+   ],
+   [
+    "integer_overflow",
+    "TokenTranchePricing",
+    14
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinfabrik-Beluga Pay (BBI) Security Audit/contractBBIT-master/bbi.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "fallback",
+    0
+   ],
+   [
+    "integer_overflow",
+    "buyBBITokens",
+    4
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Tenderize/tender-core-1fd606141625171fe792045ae9233890262d2d62/contracts/tenderizer/integrations/livepeer/Livepeer.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "_claimSecondaryRewards",
+    12
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_withdraw",
+    2
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinbae-Barnbridge_YieldFarming/YieldFarm0xB3F7abF8FA1Df0fF61C5AC38d35e20490419f4bb/contracts/YieldFarm.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "massHarvest",
+    4
+   ],
+   [
+    "denial_of_service",
+    "massHarvest",
+    5
+   ],
+   [
+    "denial_of_service",
+    "massHarvest",
+    6
+   ],
+   [
+    "denial_of_service",
+    "massHarvest",
+    7
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-PoolTogether_Sushi_and_Yearn_V2_Yield_Sources/pooltogether-yearnv2-yield-source-a34857f1555908a6263d2ebd189f0cb40e1858da/contracts/yield-source/YearnV2YieldSource.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "reentrancy",
+    "supplyTokenTo",
+    0
+   ],
+   [
+    "reentrancy",
+    "supplyTokenTo",
+    1
+   ],
+   [
+    "reentrancy",
+    "supplyTokenTo",
+    2
+   ],
+   [
+    "reentrancy",
+    "supplyTokenTo",
+    3
+   ],
+   [
+    "reentrancy",
+    "supplyTokenTo",
+    4
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Pickle Finance-Strategy-Curve-scrv-v4_1/protocol-master/strategy-curve-scrv-v4_1.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "harvest",
+    0
+   ],
+   [
+    "front_running",
+    "harvest",
+    1
+   ],
+   [
+    "front_running",
+    "harvest",
+    2
+   ],
+   [
+    "front_running",
+    "harvest",
+    3
+   ],
+   [
+    "front_running",
+    "harvest",
+    4
+   ],
+   [
+    "front_running",
+    "harvest",
+    5
+   ],
+   [
+    "front_running",
+    "harvest",
+    6
+   ],
+   [
+    "front_running",
+    "harvest",
+    7
+   ],
+   [
+    "front_running",
+    "harvest",
+    8
+   ],
+   [
+    "front_running",
+    "harvest",
+    9
+   ],
+   [
+    "front_running",
+    "harvest",
+    10
+   ],
+   [
+    "front_running",
+    "harvest",
+    11
+   ],
+   [
+    "front_running",
+    "harvest",
+    12
+   ],
+   [
+    "front_running",
+    "harvest",
+    13
+   ],
+   [
+    "front_running",
+    "harvest",
+    14
+   ],
+   [
+    "front_running",
+    "harvest",
+    15
+   ],
+   [
+    "front_running",
+    "harvest",
+    16
+   ],
+   [
+    "front_running",
+    "harvest",
+    17
+   ],
+   [
+    "front_running",
+    "harvest",
+    18
+   ],
+   [
+    "front_running",
+    "harvest",
+    19
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-iExec_RLC_Token/rlc-token-3d9aa99ba33bb035c59740a621b1f21cd45cbac5/Crowdsale.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "Crowdsale",
+    0
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    1
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    2
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    3
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    4
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    5
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    6
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    7
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    8
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    9
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    10
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    11
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    12
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    13
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    14
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    15
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    16
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    17
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    18
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    19
+   ],
+   [
+    "integer_overflow",
+    "Crowdsale",
+    20
+   ],
+   [
+    "integer_overflow",
+    "closeCrowdsaleForRefund",
+    0
+   ],
+   [
+    "integer_overflow",
+    "fallback",
+    0
+   ],
+   [
+    "integer_overflow",
+    "finalizeTEST",
+    0
+   ],
+   [
+    "integer_overflow",
+    "finalizeTEST",
+    1
+   ],
+   [
+    "integer_overflow",
+    "finalizeTEST",
+    2
+   ],
+   [
+    "integer_overflow",
+    "finalizeTEST",
+    3
+   ],
+   [
+    "integer_overflow",
+    "finalizeTEST",
+    4
+   ],
+   [
+    "integer_overflow",
+    "finalizeTEST",
+    5
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    0
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    1
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    2
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    3
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    4
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    5
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    6
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    7
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    8
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    9
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    10
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC",
+    11
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    0
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    1
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    2
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    3
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    4
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    5
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    6
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    7
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    8
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    9
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    10
+   ],
+   [
+    "integer_overflow",
+    "receiveETH",
+    11
+   ],
+   [
+    "timestamp_dependence",
+    "Crowdsale",
+    11
+   ],
+   [
+    "timestamp_dependence",
+    "finalize",
+    0
+   ],
+   [
+    "timestamp_dependence",
+    "receiveETH",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/BlockSec-blocksec_stnd_v1.7_signed/standard-evm-d7c016ca098a4e5a554583c499fc0cead4db7088/contracts/pools/liquidation/Liquidator.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "distribute",
+    3
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-AirSwap/airswap-protocols-b87d292aaf6e28ede564b7ea28ece39219994607/source/swap/contracts/Swap.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "cancel",
+    0
+   ],
+   [
+    "denial_of_service",
+    "cancel",
+    1
+   ],
+   [
+    "denial_of_service",
+    "cancel",
+    2
+   ],
+   [
+    "denial_of_service",
+    "cancel",
+    3
+   ],
+   [
+    "denial_of_service",
+    "cancel",
+    4
+   ],
+   [
+    "denial_of_service",
+    "cancel",
+    5
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-ampleforth/market-oracle-888fccaf05786f3f7f49e18ff040f911d44906f4/contracts/MarketOracle.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "removeSourceAtIndex",
+    3
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    0
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    1
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    2
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    3
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    4
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    5
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    6
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    7
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    8
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    9
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    10
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    11
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    12
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    13
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    14
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume",
+    15
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Amplify Smart Contract/contracts-d8af5f11f3b6ab59d09a56ebc229012900dc1cc8/protocol/contracts/ERC20/ERC20.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "approve",
+    0
+   ],
+   [
+    "front_running",
+    "approve",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-KOK Token Smart Contract Audit/ERC-20-55a501fde12e782b99fe9d5756388c0de82f45ba/contract.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "start",
+    0
+   ],
+   [
+    "access_control",
+    "stop",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Fei_Protocol/fei-protocol-core-29aeefddd97f31c7f2a598fb3dca3ef24dc0beb4/Pool.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "burnFrom",
+    0
+   ],
+   [
+    "access_control",
+    "burnFrom",
+    1
+   ],
+   [
+    "access_control",
+    "burnFrom",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_deposit",
+    2
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_withdraw",
+    2
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-StudentCoin/stc-erc20-v2-412905ffa414c34b75fa4c52e5993318b2a5f067/STCERC20.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "batchTransfer",
+    3
+   ],
+   [
+    "denial_of_service",
+    "batchTransfer",
+    4
+   ],
+   [
+    "denial_of_service",
+    "batchTransfer",
+    5
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/BlockSec-blocksec_impossible_finance_swap_v1.2/impossible-swap-core-29aaef89f996acdbee92b67c4d95fb608dc8b876/contracts/ImpossibleWrappedToken.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "deposit",
+    0
+   ],
+   [
+    "front_running",
+    "deposit",
+    1
+   ],
+   [
+    "front_running",
+    "deposit",
+    2
+   ],
+   [
+    "front_running",
+    "deposit",
+    3
+   ],
+   [
+    "front_running",
+    "deposit",
+    4
+   ],
+   [
+    "front_running",
+    "deposit",
+    5
+   ],
+   [
+    "reentrancy",
+    "deposit",
+    0
+   ],
+   [
+    "reentrancy",
+    "deposit",
+    1
+   ],
+   [
+    "reentrancy",
+    "deposit",
+    2
+   ],
+   [
+    "reentrancy",
+    "deposit",
+    3
+   ],
+   [
+    "reentrancy",
+    "deposit",
+    4
+   ],
+   [
+    "reentrancy",
+    "deposit",
+    5
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Lido-WstETH/lido-dao-ea6fa222004b88e6a24b566a51e5b56b0079272d/contracts/0.6.12/WstETH.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "unwrap",
+    3
+   ],
+   [
+    "unchecked_low_level_calls",
+    "wrap",
+    3
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-MetaGameStarter Smart Contract/Tokenomics-Contracts-f3899d0a31dbb7386eacb7efefbff2ac32ce7cbb/contracts/Staking/LockedStakingRewards.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "constructor",
+    0
+   ],
+   [
+    "denial_of_service",
+    "constructor",
+    1
+   ],
+   [
+    "denial_of_service",
+    "constructor",
+    2
+   ],
+   [
+    "denial_of_service",
+    "constructor",
+    3
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-Duet/duet-collateral-contracts-92452dad092d6b5f76713484e30159b5fa75ea80/contracts/DYTokenERC20.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "depositTo",
+    0
+   ],
+   [
+    "front_running",
+    "depositTo",
+    1
+   ],
+   [
+    "front_running",
+    "depositTo",
+    2
+   ],
+   [
+    "front_running",
+    "depositTo",
+    3
+   ],
+   [
+    "front_running",
+    "depositTo",
+    4
+   ],
+   [
+    "front_running",
+    "depositTo",
+    5
+   ],
+   [
+    "front_running",
+    "depositTo",
+    6
+   ],
+   [
+    "front_running",
+    "depositTo",
+    7
+   ],
+   [
+    "front_running",
+    "depositTo",
+    8
+   ],
+   [
+    "front_running",
+    "depositTo",
+    9
+   ],
+   [
+    "front_running",
+    "depositTo",
+    10
+   ],
+   [
+    "front_running",
+    "depositTo",
+    11
+   ],
+   [
+    "front_running",
+    "depositTo",
+    12
+   ],
+   [
+    "front_running",
+    "depositTo",
+    13
+   ],
+   [
+    "front_running",
+    "depositTo",
+    14
+   ],
+   [
+    "front_running",
+    "depositTo",
+    15
+   ],
+   [
+    "front_running",
+    "depositTo",
+    16
+   ],
+   [
+    "front_running",
+    "depositTo",
+    17
+   ],
+   [
+    "front_running",
+    "depositTo",
+    18
+   ],
+   [
+    "front_running",
+    "depositTo",
+    19
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Zer0_zBanc/zBanc-48da0ac1eebbe31a74742f1ae4281b156f03a4bc/solidity/contracts/converter/types/liquid-token/DynamicLiquidTokenConverter.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "reduceWeight",
+    0
+   ],
+   [
+    "front_running",
+    "reduceWeight",
+    1
+   ],
+   [
+    "front_running",
+    "reduceWeight",
+    2
+   ],
+   [
+    "reentrancy",
+    "reduceWeight",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-Timvi Governance Token and Distribution DAO Smart Contract Audit/Timvi-Governance-a6e5929701b5da5ef9980b668216410245da59b7/Distribution.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "notifyRewardAmount",
+    7
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Blockchain Labs NZ-SynchroLife/synchrocoin-contracts-master/contracts/Migrations.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "Migrations",
+    0
+   ],
+   [
+    "access_control",
+    "setCompleted",
+    0
+   ],
+   [
+    "access_control",
+    "upgrade",
+    0
+   ],
+   [
+    "access_control",
+    "upgrade",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Fuel_Token/FUEL-Contracts-3717b751bb2fa57ae300776a93ee4d7d7beb2c07/FuelCrowdfund.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "closeCrowdfund",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Solidified-2Key [14.10.2019]/contracts-de171eb80e9ce1c6566a5d782f0a0549ab0151ad/contracts/2key/singleton-contracts/TwoKeyMaintainersRegistry.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "addMaintainers",
+    2
+   ],
+   [
+    "denial_of_service",
+    "addMaintainers",
+    3
+   ],
+   [
+    "denial_of_service",
+    "addMaintainers",
+    4
+   ],
+   [
+    "denial_of_service",
+    "addMaintainers",
+    5
+   ],
+   [
+    "denial_of_service",
+    "removeMaintainers",
+    2
+   ],
+   [
+    "denial_of_service",
+    "removeMaintainers",
+    3
+   ],
+   [
+    "denial_of_service",
+    "removeMaintainers",
+    4
+   ],
+   [
+    "denial_of_service",
+    "removeMaintainers",
+    5
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-1inch Exchange Staking Rewards Smart Contract Audit/liquidity-protocol-c9c8bc600e8e7897f70f84b006de601d4f4bcbe3/BaseRewards.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "notifyRewardAmount",
+    9
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Callisto_Network-Monsta Infinite Token Security Audit/moni-smart-contracts-3303268d5456d51a5f7412be8cfca7e3caf73ed5/contracts/presale/MonstaPresale.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "reclaimBNB",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Celo_Contracts_Audit_Release_4/celo-monorepo-f64b4c5b5228ecbf41e3e7cfdbb8c0e9a983eea2/packages/protocol/contracts/identity/IdentityProxy.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "makeCall",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Inspex-Otoro/Otoro-Audit-441f0995a86a421d7062f30abcdf654d86d0013c/contracts/lib/Revealable.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "getShuffledId",
+    8
+   ],
+   [
+    "denial_of_service",
+    "getShuffledId",
+    9
+   ],
+   [
+    "denial_of_service",
+    "getShuffledId",
+    10
+   ],
+   [
+    "denial_of_service",
+    "getShuffledId",
+    11
+   ],
+   [
+    "denial_of_service",
+    "getShuffledId",
+    12
+   ],
+   [
+    "denial_of_service",
+    "getShuffledId",
+    13
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Runtime_V\u0435rification-ElementFinance/elf-contracts-637c6f959315cbb11a164555e588520c7d89122b/contracts/YVaultAssetProxy.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "reentrancy",
+    "reserveDeposit",
+    0
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    1
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    2
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    3
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    4
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    5
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    6
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    7
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    8
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    9
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    10
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    11
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    12
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    13
+   ],
+   [
+    "reentrancy",
+    "reserveDeposit",
+    14
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-Thales Airdrop and Staking Smart Contract Audit/contracts-a7a15db435b70be959f36c64f4367d54d68f3848/VestingEscrow.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "fund",
+    12
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-88mph/88mph-contracts-76cd9d1fc45e65f5d0f686621fe6af85c40aa140/contracts/rewards/xMPH.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "unchecked_low_level_calls",
+    "_deposit",
+    3
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_withdraw",
+    3
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Inspex-YES contracts/YuemmaiRental_YES-contracts-de7684e0f771acefabe4d5f6f3648b81e75e83ff/MarketImpl.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "marketBuy",
+    10
+   ],
+   [
+    "front_running",
+    "marketBuy",
+    19
+   ],
+   [
+    "front_running",
+    "merketSell",
+    11
+   ],
+   [
+    "front_running",
+    "merketSell",
+    16
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PepperSec-POA-Network-Bridge/tokenbridge-contracts-2bf70c7e9fd42968aec2dc352017618907834401/contracts/upgradeable_contracts/native_to_erc20/HomeBridgeNativeToErc.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "onExecuteAffirmation",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-coalichain/CoaliSC-3f0920d650467279f7ceee08776bd74ecadd3237/Main.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "reentrancy",
+    "createBallot",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Balancer_Finance/balancer-core-5d70da92b1bebaa515254d00a9e064ecac9bd18e/contracts/BNum.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "bmul",
+    0
+   ],
+   [
+    "integer_overflow",
+    "bmul",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Burst Token Smart Contract/BURST-Token-33b0e2e7ec14828e000ae95e7d4cef77e0796acd/burst.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "approve",
+    0
+   ],
+   [
+    "front_running",
+    "approve",
+    1
+   ],
+   [
+    "front_running",
+    "approve",
+    2
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-PieDAO-ExperiPie/PieVaults-facf3c246d9c43f5b1e0bad7dc2b0a9a2a2393c5/contracts/facets/Call/CallFacet.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "call",
+    1
+   ],
+   [
+    "denial_of_service",
+    "call",
+    2
+   ],
+   [
+    "denial_of_service",
+    "call",
+    3
+   ],
+   [
+    "denial_of_service",
+    "call",
+    4
+   ],
+   [
+    "denial_of_service",
+    "callNoValue",
+    1
+   ],
+   [
+    "denial_of_service",
+    "callNoValue",
+    2
+   ],
+   [
+    "denial_of_service",
+    "callNoValue",
+    3
+   ],
+   [
+    "denial_of_service",
+    "callNoValue",
+    4
+   ],
+   [
+    "denial_of_service",
+    "removeCaller",
+    4
+   ],
+   [
+    "denial_of_service",
+    "removeCaller",
+    5
+   ],
+   [
+    "denial_of_service",
+    "removeCaller",
+    6
+   ],
+   [
+    "denial_of_service",
+    "removeCaller",
+    7
+   ],
+   [
+    "denial_of_service",
+    "removeCaller",
+    8
+   ],
+   [
+    "denial_of_service",
+    "removeCaller",
+    9
+   ],
+   [
+    "denial_of_service",
+    "removeCaller",
+    10
+   ],
+   [
+    "denial_of_service",
+    "removeCaller",
+    11
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Ground Zero/code/IDO.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "access_control",
+    "claim",
+    0
+   ],
+   [
+    "access_control",
+    "claim",
+    1
+   ],
+   [
+    "access_control",
+    "claim",
+    2
+   ],
+   [
+    "access_control",
+    "claim",
+    3
+   ],
+   [
+    "access_control",
+    "claim",
+    4
+   ],
+   [
+    "access_control",
+    "claim",
+    5
+   ],
+   [
+    "access_control",
+    "claim",
+    6
+   ],
+   [
+    "access_control",
+    "claim",
+    7
+   ],
+   [
+    "access_control",
+    "claim",
+    8
+   ],
+   [
+    "access_control",
+    "claim",
+    9
+   ],
+   [
+    "access_control",
+    "claim",
+    10
+   ],
+   [
+    "access_control",
+    "claimTheInvestments",
+    0
+   ],
+   [
+    "access_control",
+    "claimTheInvestments",
+    1
+   ],
+   [
+    "reentrancy",
+    "claim",
+    0
+   ],
+   [
+    "reentrancy",
+    "claim",
+    1
+   ],
+   [
+    "reentrancy",
+    "claim",
+    2
+   ],
+   [
+    "reentrancy",
+    "claim",
+    3
+   ],
+   [
+    "reentrancy",
+    "claim",
+    4
+   ],
+   [
+    "reentrancy",
+    "claim",
+    5
+   ],
+   [
+    "reentrancy",
+    "claim",
+    6
+   ],
+   [
+    "reentrancy",
+    "claim",
+    7
+   ],
+   [
+    "reentrancy",
+    "claim",
+    8
+   ],
+   [
+    "reentrancy",
+    "claim",
+    9
+   ],
+   [
+    "reentrancy",
+    "claim",
+    10
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimTheInvestments",
+    1
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Growth_Defi_V1/growthdefi-v1-core-761f0a7af73a082ac64498061749db4466673542/contracts/modules/DydxFlashLoanAbstraction.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "denial_of_service",
+    "_requestFlashLoan",
+    5
+   ],
+   [
+    "denial_of_service",
+    "_requestFlashLoan",
+    6
+   ],
+   [
+    "denial_of_service",
+    "_requestFlashLoan",
+    7
+   ],
+   [
+    "denial_of_service",
+    "_requestFlashLoan",
+    8
+   ],
+   [
+    "denial_of_service",
+    "_requestFlashLoan",
+    9
+   ],
+   [
+    "denial_of_service",
+    "_requestFlashLoan",
+    10
+   ],
+   [
+    "denial_of_service",
+    "_requestFlashLoan",
+    11
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Runtime_V\u0435rification-Stakefish_BatchDeposit/eth2-batch-deposit-a4912b2d839305da8447b7cec6b2f09238b90e37/contracts/BatchDeposits.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "front_running",
+    "batchDeposit",
+    0
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    1
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    2
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    3
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    4
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    5
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    6
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    7
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    8
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    9
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    10
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    11
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    12
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    13
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    14
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    15
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    16
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    17
+   ],
+   [
+    "front_running",
+    "batchDeposit",
+    18
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinbae-Barnbridge_Vault/CommunityVault0xA3C299eEE1998F45c20010276684921EBE6423D9/contracts/CommunityVault.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "reentrancy",
+    "setAllowance",
+    0
+   ]
+  ]
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Skale_Token/skale-manager-50c8f4e037f6bf578d62bd752516b17237b55811/contracts/delegation/DelegationRequestManager.sol": {
+  "from": "dappscan",
+  "stmts": [
+   [
+    "integer_overflow",
+    "createRequest",
+    6
+   ],
+   [
+    "integer_overflow",
+    "createRequest",
+    7
+   ],
+   [
+    "integer_overflow",
+    "createRequest",
+    8
+   ]
+  ]
+ }
+}

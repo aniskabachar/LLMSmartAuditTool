@@ -1,0 +1,1717 @@
+=== Thu Dec 10 12:21:32 IST 2026 gpt-oss pass 1 ===
+490 done, 150 to go
+[491/150] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership: stop 1059 tok 13.56s
+[492/150] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stop 1141 tok 13.59s
+[493/150] indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory: stop 1504 tok 13.83s
+[494/150] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox: stop 1520 tok 14.04s
+[495/150] indep__dapp__Trail_of_Bits_OriginDollar__AaveStrategy: stop 1543 tok 14.19s
+[496/150] indep__dapp__SlowMist_Booster_Protocol_智能安全审计报告__BuybackBooToken: stop 1458 tok 14.19s
+[497/150] indep__dapp__Coinbae_Pud_Fi_Strategy_Bacdai__strategy_basis_farm_base: stop 1693 tok 14.2s
+[498/150] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stop 1879 tok 14.22s
+[499/150] indep__dapp__QuillAudits_Bond_Appetit_Bond_Appetit__Investment: stop 1933 tok 14.32s
+[500/150] indep__dapp__Hacken_Arkania_Protocol__AniaStake: stop 1654 tok 14.27s
+[501/150] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase: stop 987 tok 0.78s
+[502/150] indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit: stop 947 tok 0.83s
+[503/150] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly: stop 1215 tok 0.75s
+[504/150] indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool: stop 1663 tok 1.15s
+[505/150] indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stop 1252 tok 1.22s
+[506/150] indep__dapp__consensys_0x_v3_Staking__MixinScheduler: stop 912 tok 0.92s
+[507/150] indep__dapp__PeckShield_DSG__Random: stop 730 tok 0.93s
+[508/150] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1: stop 1267 tok 1.22s
+[509/150] indep__dapp__PeckShield_Pandora__Random: stop 1113 tok 1.27s
+[510/150] indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser: stop 1195 tok 1.12s
+[511/150] indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract: stop 1823 tok 1.31s
+[512/150] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge: stop 1993 tok 1.23s
+[513/150] indep__dapp__Trail_of_Bits_Primitive__Transfers: stop 491 tok 0.6s
+[514/150] indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper: stop 547 tok 0.56s
+[515/150] indep__dapp__Trail_of_Bits_golem__ERC20: stop 460 tok 0.39s
+[516/150] indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA: stop 1188 tok 0.81s
+[517/150] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy: stop 1402 tok 0.87s
+[518/150] indep__dapp__Hacken_Kingdom_Raids__Hero: stop 1136 tok 0.83s
+[519/150] indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20: stop 1334 tok 0.94s
+[520/150] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stop 1104 tok 1.06s
+[521/150] indep__dapp__Hacken_Retreeb__StakingPlatform: stop 1859 tok 1.09s
+[522/150] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig: stop 1257 tok 0.9s
+[523/150] indep__dapp__Runtime_Vеrification_GnosisSafe__OwnerManager: stop 1539 tok 1.29s
+[524/150] indep__dapp__consensys_PoolTogether_Pods__TokenDrop: stop 1509 tok 1.03s
+[525/150] indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap: stop 1832 tok 1.22s
+[526/150] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken: stop 1005 tok 1.39s
+[527/150] indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken: stop 1183 tok 1.45s
+[528/150] indep__dapp__PeckShield_AaveV3__UserConfiguration: stop 1394 tok 0.63s
+[529/150] indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin: stop 896 tok 0.96s
+[530/150] indep__dapp__Hacken_Mate__UniswapHandler: stop 1016 tok 0.87s
+[531/150] indep__dapp__consensys_DeFi_Saver__CompHelper: stop 753 tok 0.83s
+[532/150] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper: stop 1097 tok 0.54s
+[533/150] indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale: stop 926 tok 0.97s
+[534/150] indep__dapp__openzeppelin_Endaoment__Fund: stop 1260 tok 1.26s
+[535/150] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded: stop 1802 tok 0.87s
+[536/150] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway: stop 954 tok 1.21s
+[537/150] indep__dapp__consensys_Rocketpool__RocketTokenRETH: stop 1798 tok 1.58s
+[538/150] indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing: stop 997 tok 0.7s
+[539/150] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale: stop 780 tok 1.18s
+[540/150] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced: stop 1683 tok 0.99s
+[541/150] indep__dapp__openzeppelin_Notional__EscrowStorage: stop 1268 tok 0.95s
+[542/150] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1: stop 2047 tok 0.88s
+[543/150] indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource: stop 2131 tok 1.34s
+[544/150] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet: stop 2047 tok 1.4s
+[545/150] indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale: stop 2687 tok 1.87s
+[546/150] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi: stop 2439 tok 1.76s
+[547/150] indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm: stop 1868 tok 1.25s
+[548/150] indep__dapp__Hacken_Tenderize__Livepeer: stop 1827 tok 1.55s
+[549/150] indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20: stop 1147 tok 0.63s
+[550/150] indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH: stop 2017 tok 2.25s
+[551/150] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator: stop 818 tok 2.13s
+[552/150] indep__dapp__openzeppelin_Fei_Protocol__Pool: stop 1938 tok 1.03s
+[553/150] indep__dapp__Hacken_StudentCoin__STCERC20: stop 677 tok 0.92s
+[554/150] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle: stop 1205 tok 1.1s
+[555/150] indep__dapp__QuillAudits_Lido_WstETH__WstETH: stop 1422 tok 1.89s
+[556/150] indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter: stop 1467 tok 1.38s
+[557/150] indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: stop 682 tok 0.95s
+[558/150] indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code: stop 1640 tok 5.1s
+[559/150] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: stop 2126 tok 1.64s
+[560/150] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards: stop 1772 tok 1.76s
+[561/150] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution: stop 1546 tok 0.96s
+[562/150] indep__dapp__PeckShield_AirSwap__Swap: stop 2011 tok 1.24s
+[563/150] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken: stop 1617 tok 1.22s
+[564/150] indep__dapp__PeckShield_Duet__DYTokenERC20: stop 1146 tok 0.82s
+[565/150] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy: stop 615 tok 0.83s
+[566/150] indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos: stop 1911 tok 1.23s
+[567/150] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund: stop 1136 tok 1.01s
+[568/150] indep__dapp__QuillAudits_1inch_token__ERC20Permit: stop 815 tok 0.73s
+[569/150] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry: stop 1336 tok 1.27s
+[570/150] indep__dapp__Inspex_YES_contracts__MarketImpl: stop 1226 tok 0.58s
+[571/150] indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stop 1899 tok 1.81s
+[572/150] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow: stop 1565 tok 1.08s
+[573/150] indep__dapp__Inspex_Otoro__Revealable: stop 1331 tok 0.85s
+[574/150] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale: stop 1382 tok 1.37s
+[575/150] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: stop 1076 tok 1.05s
+[576/150] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy: stop 1858 tok 1.73s
+[577/150] indep__dapp__Hacken_Crodex__StakingRewardsFactory: stop 1147 tok 0.98s
+[578/150] indep__dapp__consensys_Balancer_Finance__BNum: stop 1302 tok 0.62s
+[579/150] indep__dapp__QuillAudits_coalichain__Main: stop 1210 tok 1.26s
+[580/150] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin: stop 734 tok 2.01s
+[581/150] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet: stop 1255 tok 0.85s
+[582/150] indep__oz__access_AccessControlEnumerable: stop 654 tok 0.42s
+[583/150] indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: stop 1192 tok 0.99s
+[584/150] indep__dapp__Hacken_CGU__CGUToken: stop 1426 tok 1.25s
+[585/150] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction: stop 1381 tok 0.78s
+[586/150] indep__oz__access_Ownable: stop 596 tok 0.53s
+[587/150] indep__dapp__Hacken_Ground_Zero__IDO: stop 1857 tok 1.27s
+[588/150] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault: stop 640 tok 0.73s
+[589/150] indep__oz__crosschain_amb_LibAMB: stop 504 tok 0.57s
+[590/150] indep__oz__access_Ownable2Step: stop 677 tok 0.84s
+[591/150] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: stop 1433 tok 1.37s
+[592/150] indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2: stop 518 tok 0.68s
+[593/150] indep__oz__crosschain_optimism_LibOptimism: stop 488 tok 0.5s
+[594/150] indep__dapp__Trail_of_Bits_88mph__xMPH: stop 2012 tok 1.26s
+[595/150] indep__oz__crosschain_arbitrum_LibArbitrumL2: stop 534 tok 0.5s
+[596/150] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild: stop 817 tok 0.9s
+[597/150] indep__oz__finance_VestingWallet: stop 1163 tok 0.93s
+[598/150] indep__oz__governance_extensions_GovernorPreventLateQuorum: stop 882 tok 0.82s
+[599/150] indep__oz__governance_extensions_GovernorVotes: stop 675 tok 0.71s
+[600/150] indep__oz__governance_extensions_GovernorVotesComp: stop 653 tok 0.68s
+[601/150] indep__dapp__consensys_Skale_Token__DelegationRequestManager: stop 1442 tok 1.74s
+[602/150] indep__oz__governance_extensions_GovernorTimelockControl: stop 1287 tok 0.64s
+[603/150] indep__oz__proxy_Clones: stop 971 tok 0.67s
+[604/150] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits: stop 1588 tok 1.91s
+[605/150] indep__oz__governance_extensions_GovernorTimelockCompound: stop 1851 tok 1.55s
+[606/150] indep__oz__proxy_utils_UUPSUpgradeable: stop 684 tok 0.48s
+[607/150] indep__oz__security_PullPayment: stop 509 tok 0.63s
+[608/150] indep__oz__proxy_Proxy: stop 659 tok 1.0s
+[609/150] indep__oz__proxy_ERC1967_ERC1967Proxy: stop 517 tok 1.04s
+[610/150] indep__oz__governance_utils_Votes: stop 1624 tok 0.88s
+[611/150] indep__oz__token_ERC1155_extensions_ERC1155Pausable: stop 576 tok 0.69s
+[612/150] indep__oz__token_ERC20_extensions_ERC20Burnable: stop 536 tok 0.64s
+[613/150] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply: stop 470 tok 0.42s
+[614/150] indep__oz__token_ERC721_extensions_ERC721Burnable: stop 522 tok 0.5s
+[615/150] indep__oz__token_ERC721_utils_ERC721Holder: stop 459 tok 0.41s
+[616/150] indep__oz__metatx_ERC2771Context: stop 708 tok 0.49s
+[617/150] indep__oz__governance_IGovernor: stop 1168 tok 0.82s
+[618/150] indep__oz__security_ReentrancyGuard: stop 542 tok 0.5s
+[619/150] indep__oz__utils_Create2: stop 659 tok 0.4s
+[620/150] indep__oz__utils_Base64: stop 843 tok 0.64s
+[621/150] indep__oz__token_ERC20_extensions_ERC20Pausable: stop 478 tok 0.63s
+[622/150] indep__oz__token_ERC20_extensions_ERC20Snapshot: stop 1140 tok 0.84s
+[623/150] indep__oz__token_ERC721_extensions_ERC721URIStorage: stop 743 tok 0.73s
+[624/150] indep__oz__token_ERC1155_extensions_ERC1155Supply: stop 714 tok 0.47s
+[625/150] indep__oz__utils_escrow_Escrow: stop 661 tok 0.74s
+[626/150] indep__oz__token_ERC20_extensions_ERC20Permit: stop 803 tok 0.64s
+[627/150] indep__oz__utils_escrow_RefundEscrow: stop 866 tok 0.8s
+[628/150] indep__oz__utils_cryptography_EIP712: stop 936 tok 0.98s
+[629/150] indep__oz__utils_introspection_ERC165Storage: stop 542 tok 0.69s
+[630/150] indep__oz__utils_introspection_ERC1820Implementer: stop 612 tok 0.66s
+[631/150] indep__oz__utils_introspection_ERC165Checker: stop 923 tok 0.75s
+[632/150] indep__oz__utils_cryptography_MerkleProof: stop 1510 tok 0.82s
+[633/150] indep__oz__utils_StorageSlot: stop 712 tok 0.48s
+[634/150] indep__oz__utils_ShortStrings: stop 916 tok 0.74s
+[635/150] indep__oz__utils_structs_BitMaps: stop 617 tok 0.53s
+[636/150] indep__oz__token_ERC721_extensions_ERC721Enumerable: stop 1194 tok 0.75s
+[637/150] indep__oz__utils_Address: stop 1103 tok 0.59s
+[638/150] indep__oz__utils_Timers: stop 766 tok 0.53s
+[639/150] indep__oz__utils_structs_DoubleEndedQueue: stop 1148 tok 1.64s
+[640/150] indep__oz__utils_structs_EnumerableSet: stop 1446 tok 0.85s
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba.json
+490 done, 150 to go
+[491/150] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stop 1773 tok 15.22s
+[492/150] indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory: stop 2123 tok 15.04s
+[493/150] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership: stop 1659 tok 15.17s
+[494/150] indep__dapp__Trail_of_Bits_OriginDollar__AaveStrategy: stop 2191 tok 15.65s
+[495/150] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stop 2463 tok 15.57s
+[496/150] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox: stop 2327 tok 15.32s
+[497/150] indep__dapp__Coinbae_Pud_Fi_Strategy_Bacdai__strategy_basis_farm_base: stop 2286 tok 15.64s
+[498/150] indep__dapp__QuillAudits_Bond_Appetit_Bond_Appetit__Investment: stop 2922 tok 16.21s
+Exception in thread Thread-3 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 130, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 108, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_ba_med.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_ba_med.json'
+[500/150] indep__dapp__Hacken_Arkania_Protocol__AniaStake: stop 2627 tok 15.78s
+[501/150] indep__dapp__PeckShield_Pandora__Random: stop 1178 tok 1.42s
+[502/150] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase: stop 1404 tok 1.8s
+[503/150] indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit: stop 1580 tok 2.28s
+[504/150] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1: stop 1920 tok 2.36s
+[505/150] indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stop 2022 tok 3.05s
+[506/150] indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool: stop 2666 tok 3.12s
+[507/150] indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract: stop 2970 tok 3.71s
+[508/150] indep__dapp__consensys_0x_v3_Staking__MixinScheduler: stop 1093 tok 1.36s
+[509/150] indep__dapp__PeckShield_DSG__Random: stop 1020 tok 1.78s
+[510/150] indep__dapp__Hacken_Kingdom_Raids__Hero: stop 1585 tok 1.68s
+[511/150] indep__dapp__Trail_of_Bits_Primitive__Transfers: stop 1285 tok 2.25s
+[512/150] indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser: stop 1869 tok 2.53s
+[513/150] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy: stop 1965 tok 1.99s
+[514/150] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly: stop 2578 tok 3.68s
+[515/150] indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20: stop 1668 tok 1.61s
+[516/150] indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper: stop 1184 tok 2.06s
+[517/150] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stop 1700 tok 2.05s
+[518/150] indep__dapp__Trail_of_Bits_golem__ERC20: stop 513 tok 0.68s
+[519/150] indep__dapp__Hacken_Retreeb__StakingPlatform: stop 3001 tok 3.52s
+[520/150] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge: stop 3295 tok 5.11s
+[521/150] indep__dapp__Runtime_Vеrification_GnosisSafe__OwnerManager: stop 2446 tok 2.98s
+[522/150] indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA: stop 1868 tok 2.5s
+[523/150] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken: stop 1234 tok 2.78s
+[524/150] indep__dapp__Hacken_Mate__UniswapHandler: stop 1560 tok 2.09s
+[525/150] indep__dapp__PeckShield_AaveV3__UserConfiguration: stop 1859 tok 1.86s
+[526/150] indep__dapp__consensys_DeFi_Saver__CompHelper: stop 1000 tok 1.3s
+[527/150] indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin: stop 1645 tok 2.55s
+[528/150] indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap: stop 2461 tok 3.39s
+[529/150] indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken: stop 1963 tok 3.15s
+[530/150] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig: stop 2140 tok 2.73s
+[531/150] indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale: stop 1377 tok 1.8s
+[532/150] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale: stop 1173 tok 1.71s
+[533/150] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway: stop 1486 tok 2.42s
+[534/150] indep__dapp__openzeppelin_Notional__EscrowStorage: stop 1768 tok 1.7s
+[535/150] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper: stop 1916 tok 2.42s
+[536/150] indep__dapp__openzeppelin_Endaoment__Fund: stop 1648 tok 2.1s
+[537/150] indep__dapp__consensys_Rocketpool__RocketTokenRETH: stop 2260 tok 2.42s
+[538/150] indep__dapp__consensys_PoolTogether_Pods__TokenDrop: stop 2942 tok 4.18s
+[539/150] indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing: stop 1854 tok 2.78s
+[540/150] indep__dapp__Hacken_Tenderize__Livepeer: stop 2986 tok 3.99s
+[541/150] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced: stop 2375 tok 2.61s
+[542/150] indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH: stop 3507 tok 4.79s
+[543/150] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator: stop 1198 tok 1.66s
+[544/150] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded: stop 3861 tok 5.25s
+[545/150] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet: stop 2909 tok 4.72s
+[546/150] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi: stop 2972 tok 3.09s
+[547/150] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1: stop 3122 tok 3.16s
+[548/150] indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm: stop 2855 tok 3.4s
+[549/150] indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource: stop 3160 tok 5.38s
+[550/150] indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale: stop 3278 tok 3.33s
+[551/150] indep__dapp__Hacken_StudentCoin__STCERC20: stop 874 tok 2.45s
+[552/150] indep__dapp__PeckShield_AirSwap__Swap: stop 3373 tok 4.15s
+[553/150] indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20: stop 1558 tok 1.68s
+[554/150] indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code: stop 2337 tok 4.19s
+[555/150] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle: stop 1504 tok 2.9s
+[556/150] indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stop 2760 tok 3.33s
+[557/150] indep__dapp__PeckShield_Duet__DYTokenERC20: stop 2229 tok 2.89s
+[558/150] indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter: stop 2042 tok 2.41s
+[559/150] indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos: stop 3019 tok 3.72s
+[560/150] indep__dapp__openzeppelin_Fei_Protocol__Pool: stop 3170 tok 3.69s
+[561/150] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution: stop 2194 tok 3.72s
+[562/150] indep__dapp__QuillAudits_Lido_WstETH__WstETH: stop 1927 tok 2.83s
+[563/150] indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: stop 1148 tok 1.98s
+[564/150] indep__dapp__Inspex_Otoro__Revealable: stop 1868 tok 2.59s
+[565/150] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken: stop 2997 tok 4.24s
+[566/150] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy: stop 1188 tok 2.01s
+[567/150] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund: stop 1711 tok 3.25s
+[568/150] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: stop 3319 tok 4.14s
+[569/150] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin: stop 1013 tok 1.38s
+[570/150] indep__dapp__QuillAudits_1inch_token__ERC20Permit: stop 1475 tok 2.07s
+[571/150] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry: stop 2326 tok 5.09s
+[572/150] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards: stop 2548 tok 3.37s
+[573/150] indep__dapp__consensys_Balancer_Finance__BNum: stop 1962 tok 1.86s
+[574/150] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy: stop 2778 tok 3.4s
+[575/150] indep__dapp__QuillAudits_coalichain__Main: stop 2001 tok 3.87s
+[576/150] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale: stop 2073 tok 5.8s
+[577/150] indep__dapp__Hacken_Crodex__StakingRewardsFactory: stop 1838 tok 2.7s
+[578/150] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow: stop 2403 tok 2.97s
+[579/150] indep__dapp__Trail_of_Bits_88mph__xMPH: stop 4242 tok 8.87s
+[580/150] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: stop 1572 tok 9.42s
+[581/150] indep__dapp__consensys_Skale_Token__DelegationRequestManager: stop 1659 tok 1.57s
+[582/150] indep__dapp__Inspex_YES_contracts__MarketImpl: stop 2216 tok 2.88s
+[583/150] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: stop 1792 tok 1.63s
+[584/150] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet: stop 2071 tok 2.89s
+[585/150] indep__oz__access_AccessControlEnumerable: stop 1145 tok 1.58s
+[586/150] indep__oz__access_Ownable: stop 696 tok 0.75s
+[587/150] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction: stop 2085 tok 2.43s
+[588/150] indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2: stop 649 tok 0.68s
+[589/150] indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: stop 1555 tok 1.53s
+[590/150] indep__oz__crosschain_amb_LibAMB: stop 804 tok 1.31s
+[591/150] indep__oz__crosschain_optimism_LibOptimism: stop 791 tok 1.49s
+[592/150] indep__oz__crosschain_arbitrum_LibArbitrumL2: stop 1131 tok 1.74s
+[593/150] indep__oz__access_Ownable2Step: stop 782 tok 2.6s
+[594/150] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild: stop 1721 tok 2.9s
+[595/150] indep__dapp__Hacken_Ground_Zero__IDO: stop 3068 tok 3.71s
+[596/150] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits: stop 2671 tok 3.32s
+[597/150] indep__oz__governance_extensions_GovernorVotes: stop 1128 tok 1.74s
+[598/150] indep__oz__governance_extensions_GovernorVotesComp: stop 883 tok 1.41s
+[599/150] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault: stop 1088 tok 2.4s
+[600/150] indep__oz__proxy_Clones: stop 1848 tok 2.51s
+[601/150] indep__dapp__Hacken_CGU__CGUToken: stop 2555 tok 3.65s
+[602/150] indep__oz__proxy_ERC1967_ERC1967Proxy: stop 834 tok 11.43s
+[603/150] indep__oz__proxy_Proxy: stop 980 tok 1.47s
+[604/150] indep__oz__finance_VestingWallet: stop 1944 tok 2.66s
+[605/150] indep__oz__governance_extensions_GovernorTimelockControl: stop 1983 tok 1.99s
+[606/150] indep__oz__governance_extensions_GovernorPreventLateQuorum: stop 1457 tok 3.24s
+[607/150] indep__oz__security_ReentrancyGuard: stop 1147 tok 2.5s
+[608/150] indep__oz__token_ERC1155_extensions_ERC1155Supply: stop 1183 tok 1.56s
+[609/150] indep__oz__governance_extensions_GovernorTimelockCompound: stop 2395 tok 3.75s
+[610/150] indep__oz__token_ERC1155_extensions_ERC1155Pausable: stop 762 tok 3.12s
+[611/150] indep__oz__token_ERC20_extensions_ERC20Pausable: stop 825 tok 1.35s
+[612/150] indep__oz__token_ERC20_extensions_ERC20Burnable: stop 722 tok 1.44s
+[613/150] indep__oz__token_ERC20_extensions_ERC20Permit: stop 1240 tok 1.53s
+[614/150] indep__oz__metatx_ERC2771Context: stop 1022 tok 1.34s
+[615/150] indep__oz__governance_IGovernor: stop 1294 tok 0.89s
+[616/150] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply: stop 593 tok 1.61s
+[617/150] indep__oz__governance_utils_Votes: stop 2530 tok 2.7s
+[618/150] indep__oz__token_ERC721_utils_ERC721Holder: stop 521 tok 0.56s
+[619/150] indep__oz__token_ERC721_extensions_ERC721URIStorage: stop 1122 tok 1.57s
+[620/150] indep__oz__proxy_utils_UUPSUpgradeable: stop 1112 tok 2.58s
+[621/150] indep__oz__utils_cryptography_EIP712: stop 1296 tok 1.46s
+[622/150] indep__oz__utils_Create2: stop 1532 tok 2.35s
+[623/150] indep__oz__utils_Base64: stop 1924 tok 3.03s
+[624/150] indep__oz__security_PullPayment: stop 937 tok 1.5s
+[625/150] indep__oz__utils_cryptography_MerkleProof: stop 2252 tok 2.34s
+[626/150] indep__oz__utils_introspection_ERC165Storage: stop 864 tok 1.24s
+[627/150] indep__oz__utils_ShortStrings: stop 2118 tok 3.6s
+[628/150] indep__oz__utils_introspection_ERC1820Implementer: stop 712 tok 1.02s
+[629/150] indep__oz__token_ERC721_extensions_ERC721Burnable: stop 752 tok 1.23s
+[630/150] indep__oz__token_ERC20_extensions_ERC20Snapshot: stop 1935 tok 2.97s
+[631/150] indep__oz__utils_structs_EnumerableSet: stop 1829 tok 1.53s
+[632/150] indep__oz__token_ERC721_extensions_ERC721Enumerable: stop 1667 tok 1.65s
+[633/150] indep__oz__utils_structs_DoubleEndedQueue: stop 1411 tok 3.55s
+[634/150] indep__oz__utils_Address: stop 1502 tok 2.64s
+[635/150] indep__oz__utils_escrow_Escrow: stop 1026 tok 1.47s
+[636/150] indep__oz__utils_escrow_RefundEscrow: stop 1343 tok 1.8s
+[637/150] indep__oz__utils_structs_BitMaps: stop 828 tok 1.23s
+[638/150] indep__oz__utils_introspection_ERC165Checker: stop 1615 tok 3.1s
+[639/150] indep__oz__utils_StorageSlot: stop 1166 tok 1.36s
+[640/150] indep__oz__utils_Timers: stop 1015 tok 1.06s
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba_med.json
+490 done, 150 to go
+[491/150] indep__dapp__QuillAudits_Bond_Appetit_Bond_Appetit__Investment: stop 2304 tok 12.63s
+[492/150] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stop 1508 tok 12.44s
+[493/150] indep__dapp__Coinbae_Pud_Fi_Strategy_Bacdai__strategy_basis_farm_base: stop 1774 tok 12.74s
+[494/150] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership: stop 1534 tok 12.67s
+[495/150] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox: stop 1790 tok 12.58s
+[496/150] indep__dapp__Trail_of_Bits_OriginDollar__AaveStrategy: stop 1978 tok 13.03s
+[497/150] indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory: stop 1921 tok 12.63s
+[498/150] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stop 2108 tok 12.93s
+[499/150] indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit: stop 1070 tok 0.66s
+[500/150] indep__dapp__SlowMist_Booster_Protocol_智能安全审计报告__BuybackBooToken: stop 1887 tok 13.25s
+[501/150] indep__dapp__Hacken_Arkania_Protocol__AniaStake: stop 2212 tok 13.0s
+[502/150] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase: stop 1278 tok 0.82s
+[503/150] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1: stop 1484 tok 1.05s
+[504/150] indep__dapp__PeckShield_Pandora__Random: stop 1304 tok 1.1s
+[505/150] indep__dapp__consensys_0x_v3_Staking__MixinScheduler: stop 1066 tok 0.75s
+[506/150] indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stop 1471 tok 1.15s
+[507/150] indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool: stop 1849 tok 1.27s
+[508/150] indep__dapp__Trail_of_Bits_Primitive__Transfers: stop 768 tok 0.41s
+[509/150] indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser: stop 1703 tok 1.45s
+[510/150] indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract: stop 2103 tok 1.84s
+[511/150] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly: stop 1719 tok 10.22s
+[512/150] indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper: stop 768 tok 0.47s
+[513/150] indep__dapp__PeckShield_DSG__Random: stop 898 tok 1.06s
+[514/150] indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA: stop 1409 tok 0.73s
+[515/150] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge: stop 2226 tok 1.18s
+[516/150] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy: stop 1742 tok 0.91s
+[517/150] indep__dapp__Hacken_Kingdom_Raids__Hero: stop 1419 tok 0.86s
+[518/150] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stop 1395 tok 0.87s
+[519/150] indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20: stop 1510 tok 0.8s
+[520/150] indep__dapp__Trail_of_Bits_golem__ERC20: stop 734 tok 0.52s
+[521/150] indep__dapp__Runtime_Vеrification_GnosisSafe__OwnerManager: stop 1989 tok 1.46s
+[522/150] indep__dapp__Hacken_Mate__UniswapHandler: stop 1340 tok 0.87s
+[523/150] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken: stop 1034 tok 1.46s
+[524/150] indep__dapp__Hacken_Retreeb__StakingPlatform: stop 2169 tok 1.25s
+[525/150] indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken: stop 1390 tok 1.26s
+[526/150] indep__dapp__PeckShield_AaveV3__UserConfiguration: stop 1667 tok 0.72s
+[527/150] indep__dapp__consensys_DeFi_Saver__CompHelper: stop 962 tok 0.52s
+[528/150] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig: stop 1619 tok 1.32s
+[529/150] indep__dapp__consensys_PoolTogether_Pods__TokenDrop: stop 2013 tok 1.55s
+[530/150] indep__dapp__openzeppelin_Notional__EscrowStorage: stop 1460 tok 0.63s
+[531/150] indep__dapp__consensys_Rocketpool__RocketTokenRETH: stop 2021 tok 1.4s
+[532/150] indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap: stop 2133 tok 1.42s
+[533/150] indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin: stop 1200 tok 1.01s
+[534/150] indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing: stop 1467 tok 1.41s
+[535/150] indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale: stop 1272 tok 1.32s
+[536/150] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale: stop 1117 tok 1.17s
+[537/150] indep__dapp__openzeppelin_Endaoment__Fund: stop 1593 tok 1.31s
+[538/150] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway: stop 1314 tok 1.6s
+[539/150] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper: stop 1436 tok 0.76s
+[540/150] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded: stop 2241 tok 1.53s
+[541/150] indep__dapp__Hacken_Tenderize__Livepeer: stop 1943 tok 1.32s
+[542/150] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1: stop 2374 tok 1.03s
+[543/150] indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH: stop 2224 tok 1.67s
+[544/150] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator: stop 954 tok 0.74s
+[545/150] indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale: stop 2945 tok 1.83s
+[546/150] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet: stop 2308 tok 1.63s
+[547/150] indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm: stop 2411 tok 1.99s
+[548/150] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced: stop 1813 tok 1.43s
+[549/150] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle: stop 1584 tok 1.29s
+[550/150] indep__dapp__Hacken_StudentCoin__STCERC20: stop 864 tok 0.59s
+[551/150] indep__dapp__QuillAudits_Lido_WstETH__WstETH: stop 1623 tok 1.7s
+[552/150] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi: stop 2587 tok 1.74s
+[553/150] indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code: stop 1798 tok 1.48s
+[554/150] indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource: stop 2243 tok 1.43s
+[555/150] indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20: stop 1425 tok 0.82s
+[556/150] indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: stop 904 tok 0.7s
+[557/150] indep__dapp__PeckShield_AirSwap__Swap: stop 2280 tok 1.31s
+[558/150] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken: stop 1938 tok 1.34s
+[559/150] indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter: stop 1734 tok 1.36s
+[560/150] indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos: stop 2168 tok 1.32s
+[561/150] indep__dapp__openzeppelin_Fei_Protocol__Pool: stop 2329 tok 1.53s
+[562/150] indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stop 2172 tok 1.73s
+[563/150] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: stop 2242 tok 1.27s
+[564/150] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry: stop 1704 tok 1.58s
+[565/150] indep__dapp__QuillAudits_1inch_token__ERC20Permit: stop 1039 tok 0.5s
+[566/150] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy: stop 964 tok 1.28s
+[567/150] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards: stop 2050 tok 2.04s
+[568/150] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund: stop 1627 tok 2.46s
+[569/150] indep__dapp__PeckShield_Duet__DYTokenERC20: stop 1711 tok 1.28s
+[570/150] indep__dapp__QuillAudits_coalichain__Main: stop 1615 tok 1.33s
+[571/150] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution: stop 1938 tok 1.07s
+[572/150] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale: stop 1585 tok 1.28s
+[573/150] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: stop 1264 tok 0.76s
+[574/150] indep__dapp__Hacken_Crodex__StakingRewardsFactory: stop 1257 tok 0.64s
+[575/150] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: stop 1595 tok 0.46s
+[576/150] indep__dapp__Trail_of_Bits_88mph__xMPH: stop 2141 tok 1.09s
+[577/150] indep__dapp__Inspex_YES_contracts__MarketImpl: stop 1746 tok 1.55s
+[578/150] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin: stop 985 tok 0.65s
+[579/150] indep__dapp__Inspex_Otoro__Revealable: stop 1669 tok 1.02s
+[580/150] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction: stop 1604 tok 0.92s
+[581/150] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy: stop 1985 tok 1.11s
+[582/150] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault: stop 912 tok 0.86s
+[583/150] indep__oz__access_AccessControlEnumerable: stop 894 tok 0.34s
+[584/150] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits: stop 1868 tok 1.11s
+[585/150] indep__oz__access_Ownable: stop 883 tok 0.57s
+[586/150] indep__dapp__consensys_Skale_Token__DelegationRequestManager: stop 1613 tok 1.26s
+[587/150] indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: stop 1483 tok 1.16s
+[588/150] indep__oz__access_Ownable2Step: stop 850 tok 0.63s
+[589/150] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow: stop 2098 tok 3.76s
+[590/150] indep__oz__crosschain_optimism_LibOptimism: stop 782 tok 0.41s
+[591/150] indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2: stop 768 tok 0.6s
+[592/150] indep__oz__finance_VestingWallet: stop 1314 tok 0.7s
+[593/150] indep__dapp__consensys_Balancer_Finance__BNum: stop 1735 tok 1.12s
+[594/150] indep__oz__governance_extensions_GovernorVotes: stop 873 tok 1.16s
+[595/150] indep__oz__governance_extensions_GovernorVotesComp: stop 883 tok 0.41s
+[596/150] indep__oz__governance_extensions_GovernorPreventLateQuorum: stop 1123 tok 0.56s
+[597/150] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet: stop 1748 tok 1.36s
+[598/150] indep__oz__metatx_ERC2771Context: stop 906 tok 0.99s
+[599/150] indep__oz__crosschain_amb_LibAMB: stop 774 tok 0.46s
+[600/150] indep__oz__proxy_Clones: stop 1246 tok 0.61s
+[601/150] indep__oz__proxy_ERC1967_ERC1967Proxy: stop 772 tok 0.45s
+[602/150] indep__oz__crosschain_arbitrum_LibArbitrumL2: stop 837 tok 0.58s
+[603/150] indep__dapp__Hacken_Ground_Zero__IDO: stop 2559 tok 2.48s
+[604/150] indep__oz__security_PullPayment: stop 772 tok 0.37s
+[605/150] indep__dapp__Hacken_CGU__CGUToken: stop 1804 tok 1.57s
+[606/150] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild: stop 1003 tok 0.8s
+[607/150] indep__oz__security_ReentrancyGuard: stop 812 tok 0.5s
+[608/150] indep__oz__proxy_utils_UUPSUpgradeable: stop 980 tok 0.52s
+[609/150] indep__oz__token_ERC1155_extensions_ERC1155Supply: stop 979 tok 0.61s
+[610/150] indep__oz__token_ERC20_extensions_ERC20Burnable: stop 782 tok 0.53s
+[611/150] indep__oz__governance_extensions_GovernorTimelockCompound: stop 1976 tok 1.25s
+[612/150] indep__oz__token_ERC1155_extensions_ERC1155Pausable: stop 776 tok 0.6s
+[613/150] indep__oz__token_ERC20_extensions_ERC20Permit: stop 1065 tok 0.51s
+[614/150] indep__oz__governance_extensions_GovernorTimelockControl: stop 1663 tok 0.91s
+[615/150] indep__oz__token_ERC721_extensions_ERC721Burnable: stop 756 tok 0.58s
+[616/150] indep__oz__governance_utils_Votes: stop 1821 tok 0.74s
+[617/150] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply: stop 721 tok 0.78s
+[618/150] indep__oz__token_ERC721_utils_ERC721Holder: stop 717 tok 0.6s
+[619/150] indep__oz__utils_Create2: stop 916 tok 0.51s
+[620/150] indep__oz__utils_cryptography_EIP712: stop 1168 tok 0.41s
+[621/150] indep__oz__governance_IGovernor: stop 1445 tok 0.59s
+[622/150] indep__oz__utils_escrow_RefundEscrow: stop 1108 tok 0.72s
+[623/150] indep__oz__utils_introspection_ERC165Checker: stop 1125 tok 0.66s
+[624/150] indep__oz__proxy_Proxy: stop 954 tok 0.68s
+[625/150] indep__oz__utils_introspection_ERC1820Implementer: stop 826 tok 0.55s
+[626/150] indep__oz__token_ERC721_extensions_ERC721URIStorage: stop 975 tok 0.39s
+[627/150] indep__oz__utils_ShortStrings: stop 1199 tok 0.78s
+[628/150] indep__oz__token_ERC20_extensions_ERC20Snapshot: stop 1359 tok 0.5s
+[629/150] indep__oz__token_ERC20_extensions_ERC20Pausable: stop 760 tok 0.78s
+[630/150] indep__oz__token_ERC721_extensions_ERC721Enumerable: stop 1463 tok 1.29s
+[631/150] indep__oz__utils_structs_BitMaps: stop 879 tok 0.86s
+[632/150] indep__oz__utils_structs_EnumerableSet: stop 1727 tok 0.51s
+[633/150] indep__oz__utils_StorageSlot: stop 1007 tok 0.62s
+[634/150] indep__oz__utils_Base64: stop 1112 tok 3.95s
+[635/150] indep__oz__utils_cryptography_MerkleProof: stop 1753 tok 0.55s
+[636/150] indep__oz__utils_structs_DoubleEndedQueue: stop 1478 tok 1.07s
+[637/150] indep__oz__utils_Address: stop 1410 tok 0.79s
+[638/150] indep__oz__utils_Timers: stop 1097 tok 0.76s
+[639/150] indep__oz__utils_escrow_Escrow: stop 913 tok 0.77s
+[640/150] indep__oz__utils_introspection_ERC165Storage: stop 765 tok 0.58s
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba_dasp.json
+Exception in thread Thread-3 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-5 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase done
+[auditor] indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit done
+[auditor] indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory done
+[auditor] indep__dapp__Coinbae_Pud_Fi_Strategy_Bacdai__strategy_basis_farm_base done
+[auditor] indep__dapp__SlowMist_Booster_Protocol_智能安全审计报告__BuybackBooToken done
+[auditor] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange done
+[auditor] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox done
+[auditor] indep__dapp__Hacken_Arkania_Protocol__AniaStake done
+[auditor] indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation done
+[auditor] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1 done
+[auditor] indep__dapp__PeckShield_Pandora__Random done
+[auditor] indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool done
+[auditor] indep__dapp__consensys_0x_v3_Staking__MixinScheduler done
+[auditor] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly done
+Exception in thread Thread-6 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract done
+[auditor] indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser done
+[auditor] indep__dapp__PeckShield_DSG__Random done
+[auditor] indep__dapp__Trail_of_Bits_Primitive__Transfers done
+[auditor] indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper done
+[auditor] indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20 done
+[auditor] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge done
+[auditor] indep__dapp__Runtime_Vеrification_GnosisSafe__OwnerManager done
+[auditor] indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA done
+[auditor] indep__dapp__Trail_of_Bits_golem__ERC20 done
+[auditor] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy done
+[auditor] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken done
+Exception in thread Thread-10 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig done
+[auditor] indep__dapp__Hacken_Retreeb__StakingPlatform done
+[auditor] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter done
+[auditor] indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin done
+[auditor] indep__dapp__consensys_PoolTogether_Pods__TokenDrop done
+Exception in thread Thread-7 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-8 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-1 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] indep__dapp__consensys_DeFi_Saver__CompHelper done
+[auditor] indep__dapp__PeckShield_AaveV3__UserConfiguration done
+[auditor] indep__dapp__openzeppelin_Endaoment__Fund done
+[auditor] indep__dapp__openzeppelin_Notional__EscrowStorage done
+Exception in thread Thread-9 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper done
+Exception in thread Thread-2 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded done
+[auditor] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale done
+[auditor] indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH done
+[auditor] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet done
+[auditor] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced done
+[auditor] indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing done
+[auditor] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi done
+Exception in thread Thread-4 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-11 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 172, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-12 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 172, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-14 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 172, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-18 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 172, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-19 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 172, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-20 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 172, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[critic] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase done
+[critic] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange done
+[critic] indep__dapp__PeckShield_Pandora__Random done
+[critic] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1 done
+[critic] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly done
+[critic] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge done
+[critic] indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract done
+[critic] indep__dapp__consensys_0x_v3_Staking__MixinScheduler done
+[critic] indep__dapp__Hacken_Arkania_Protocol__AniaStake done
+[critic] indep__dapp__Trail_of_Bits_Primitive__Transfers done
+[critic] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox done
+[critic] indep__dapp__Runtime_Vеrification_GnosisSafe__OwnerManager done
+[critic] indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA done
+[critic] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy done
+[critic] indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20 done
+[critic] indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper done
+[critic] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter done
+[critic] indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser done
+[critic] indep__dapp__Trail_of_Bits_golem__ERC20 done
+[critic] indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken done
+[critic] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken done
+[critic] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig done
+[critic] indep__dapp__PeckShield_DSG__Random done
+[critic] indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin done
+[critic] indep__dapp__Hacken_Mate__UniswapHandler done
+[critic] indep__dapp__PeckShield_AaveV3__UserConfiguration done
+[critic] indep__dapp__consensys_DeFi_Saver__CompHelper done
+[critic] indep__dapp__Hacken_Retreeb__StakingPlatform done
+[critic] indep__dapp__openzeppelin_Notional__EscrowStorage done
+[critic] indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale done
+[critic] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper done
+[critic] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded done
+[critic] indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap done
+[critic] indep__dapp__consensys_PoolTogether_Pods__TokenDrop done
+[critic] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet done
+[critic] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced done
+[critic] indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing done
+[critic] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale done
+[critic] indep__dapp__openzeppelin_Endaoment__Fund done
+[critic] indep__dapp__Hacken_Tenderize__Livepeer done
+[critic] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi done
+[critic] indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH done
+GPTLens: 50/150 contracts complete -> datasets\tool_results\llm_gptlens.json
+[auditor] paper__arithmetic__integer_overflow_minimal done
+[auditor] paper__arithmetic__integer_overflow_benign_1 done
+[auditor] paper__arithmetic__integer_overflow_add done
+[auditor] paper__arithmetic__tokensalechallenge done
+[auditor] paper__arithmetic__integer_overflow_mul done
+[auditor] paper__arithmetic__integer_overflow_multitx_multifunc_feasible done
+[auditor] paper__arithmetic__integer_overflow_multitx_onefunc_feasible done
+[auditor] paper__bad_randomness__old_blockhash done
+[auditor] paper__bad_randomness__guess_the_random_number done
+[auditor] paper__arithmetic__insecure_transfer done
+[auditor] paper__arithmetic__BECToken done
+[auditor] paper__arithmetic__overflow_single_tx done
+[auditor] paper__bad_randomness__random_number_generator done
+Exception in thread Thread-10 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] paper__bad_randomness__vulnerableBlockHashGame done
+[auditor] paper__bad_randomness__etheraffle done
+[auditor] paper__bad_randomness__lucky_doubler done
+Exception in thread Thread-1 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-8 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] paper__gasless_send__CreditDepositBank_Attack done
+[auditor] paper__bad_randomness__blackjack done
+Exception in thread Thread-7 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] paper__bad_randomness__theRun done
+[auditor] paper__gasless_send__HFConditionalTransfer done
+[auditor] paper__gasless_send__Etheramid_Attack done
+[auditor] paper__gasless_send__Ethmoon done
+[auditor] paper__gasless_send__HelpMeSave done
+[auditor] paper__reentrancy__etherbank done
+[auditor] paper__reentrancy__etherstore done
+[auditor] paper__gasless_send__Ownable done
+[auditor] paper__gasless_send__QuarterMachine done
+[auditor] paper__reentrancy__modifier_reentrancy done
+[auditor] paper__reentrancy__reentrance done
+[auditor] paper__gasless_send__IManagedToken done
+[auditor] paper__gasless_send__MultiTokenNetwork done
+[auditor] paper__reentrancy__reentrancy_cross_function done
+[auditor] paper__reentrancy__reentrancy_insecure done
+[auditor] paper__reentrancy__reentrancy_dao done
+[auditor] paper__reentrancy__reentrancy_bonus done
+[auditor] paper__safecontract__balancer done
+[auditor] paper__safecontract__CareerOnToken done
+[auditor] paper__reentrancy__reentrancy_simple done
+[auditor] paper__reentrancy__simple_dao done
+[auditor] paper__safecontract__ballot done
+[auditor] paper__safecontract__curve done
+[auditor] paper__safecontract__Uniswap done
+[auditor] paper__safecontract__SushiSwap done
+Exception in thread Thread-2 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] paper__safecontract__WETH9 done
+[auditor] paper__safecontract__WrappedToken done
+[auditor] paper__time_manipulation__DocumentSigner done
+[auditor] paper__safecontract__StableDEX done
+[auditor] paper__time_manipulation__ether_lotto done
+[auditor] paper__time_manipulation__governmental_survey done
+[auditor] paper__time_manipulation__roulette done
+[auditor] paper__time_manipulation__AZT done
+[auditor] paper__time_manipulation__timed_crowdsale done
+[auditor] paper__time_manipulation__TAMContract done
+[auditor] paper__time_manipulation__lottopollo done
+[auditor] paper__time_manipulation__HotDollarsToken done
+[auditor] paper__TOD__DocumentSigner done
+[auditor] paper__TOD__eth_tx_order_dependence_minimal done
+[auditor] paper__TOD__BitCash done
+[auditor] paper__TOD__CareerOnToken done
+[auditor] paper__time_manipulation__TTC done
+[auditor] paper__TOD__FindThisHash done
+[auditor] paper__TOD__ERC223Token done
+[auditor] paper__TOD__odds_and_evens done
+[auditor] paper__TOD__ProofOfExistence done
+[auditor] paper__TOD__HotDollarsToken done
+[auditor] paper__TOD__ForTheBlockchain done
+[auditor] paper__tx_origin__BitCash done
+      daily limit on groq key 5, switching to groq key 11
+[auditor] paper__tx_origin__AsseteGram done
+[auditor] paper__tx_origin__mycontract done
+[auditor] paper__tx_origin__DocumentSinger done
+      daily limit on groq key 6, switching to groq key 12
+[auditor] paper__tx_origin__CareerOnToken done
+[auditor] paper__tx_origin__phishable done
+[auditor] paper__tx_origin__ProofofExistence done
+[auditor] paper__unchecked_send__0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859 done
+[auditor] paper__tx_origin__MD done
+[auditor] paper__unchecked_send__0xf2570186500a46986f3139f65afedc2afe4f445d done
+[auditor] paper__tx_origin__TAMC done
+[auditor] paper__tx_origin__HotDollarsToken done
+[auditor] paper__unchecked_send__0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c done
+[auditor] paper__unchecked_send__0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2 done
+[auditor] paper__unchecked_send__mishandled done
+[auditor] paper__unchecked_send__0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e done
+[auditor] paper__unchecked_send__etherpot_lotto done
+[auditor] paper__unchecked_send__king_of_the_ether_throne done
+[auditor] paper__unsafe_delegatecall__Delegation done
+[auditor] paper__unchecked_send__lotto done
+[auditor] paper__unsafe_delegatecall__multi_delegatecall done
+[auditor] paper__unchecked_send__unchecked_return_value done
+[auditor] paper__unsafe_delegatecall__BeaconProxy done
+[auditor] paper__unsafe_delegatecall__proxy done
+Exception in thread Thread-4 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+Exception in thread Thread-6 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] paper__unsafe_delegatecall__owner_example done
+[auditor] paper__unsafe_delegatecall__storage_example done
+[auditor] paper__unsafe_delegatecall__storage_abuse done
+[auditor] paper__unsafe_suicide__BankOfEther done
+[auditor] paper__unsafe_delegatecall__wallet_delegatecall done
+[auditor] paper__unsafe_suicide__bug_1 done
+[auditor] paper__unsafe_suicide__bug_3 done
+[auditor] paper__unsafe_suicide__bug_2 done
+[auditor] paper__unsafe_suicide__EthRoulette done
+[auditor] paper__unsafe_suicide__ERC20Basic done
+[auditor] paper__unsafe_suicide__simple_suicide done
+[auditor] paper__unsafe_suicide__SuicideMultiTxInfeasible done
+[auditor] paper__unsafe_suicide__SuicideMultiTxFeasible done
+[auditor] paper__unsafe_suicide__parity_wallet_bug_2 done
+[auditor] paper__cve__CVE-2018-14085 done
+[auditor] paper__unsafe_suicide__wallet_sucide done
+[auditor] paper__cve__CVE-2018-17111 done
+[auditor] paper__cve__CVE-2018-14087 done
+[auditor] paper__cve__CVE-2018-14089 done
+[auditor] paper__cve__CVE-2018-17987 done
+Exception in thread Thread-3 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] paper__cve__CVE-2018-18425 done
+[auditor] paper__cve__CVE-2021-33403 done
+[auditor] paper__cve__CVE-2021-3004 done
+[auditor] paper__cve__CVE-2021-34270 done
+[auditor] paper__cve__CVE-2021-34272 done
+[auditor] paper__cve__CVE-2021-34273 done
+[auditor] paper__cve__CVE-2023-26488 done
+[critic] paper__arithmetic__integer_overflow_minimal done
+      daily limit on groq key 5, switching to groq key 11
+[critic] paper__arithmetic__insecure_transfer done
+[critic] paper__arithmetic__integer_overflow_add done
+[critic] paper__arithmetic__integer_overflow_mul done
+[critic] paper__arithmetic__overflow_single_tx done
+[critic] paper__arithmetic__integer_overflow_benign_1 done
+[critic] paper__bad_randomness__old_blockhash done
+[critic] paper__bad_randomness__etheraffle done
+Exception in thread Thread-11 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 172, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[critic] paper__arithmetic__tokensalechallenge done
+[critic] paper__arithmetic__integer_overflow_multitx_multifunc_feasible done
+[critic] paper__arithmetic__integer_overflow_multitx_onefunc_feasible done
+[critic] paper__bad_randomness__guess_the_random_number done
+[critic] paper__bad_randomness__vulnerableBlockHashGame done
+[critic] paper__bad_randomness__random_number_generator done
+[critic] paper__bad_randomness__lottery done
+[critic] paper__bad_randomness__blackjack done
+[critic] paper__gasless_send__Etheramid_Attack done
+[critic] paper__bad_randomness__lucky_doubler done
+[critic] paper__gasless_send__HFConditionalTransfer done
+[critic] paper__gasless_send__Ethmoon done
+[critic] paper__gasless_send__CreditDepositBank_Attack done
+[critic] paper__gasless_send__HelpMeSave done
+[critic] paper__bad_randomness__theRun done
+[critic] paper__reentrancy__etherstore done
+[critic] paper__reentrancy__etherbank done
+[critic] paper__reentrancy__modifier_reentrancy done
+      daily limit on groq key 6, switching to groq key 12
+[critic] paper__reentrancy__reentrancy_bonus done
+[critic] paper__reentrancy__reentrance done
+[critic] paper__gasless_send__Ownable done
+[critic] paper__gasless_send__MultiTokenNetwork done
+[critic] paper__reentrancy__reentrancy_dao done
+[critic] paper__safecontract__CareerOnToken done
+[critic] paper__safecontract__balancer done
+[critic] paper__safecontract__PullPayment done
+[critic] paper__reentrancy__reentrancy_insecure done
+[critic] paper__gasless_send__QuarterMachine done
+[critic] paper__safecontract__Uniswap done
+[critic] paper__safecontract__ballot done
+[critic] paper__reentrancy__reentrancy_cross_function done
+[critic] paper__safecontract__curve done
+[critic] paper__time_manipulation__DocumentSigner done
+[critic] paper__reentrancy__simple_dao done
+[critic] paper__safecontract__WETH9 done
+[critic] paper__safecontract__SushiSwap done
+[critic] paper__gasless_send__IManagedToken done
+[critic] paper__reentrancy__reentrancy_simple done
+[critic] paper__time_manipulation__ether_lotto done
+[critic] paper__time_manipulation__timed_crowdsale done
+[critic] paper__safecontract__StableDEX done
+[critic] paper__time_manipulation__TAMContract done
+[critic] paper__TOD__CareerOnToken done
+[critic] paper__time_manipulation__lottopollo done
+[critic] paper__TOD__ERC223Token done
+[critic] paper__safecontract__WrappedToken done
+[critic] paper__TOD__FindThisHash done
+[critic] paper__TOD__DocumentSigner done
+[critic] paper__TOD__HotDollarsToken done
+[critic] paper__time_manipulation__governmental_survey done
+[critic] paper__TOD__eth_tx_order_dependence_minimal done
+[critic] paper__time_manipulation__AZT done
+[critic] paper__time_manipulation__TTC done
+[critic] paper__time_manipulation__HotDollarsToken done
+[critic] paper__time_manipulation__roulette done
+[critic] paper__tx_origin__DocumentSinger done
+[critic] paper__tx_origin__HotDollarsToken done
+[critic] paper__tx_origin__mycontract done
+[critic] paper__TOD__odds_and_evens done
+[critic] paper__TOD__BitCash done
+[critic] paper__tx_origin__AsseteGram done
+[critic] paper__TOD__ForTheBlockchain done
+[critic] paper__unchecked_send__0x3e013fc32a54c4c5b6991ba539dcd0ec4355c859 done
+[critic] paper__TOD__ProofOfExistence done
+[critic] paper__tx_origin__BitCash done
+[critic] paper__unchecked_send__0xf2570186500a46986f3139f65afedc2afe4f445d done
+[critic] paper__tx_origin__CareerOnToken done
+[critic] paper__tx_origin__phishable done
+[critic] paper__unchecked_send__0xf70d589d76eebdd7c12cc5eec99f8f6fa4233b9e done
+[critic] paper__tx_origin__MD done
+[critic] paper__unchecked_send__unchecked_return_value done
+[critic] paper__unsafe_delegatecall__BeaconProxy done
+[critic] paper__unchecked_send__lotto done
+[critic] paper__unsafe_delegatecall__ERC1967Proxy done
+[critic] paper__unsafe_delegatecall__Delegation done
+[critic] paper__unsafe_delegatecall__multi_delegatecall done
+[critic] paper__tx_origin__ProofofExistence done
+[critic] paper__unsafe_delegatecall__storage_abuse done
+[critic] paper__tx_origin__TAMC done
+[critic] paper__unchecked_send__0x4a66ad0bca2d700f11e1f2fc2c106f7d3264504c done
+[critic] paper__unchecked_send__0x3f2ef511aa6e75231e4deafc7a3d2ecab3741de2 done
+[critic] paper__unchecked_send__mishandled done
+[critic] paper__unsafe_suicide__BankOfEther done
+[critic] paper__unchecked_send__etherpot_lotto done
+[critic] paper__unsafe_suicide__ERC20Basic done
+[critic] paper__unsafe_suicide__bug_1 done
+[critic] paper__unchecked_send__king_of_the_ether_throne done
+[critic] paper__unsafe_delegatecall__proxy done
+[critic] paper__unsafe_suicide__EthRoulette done
+[critic] paper__unsafe_suicide__SuicideMultiTxInfeasible done
+[critic] paper__unsafe_suicide__simple_suicide done
+[critic] paper__unsafe_delegatecall__owner_example done
+[critic] paper__unsafe_suicide__SuicideMultiTxFeasible done
+[critic] paper__cve__CVE-2018-14087 done
+[critic] paper__unsafe_delegatecall__storage_example done
+[critic] paper__unsafe_suicide__bug_3 done
+[critic] paper__cve__CVE-2018-18425 done
+[critic] paper__cve__CVE-2018-17987 done
+[critic] paper__unsafe_delegatecall__wallet_delegatecall done
+[critic] paper__cve__CVE-2019-15079 done
+[critic] paper__unsafe_suicide__bug_2 done
+[critic] paper__cve__CVE-2018-14085 done
+[critic] paper__cve__CVE-2018-14089 done
+[critic] paper__unsafe_suicide__wallet_sucide done
+[critic] paper__unsafe_suicide__parity_wallet_bug_2 done
+[critic] paper__cve__CVE-2021-34273 done
+[critic] paper__cve__CVE-2023-26488 done
+[critic] paper__cve__CVE-2018-17111 done
+[critic] paper__cve__CVE-2021-34270 done
+[critic] paper__cve__CVE-2021-3004 done
+[critic] paper__cve__CVE-2021-33403 done
+[critic] paper__cve__CVE-2021-34272 done
+GPTLens: 121/125 contracts complete -> datasets\tool_results\llm_gptlens.json
+TA mode: 0/150 contracts complete; ~15,000 tokens per contract; ~2.25M tokens to go
+      nvidia does not serve openai/gpt-oss-120b any more; skipping it
+indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stopping worker (DailyLimitReached: nvidia: model unavailable, no other keys left)
+indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk4)
+indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk4)
+[1/150] indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit: 11,955 tokens
+[2/150] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase: 13,068 tokens
+[3/150] indep__dapp__SlowMist_Booster_Protocol_智能安全审计报告__BuybackBooToken: 16,726 tokens
+[4/150] indep__dapp__Coinbae_Pud_Fi_Strategy_Bacdai__strategy_basis_farm_base: 17,062 tokens
+[5/150] indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool: 18,435 tokens
+[6/150] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership: 16,240 tokens
+[7/150] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox: 19,296 tokens
+[9/150] indep__dapp__Trail_of_Bits_OriginDollar__AaveStrategy: 18,999 tokens
+[9/150] indep__dapp__QuillAudits_Bond_Appetit_Bond_Appetit__Investment: 20,721 tokens
+[10/150] indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory: 19,148 tokens
+[11/150] indep__dapp__Hacken_Arkania_Protocol__AniaStake: 20,553 tokens
+[12/150] indep__dapp__PeckShield_Pandora__Random: 13,886 tokens
+indep__dapp__consensys_0x_v3_Staking__MixinScheduler: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pka)
+[13/150] indep__dapp__Trail_of_Bits_Primitive__Transfers: 9,104 tokens
+[14/150] indep__dapp__PeckShield_DSG__Random: 10,183 tokens
+[15/150] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1: 14,491 tokens
+[16/150] indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract: 19,565 tokens
+[17/150] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly: 15,439 tokens
+[18/150] indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser: 16,290 tokens
+[19/150] indep__dapp__Hacken_Kingdom_Raids__Hero: 14,037 tokens
+indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk1)
+[20/150] indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA: 14,844 tokens
+[21/150] indep__dapp__Runtime_Vеrification_GnosisSafe__OwnerManager: 16,798 tokens
+[22/150] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge: 20,271 tokens
+[23/150] indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper: 8,697 tokens
+[24/150] indep__dapp__Trail_of_Bits_golem__ERC20: 8,562 tokens
+[25/150] indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20: 15,049 tokens
+[26/150] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy: 16,787 tokens
+[27/150] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken: 10,914 tokens
+[28/150] indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken: 13,615 tokens
+[29/150] indep__dapp__Hacken_Retreeb__StakingPlatform: 20,847 tokens
+[30/150] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig: 16,617 tokens
+[31/150] indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap: 21,208 tokens
+[32/150] indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin: 11,910 tokens
+[33/150] indep__dapp__consensys_PoolTogether_Pods__TokenDrop: 17,281 tokens
+[34/150] indep__dapp__consensys_DeFi_Saver__CompHelper: 10,894 tokens
+[35/150] indep__dapp__Hacken_Mate__UniswapHandler: 12,625 tokens
+[36/150] indep__dapp__PeckShield_AaveV3__UserConfiguration: 15,885 tokens
+[37/150] indep__dapp__consensys_Rocketpool__RocketTokenRETH: 17,925 tokens
+[38/150] indep__dapp__openzeppelin_Endaoment__Fund: 15,231 tokens
+[39/150] indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale: 12,528 tokens
+[40/150] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale: 11,667 tokens
+[41/150] indep__dapp__openzeppelin_Notional__EscrowStorage: 14,016 tokens
+[42/150] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway: 11,420 tokens
+[43/150] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper: 14,620 tokens
+[44/150] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded: 18,307 tokens
+[45/150] indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing: 12,090 tokens
+[46/150] indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH: 19,371 tokens
+[47/150] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced: 17,720 tokens
+[48/150] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet: 20,757 tokens
+[49/150] indep__dapp__Hacken_Tenderize__Livepeer: 18,997 tokens
+[50/150] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi: 22,215 tokens
+[51/150] indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm: 20,173 tokens
+indep__dapp__PeckShield_AirSwap__Swap: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk0)
+[52/150] indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource: 21,366 tokens
+indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knpjq)
+[53/150] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator: 10,770 tokens
+[54/150] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1: 22,466 tokens
+[55/150] indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code: 16,684 tokens
+[56/150] indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale: 26,570 tokens
+indep__dapp__QuillAudits_Lido_WstETH__WstETH: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk5)
+[57/150] indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20: 13,851 tokens
+[58/150] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle: 16,777 tokens
+[59/150] indep__dapp__Hacken_StudentCoin__STCERC20: 9,862 tokens
+[60/150] indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos: 20,581 tokens
+[61/150] indep__dapp__openzeppelin_Fei_Protocol__Pool: 22,528 tokens
+[62/150] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken: 17,593 tokens
+[63/150] indep__dapp__PeckShield_Duet__DYTokenERC20: 15,971 tokens
+[64/150] indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter: 15,738 tokens
+indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk7)
+indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pkd)
+[65/150] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution: 18,531 tokens
+indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund: stopping worker (AccessDenied: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kn7ym)
+[66/150] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry: 15,679 tokens
+[67/150] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards: 18,608 tokens
+[68/150] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy: 9,801 tokens
+[69/150] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale: 16,225 tokens
+[70/150] indep__dapp__QuillAudits_1inch_token__ERC20Permit: 10,562 tokens
+indep__dapp__Inspex_Otoro__Revealable: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gq)
+[71/150] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy: 20,223 tokens
+[72/150] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow: 19,436 tokens
+[73/150] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin: 11,268 tokens
+[74/150] indep__dapp__Inspex_YES_contracts__MarketImpl: 15,789 tokens
+[75/150] indep__dapp__Trail_of_Bits_88mph__xMPH: 20,226 tokens
+indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knmtd)
+[76/150] indep__dapp__QuillAudits_coalichain__Main: 13,608 tokens
+[77/150] indep__dapp__consensys_Balancer_Finance__BNum: 15,660 tokens
+indep__dapp__Hacken_Crodex__StakingRewardsFactory: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gw)
+TA mode: 77/150 contracts complete -> datasets\tool_results\llm_ta.json
+=== Thu Dec 10 15:14:00 IST 2026 gpt-oss: 177 replies missing ===
+=== Thu Dec 10 16:14:01 IST 2026 gpt-oss pass 2 ===
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba.json
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba_med.json
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba_dasp.json
+[auditor] indep__dapp__Hacken_Kingdom_Raids__Hero done
+[auditor] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership done
+[auditor] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway done
+[auditor] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator done
+[auditor] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken done
+[auditor] indep__dapp__consensys_Rocketpool__RocketTokenRETH done
+Exception in thread Thread-2 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20 done
+[auditor] indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code done
+[auditor] indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm done
+[auditor] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1 done
+[auditor] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle done
+[auditor] indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource done
+[auditor] indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract done
+[auditor] indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos done
+[auditor] indep__dapp__Hacken_StudentCoin__STCERC20 done
+[auditor] indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale done
+[auditor] indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations done
+[auditor] indep__dapp__QuillAudits_Lido_WstETH__WstETH done
+[auditor] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken done
+[auditor] indep__dapp__PeckShield_Duet__DYTokenERC20 done
+[auditor] indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter done
+[auditor] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards done
+[auditor] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution done
+[auditor] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry done
+[auditor] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy done
+[auditor] indep__dapp__openzeppelin_Fei_Protocol__Pool done
+[auditor] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund done
+[auditor] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale done
+[auditor] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards done
+[auditor] indep__dapp__Inspex_Otoro__Revealable done
+[auditor] indep__dapp__QuillAudits_1inch_token__ERC20Permit done
+      daily limit on groq key 5, switching to groq key 11
+[auditor] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow done
+[auditor] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin done
+[auditor] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc done
+[auditor] indep__dapp__Inspex_YES_contracts__MarketImpl done
+[auditor] indep__dapp__Hacken_Crodex__StakingRewardsFactory done
+[auditor] indep__dapp__QuillAudits_coalichain__Main done
+[auditor] indep__dapp__consensys_Balancer_Finance__BNum done
+[auditor] indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst done
+[auditor] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault done
+[auditor] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20 done
+      daily limit on groq key 6, switching to groq key 12
+[auditor] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy done
+[auditor] indep__dapp__Trail_of_Bits_88mph__xMPH done
+[auditor] indep__oz__access_Ownable done
+      daily limit on groq key 10, switching to groq key 13
+[auditor] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet done
+[auditor] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction done
+Exception in thread Thread-6 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 158, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_gptlens.py", line 131, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_gptlens.json'
+[auditor] indep__oz__access_Ownable2Step done
+[auditor] indep__oz__crosschain_optimism_LibOptimism done
+[auditor] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild done
+[auditor] indep__oz__access_AccessControlEnumerable done
+[auditor] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits done
+indep__oz__governance_extensions_GovernorTimelockCompound: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk7)
+[auditor] indep__dapp__consensys_Skale_Token__DelegationRequestManager done
+[auditor] indep__dapp__Hacken_CGU__CGUToken done
+[auditor] indep__oz__governance_extensions_GovernorPreventLateQuorum done
+[auditor] indep__oz__crosschain_amb_LibAMB done
+indep__oz__governance_IGovernor: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kn7ym)
+[auditor] indep__oz__crosschain_arbitrum_LibArbitrumL2 done
+[auditor] indep__dapp__Hacken_Ground_Zero__IDO done
+[auditor] indep__oz__finance_VestingWallet done
+indep__oz__governance_extensions_GovernorVotesComp: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk0)
+indep__oz__governance_extensions_GovernorTimelockControl: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk5)
+[auditor] indep__oz__governance_extensions_GovernorVotes done
+indep__oz__proxy_ERC1967_ERC1967Proxy: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk1)
+[auditor] indep__oz__metatx_ERC2771Context done
+[auditor] indep__oz__governance_utils_Votes done
+[auditor] indep__oz__proxy_Proxy done
+indep__oz__security_PullPayment: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pka)
+[auditor] indep__oz__proxy_utils_UUPSUpgradeable done
+[auditor] indep__oz__proxy_Clones done
+[auditor] indep__oz__token_ERC1155_extensions_ERC1155Pausable done
+[auditor] indep__oz__security_ReentrancyGuard done
+[auditor] indep__oz__token_ERC20_extensions_ERC20Burnable done
+indep__oz__token_ERC20_extensions_ERC20Pausable: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gq)
+indep__oz__token_ERC1155_extensions_ERC1155Supply: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gw)
+[critic] indep__dapp__Hacken_Kingdom_Raids__Hero done
+[critic] indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm done
+[critic] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator done
+[critic] indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20 done
+      daily limit on groq key 7, switching to groq key 11
+      daily limit on groq key 6, switching to groq key 12
+      groq does not serve openai/gpt-oss-120b any more; skipping it
+      daily limit on groq key 3, switching to groq key 13
+indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code: stopping worker (DailyLimitReached: groq: model unavailable, no other keys left)
+indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pkd)
+indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk4)
+indep__dapp__consensys_Rocketpool__RocketTokenRETH: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk1)
+indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pka)
+[critic] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership done
+[critic] indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract done
+indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk7)
+[critic] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken done
+[critic] indep__dapp__Hacken_StudentCoin__STCERC20 done
+indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kn7ym)
+indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gq)
+[critic] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle done
+[critic] indep__dapp__QuillAudits_Lido_WstETH__WstETH done
+[critic] indep__dapp__openzeppelin_Fei_Protocol__Pool done
+[critic] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards done
+[critic] indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter done
+[critic] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution done
+[critic] indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations done
+[critic] indep__dapp__PeckShield_Duet__DYTokenERC20 done
+[critic] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry done
+[critic] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund done
+[critic] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale done
+[critic] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy done
+indep__dapp__Inspex_Otoro__Revealable: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knmtd)
+[critic] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards done
+[critic] indep__dapp__QuillAudits_1inch_token__ERC20Permit done
+[critic] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy done
+[critic] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow done
+[critic] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin done
+[critic] indep__dapp__Trail_of_Bits_88mph__xMPH done
+[critic] indep__dapp__Inspex_YES_contracts__MarketImpl done
+[critic] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc done
+[critic] indep__dapp__QuillAudits_coalichain__Main done
+[critic] indep__dapp__consensys_Balancer_Finance__BNum done
+indep__dapp__Hacken_Crodex__StakingRewardsFactory: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knpjq)
+GPTLens: 80/150 contracts complete -> datasets\tool_results\llm_gptlens.json
+      daily limit on groq key 1, switching to groq key 5
+      daily limit on groq key 2, switching to groq key 6
+[auditor] paper__gasless_send__ETHDropOpenAdd done
+      daily limit on groq key 5, switching to groq key 7
+[auditor] paper__unsafe_delegatecall__FibonacciBalance done
+[auditor] paper__gasless_send__Axioms done
+[auditor] paper__bad_randomness__smart_billions done
+      daily limit on groq key 1, switching to groq key 5
+      daily limit on groq key 2, switching to groq key 6
+      daily limit on groq key 3, switching to groq key 7
+      daily limit on groq key 5, switching to groq key 8
+      daily limit on groq key 6, switching to groq key 9
+      daily limit on groq key 7, switching to groq key 10
+      daily limit on groq key 8, switching to groq key 11
+      daily limit on groq key 11, switching to groq key 12
+[critic] paper__gasless_send__Axioms done
+[critic] paper__gasless_send__ETHDropOpenAdd done
+      daily limit on groq key 12, switching to groq key 13
+paper__bad_randomness__smart_billions: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gw)
+paper__unsafe_delegatecall__FibonacciBalance: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk1)
+GPTLens: 123/125 contracts complete -> datasets\tool_results\llm_gptlens.json
+TA mode: 77/150 contracts complete; ~16,122 tokens per contract; ~1.18M tokens to go
+      nvidia does not serve openai/gpt-oss-120b any more; skipping it
+indep__dapp__Hacken_Crodex__StakingRewardsFactory: stopping worker (DailyLimitReached: nvidia: model unavailable, no other keys left)
+indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk0)
+indep__dapp__PeckShield_AirSwap__Swap: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk4)
+indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knpjq)
+indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pkd)
+indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk5)
+indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk4)
+indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pka)
+indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gw)
+indep__dapp__QuillAudits_Lido_WstETH__WstETH: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk7)
+indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kn7ym)
+indep__dapp__consensys_0x_v3_Staking__MixinScheduler: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk1)
+[79/150] indep__dapp__Inspex_Otoro__Revealable: 15,436 tokens
+[79/150] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund: 14,677 tokens
+indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knmtd)
+indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gq)
+TA mode: 79/150 contracts complete -> datasets\tool_results\llm_ta.json
+=== Thu Dec 10 16:30:30 IST 2026 gpt-oss: 143 replies missing ===
+=== Thu Dec 10 17:30:31 IST 2026 gpt-oss pass 3 ===
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba.json
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba_med.json
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba_dasp.json
+[auditor] indep__oz__token_ERC1155_extensions_ERC1155Supply done
+[auditor] indep__oz__governance_extensions_GovernorVotesComp done
+[auditor] indep__oz__governance_extensions_GovernorTimelockControl done
+[auditor] indep__oz__proxy_ERC1967_ERC1967Proxy done
+[auditor] indep__oz__governance_IGovernor done
+[auditor] indep__dapp__PeckShield_AirSwap__Swap done
+[auditor] indep__oz__token_ERC20_extensions_ERC20Pausable done
+[auditor] indep__oz__security_PullPayment done
+[auditor] indep__oz__token_ERC20_extensions_ERC20Permit done
+[auditor] indep__oz__token_ERC721_extensions_ERC721Burnable done
+[auditor] indep__oz__token_ERC20_extensions_ERC20Snapshot done
+[auditor] indep__oz__token_ERC721_extensions_ERC721Enumerable done
+[auditor] indep__oz__utils_Create2 done
+[auditor] indep__oz__utils_Base64 done
+[auditor] indep__oz__governance_extensions_GovernorTimelockCompound done
+[auditor] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply done
+[auditor] indep__oz__utils_introspection_ERC1820Implementer done
+[auditor] indep__oz__token_ERC721_utils_ERC721Holder done
+[auditor] indep__oz__utils_Address done
+[auditor] indep__oz__token_ERC721_extensions_ERC721URIStorage done
+      daily limit on groq key 5, switching to groq key 11
+      daily limit on groq key 6, switching to groq key 12
+[auditor] indep__oz__utils_cryptography_EIP712 done
+[auditor] indep__oz__utils_escrow_RefundEscrow done
+[auditor] indep__oz__utils_StorageSlot done
+[auditor] indep__oz__utils_introspection_ERC165Checker done
+[auditor] indep__oz__utils_introspection_ERC165Storage done
+[auditor] indep__oz__utils_structs_BitMaps done
+[auditor] indep__oz__utils_cryptography_MerkleProof done
+[auditor] indep__oz__utils_escrow_Escrow done
+[auditor] indep__oz__utils_structs_DoubleEndedQueue done
+[auditor] indep__oz__utils_ShortStrings done
+[auditor] indep__oz__utils_Timers done
+[auditor] indep__oz__utils_structs_EnumerableSet done
+[critic] indep__dapp__PeckShield_AirSwap__Swap done
+      daily limit on groq key 6, switching to groq key 11
+      daily limit on groq key 5, switching to groq key 12
+[critic] indep__dapp__consensys_Rocketpool__RocketTokenRETH done
+[critic] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20 done
+[critic] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken done
+[critic] indep__dapp__Hacken_Crodex__StakingRewardsFactory done
+[critic] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1 done
+[critic] indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource done
+[critic] indep__dapp__Inspex_Otoro__Revealable done
+[critic] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway done
+[critic] indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos done
+[critic] indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code done
+[critic] indep__dapp__Hacken_CGU__CGUToken done
+[critic] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction done
+[critic] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault done
+      daily limit on groq key 3, switching to groq key 13
+[critic] indep__oz__access_Ownable2Step done
+[critic] indep__oz__access_Ownable done
+[critic] indep__oz__access_AccessControlEnumerable done
+[critic] indep__oz__crosschain_amb_LibAMB done
+[critic] indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2 done
+[critic] indep__oz__crosschain_arbitrum_LibArbitrumL2 done
+[critic] indep__oz__crosschain_optimism_LibOptimism done
+indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pkd)
+[critic] indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale done
+[critic] indep__oz__governance_extensions_GovernorTimelockControl done
+[critic] indep__oz__governance_extensions_GovernorVotes done
+[critic] indep__oz__governance_extensions_GovernorVotesComp done
+[critic] indep__oz__governance_IGovernor done
+[critic] indep__oz__governance_utils_Votes done
+[critic] indep__oz__metatx_ERC2771Context done
+[critic] indep__oz__proxy_Clones done
+[critic] indep__oz__proxy_ERC1967_ERC1967Proxy done
+[critic] indep__oz__proxy_Proxy done
+[critic] indep__oz__proxy_utils_UUPSUpgradeable done
+[critic] indep__oz__security_PullPayment done
+[critic] indep__oz__security_ReentrancyGuard done
+[critic] indep__oz__token_ERC1155_extensions_ERC1155Pausable done
+[critic] indep__oz__token_ERC1155_extensions_ERC1155Supply done
+[critic] indep__oz__token_ERC20_extensions_ERC20Burnable done
+[critic] indep__oz__token_ERC20_extensions_ERC20Pausable done
+[critic] indep__oz__token_ERC20_extensions_ERC20Permit done
+[critic] indep__oz__token_ERC20_extensions_ERC20Snapshot done
+[critic] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply done
+[critic] indep__oz__token_ERC721_extensions_ERC721Burnable done
+[critic] indep__oz__token_ERC721_extensions_ERC721Enumerable done
+[critic] indep__oz__token_ERC721_extensions_ERC721URIStorage done
+[critic] indep__oz__token_ERC721_utils_ERC721Holder done
+[critic] indep__oz__utils_Address done
+[critic] indep__oz__utils_Base64 done
+[critic] indep__oz__utils_Create2 done
+[critic] indep__oz__utils_cryptography_EIP712 done
+[critic] indep__oz__utils_cryptography_MerkleProof done
+[critic] indep__oz__utils_escrow_Escrow done
+[critic] indep__oz__utils_escrow_RefundEscrow done
+[critic] indep__oz__utils_introspection_ERC165Checker done
+[critic] indep__oz__utils_introspection_ERC165Storage done
+[critic] indep__oz__utils_introspection_ERC1820Implementer done
+[critic] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet done
+[critic] indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst done
+[critic] indep__oz__utils_StorageSlot done
+[critic] indep__oz__utils_ShortStrings done
+[critic] indep__oz__utils_structs_BitMaps done
+[critic] indep__oz__utils_structs_EnumerableSet done
+[critic] indep__oz__utils_Timers done
+[critic] indep__oz__governance_extensions_GovernorTimelockCompound done
+[critic] indep__oz__finance_VestingWallet done
+[critic] indep__dapp__consensys_Skale_Token__DelegationRequestManager done
+[critic] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits done
+[critic] indep__oz__governance_extensions_GovernorPreventLateQuorum done
+indep__oz__utils_structs_DoubleEndedQueue: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pka)
+indep__dapp__Hacken_Ground_Zero__IDO: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk5)
+GPTLens: 147/150 contracts complete -> datasets\tool_results\llm_gptlens.json
+[critic] paper__bad_randomness__smart_billions done
+[critic] paper__unsafe_delegatecall__FibonacciBalance done
+GPTLens: 125/125 contracts complete -> datasets\tool_results\llm_gptlens.json
+TA mode: 79/150 contracts complete; ~16,095 tokens per contract; ~1.14M tokens to go
+      nvidia does not serve openai/gpt-oss-120b any more; skipping it
+indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: stopping worker (DailyLimitReached: nvidia: model unavailable, no other keys left)
+indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knpjq)
+indep__dapp__QuillAudits_Lido_WstETH__WstETH: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk7)
+indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk0)
+indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pka)
+indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk4)
+indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pkd)
+indep__dapp__PeckShield_AirSwap__Swap: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk4)
+indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kn7ym)
+indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gq)
+indep__dapp__consensys_0x_v3_Staking__MixinScheduler: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk1)
+indep__dapp__Hacken_Crodex__StakingRewardsFactory: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knmtd)
+[80/150] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet: 18,455 tokens
+indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk5)
+indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gw)
+[81/150] indep__dapp__Hacken_Ground_Zero__IDO: 26,703 tokens
+[82/150] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction: 18,078 tokens
+[83/150] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits: 19,529 tokens
+[84/150] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault: 10,696 tokens
+[85/150] indep__dapp__consensys_Skale_Token__DelegationRequestManager: 16,388 tokens
+[86/150] indep__dapp__Hacken_CGU__CGUToken: 17,507 tokens
+[87/150] indep__oz__access_AccessControlEnumerable: 10,101 tokens
+[88/150] indep__oz__access_Ownable: 10,116 tokens
+[89/150] indep__oz__access_Ownable2Step: 10,824 tokens
+[90/150] indep__oz__crosschain_amb_LibAMB: 9,561 tokens
+[91/150] indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2: 9,091 tokens
+[92/150] indep__oz__crosschain_arbitrum_LibArbitrumL2: 9,274 tokens
+[93/150] indep__oz__crosschain_optimism_LibOptimism: 9,471 tokens
+[94/150] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild: 11,667 tokens
+[95/150] indep__oz__finance_VestingWallet: 15,037 tokens
+[96/150] indep__oz__governance_extensions_GovernorPreventLateQuorum: 12,262 tokens
+[97/150] indep__oz__governance_extensions_GovernorTimelockCompound: 20,152 tokens
+[98/150] indep__oz__governance_extensions_GovernorTimelockControl: 17,214 tokens
+[99/150] indep__oz__governance_extensions_GovernorVotes: 10,843 tokens
+[100/150] indep__oz__governance_extensions_GovernorVotesComp: 9,996 tokens
+[101/150] indep__oz__governance_IGovernor: 14,493 tokens
+[102/150] indep__oz__governance_utils_Votes: 19,199 tokens
+[103/150] indep__oz__metatx_ERC2771Context: 10,564 tokens
+[104/150] indep__oz__proxy_Clones: 12,919 tokens
+[105/150] indep__oz__proxy_ERC1967_ERC1967Proxy: 9,850 tokens
+[106/150] indep__oz__proxy_Proxy: 9,866 tokens
+indep__oz__proxy_utils_UUPSUpgradeable: stopping worker (DailyLimitReached: Error code: 429 - {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons)
+TA mode: 106/150 contracts complete -> datasets\tool_results\llm_ta.json

@@ -41283,5 +41283,1168 @@
   ],
   "from": "LabeledDataset.csv/wallet_sucide.sol",
   "similarity": 1.0
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-OriginDollar/origin-dollar-81431fd3b2aa4c518ffc389844f9708c00b516f0/contracts/contracts/strategies/AaveStrategy.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "withdraw"
+   ],
+   [
+    "denial_of_service",
+    "safeApproveAllTokens"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Bond Appetit-Bond Appetit/bondappetit-protocol-355180f0aca0b29d60d808f761052956b7a3a159/contracts/Investment.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "_governanceTokenPrice"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/SlowMist-Booster-Protocol_\u667a\u80fd\u5b89\u5168\u5ba1\u8ba1\u62a5\u544a/boosterProtocol-946b15629c410d706856584f3aa04001d6a55bd2/contracts/utils/BuybackBooToken.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "buyback"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinbae-Pud.Fi Strategy_Bacdai/StrategyBasisBacDaiLp0x31dfcB1C5dF01A27F8b0b5F9cD1585FE92C7970e/contracts/strategies/strategy-basis-farm-base.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "harvest"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Basic_Attention_Token/basic-attention-token-crowdsale-17a5f8440a256a6dc5d8dd894b9615182c2901b2/BAToken.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "refund"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-GrowthDeFi WHEAT/wheat-v1-core-8360ac0a537589bb974e8a5a169bb3e7c95d2857/contracts/Exchange.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "convertFundsFromInput"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-1inch_Liquidity_Protocol/liquidity-protocol-d3652c992073efed6367ff93f9e8a18dcbd80e9c/contracts/inch/GovernanceMothership.sol": {
+  "pairs": [
+   [
+    "other",
+    "notifyFor"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Dfyn Smart Contract/dual-farm-f44a4dcbeb41f38a9c02cb877a8c95b92685f972/contracts/StakingRewardsFactory.sol": {
+  "pairs": [
+   [
+    "bad_randomness",
+    "constructor"
+   ],
+   [
+    "bad_randomness",
+    "notifyRewardAmount"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-PoolTogether_LootBox_and_MultipleWinners_Strategy/loot-box-2cbea5a85d53c555e28791df5b264d7b32779eea/contracts/LootBox.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "transferEther"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Arkania Protocol/Code-4fe28aed2e2549ba649ed2edb6a11ef7d2ac73fd/AniaStake.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "redistributeRewards"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Yearn Finance-Generic Lender/yearnV2-generic-lender-strat-979ef2f0e5da39ca59a5907c37ba2064fcd6be82/contracts/GenericLender/GenericLenderBase.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "sweep"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-YieldProtocol/fyDai-4422fda75931f2bfea49f5041ec90dc026e5c03d/contracts/helpers/ERC20Permit.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "permit"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-SNX FlashBurn Smart Contract Audit/flashburn-3aa02a3d63d9e0110a5b6669a4a4011ceee3cf2b/packages/contracts/contracts/SNXFlashLoanTool.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "swap"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Golem_Network_Token/golem-crowdfunding-50100b27a7c6841ed430a028d100f5d45ba08fb1/GNTAllocation.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "GNTAllocation"
+   ],
+   [
+    "integer_overflow",
+    "unlock"
+   ],
+   [
+    "timestamp_dependence",
+    "GNTAllocation"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-Pandora/smart-contract-d0aa3193b8ffcd7fc84481c30e16283837319719/contracts/0.8.x/contracts/libraries/Random.sol": {
+  "pairs": [
+   [
+    "bad_randomness",
+    "computerSeed"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-TMC Token Smart Contract Audit/ERC20-Contract-b923cde02d2fd928760cc1e810410c2064fe1530/ERC20_Contract.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "start"
+   ],
+   [
+    "access_control",
+    "stop"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-dharma-smartwallet/dharma-smart-wallet-b1d510d03b97a9c8457b9c0b9c91568a09ccc95d/contracts/factories/smart-wallet/DharmaSmartWalletFactoryV1.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "_getSaltAndTarget"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Inspex-SpookySwap Integration & Fantom Expansion/bsc-alpaca-contract-4553a34a6dcfcfbf7aebc693bb5c5c6074c73129/contracts/6/protocol/strategies/spookyswap/SpookySwapStrategyAddBaseTokenOnly.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "execute"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Solidified-Aztec Lido Bridge/aztec-connect-bridges-d5aca13d4d0a17b21eeddf77f49f4c6613461fb0/src/bridges/lido/LidoBridge.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "wrapETH"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-COSMOS_Fundraiser/fundraiser-lib-693cf3f32e9fd679216372876dda86fa57a3277e/src/truffle/contracts/Fundraiser.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "Fundraiser"
+   ],
+   [
+    "integer_overflow",
+    "adjustRate"
+   ],
+   [
+    "integer_overflow",
+    "donate"
+   ],
+   [
+    "integer_overflow",
+    "fallback"
+   ],
+   [
+    "integer_overflow",
+    "halt"
+   ],
+   [
+    "integer_overflow",
+    "kill"
+   ],
+   [
+    "integer_overflow",
+    "unhalt"
+   ],
+   [
+    "reentrancy",
+    "donate"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-0x_v3_Staking/0x-monorepo-b8e01d7be535196a3145a431291183ecfbb333c6/contracts/staking/contracts/src/sys/MixinScheduler.sol": {
+  "pairs": [
+   [
+    "timestamp_dependence",
+    "_goToNextEpoch"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-DSG/core-6f607f77698936e132e4e9b5cb4d75580636d919/contracts/libraries/Random.sol": {
+  "pairs": [
+   [
+    "bad_randomness",
+    "computerSeed"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Kingdom Raids/kr-nft-6dafe413dd90e5b1c1e85a5b8ec6c8fc71fd87af/kr-nft-6dafe413dd90e5b1c1e85a5b8ec6c8fc71fd87af/contracts/Hero/Hero.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "setSupplyLimit"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-Primitive/rmm-core-5dcf4306fc32fb9a4e3c154deb86f6b9d513c344/contracts/libraries/Transfers.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "safeTransfer"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Runtime_V\u0435rification-GnosisSafe/safe-contracts-427d6f7e779431333c54bcb4d4cde31e4d57ce96/contracts/base/OwnerManager.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "addOwnerWithThreshold"
+   ],
+   [
+    "integer_overflow",
+    "addOwnerWithThreshold"
+   ],
+   [
+    "integer_overflow",
+    "removeOwner"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/SlowMist-ForTube2.0 Smart Contract Security Audit Report/bond-854527d0ea7ad2ddd3504b4d4ae3fcb57cb6445d/contracts/PRA.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "lock"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Kyber Network-V1/dao_sc-616906abeed505f8d29186e147eb6736a914f49a/EpochVotingPowerStrategy.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "handleWithdrawal"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Retreeb/staking-platform-de6c61f7559d9405ff6a764e8c0becdae8630ff7/StakingPlatform.sol": {
+  "pairs": [
+   [
+    "timestamp_dependence",
+    "_percentageTimeRemaining"
+   ],
+   [
+    "timestamp_dependence",
+    "_updateRewards"
+   ],
+   [
+    "timestamp_dependence",
+    "deposit"
+   ],
+   [
+    "timestamp_dependence",
+    "startStaking"
+   ],
+   [
+    "timestamp_dependence",
+    "withdraw"
+   ],
+   [
+    "timestamp_dependence",
+    "withdrawResidualBalance"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/ImmuneBytes-LeadWallet Final Audit Report/LEAD-Stake-DApp-Backend-298d3157c32147bf5432b376e39b436381d5e8e8/ERC20.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "transfer"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-UniswapV3Core/v3-core-99223f33fd69a9e024f00bd8eea17b029d3f8f2d/contracts/libraries/TransferHelper.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "safeTransfer"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-AAVE-ParaSwap Adapter/aave-protocol-v2-14e2ab47d95f42ec5ee486f367067e78a7588878/contracts/adapters/BaseParaSwapAdapter.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "_pullAToken"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_pullAToken"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Solidity_Finance-OKLG - Smart Contract/contracts-e167d0d742d21bcc62d7a5b770a1f0ed1cf31eca/contracts/OKLGAtomicSwap.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "setOracleAddress"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-golem/golem-contracts-62a1e0dab3baf8e9bff79b653dffa7df5f2d10a0/contracts/open_zeppelin/ERC20.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "approve"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Chainsulting-DSLA Protocol-project1/Stacktical/DSLA Token Smart Contract/contracts/DSLA/LockupToken.sol": {
+  "pairs": [
+   [
+    "timestamp_dependence",
+    "constructor"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Backed Smart Contract/backed-token-contracts-de0d6e6e8484f6147322538d0ab2a77091beb7ba/contracts/BackedToken.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "unlock"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-Kalmar/leverage-yield-contracts-ad08aef5a2281639a3226f31d4d8d5aaba73967e/contracts/MasterChefGoblinConfig.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "isStable"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-PoolTogether_Pods/pods-v3-contracts-879dc8b911fc506dd6bead1f36eade919ccfea57/contracts/TokenDrop.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "initialize"
+   ],
+   [
+    "reentrancy",
+    "claim"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinfabrik-Avalaunch Audit Allocation Staking and Sales/xava-protocol-fd252f8b9b0283d245d9d561130fe789ff08dfe9/contracts/Admin.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "removeAdmin"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Rocketpool/rocketpool-2.5-Tokenomics-updates/contracts/contract/token/RocketTokenRETH.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "burn"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Mate/mate-contracts-8d013762e0373e2bb3d0e0c4fc606b9bd4daacbe/UniswapHandler.sol": {
+  "pairs": [
+   [
+    "timestamp_dependence",
+    "_swap"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-AaveV3/code/aave-v3-core-14f6148e21b477d78347db6a1603039c9559e275/contracts/protocol/libraries/configuration/UserConfiguration.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "isUsingAsCollateralOne"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-DeFi_Saver/defisaver-v3-contracts-cb29669a84c2d6fffaf2231c0938eb407c060919/contracts/actions/compound/helpers/CompHelper.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "enterMarket"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "exitMarket"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Endaoment/endaoment-contracts-f60aa253d3d869ad6460877f23e6092acb313add/Fund.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "finalizeGrant"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Decentraland_MANA_Token/mana-a13905356378cc0153dd3c2153c8ceae6400970d/ContinuousCrowdsale.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "buyTokens"
+   ],
+   [
+    "front_running",
+    "prepareContinuousPurchase"
+   ],
+   [
+    "integer_overflow",
+    "checkContinuousPurchase"
+   ],
+   [
+    "integer_overflow",
+    "processPurchase"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/BlockSec-blocksec_alpaca_v1.0_signed/bsc-alpaca-contract-cb13e32fe5a4ba6f63b0235bd4624715592e4abe/contracts/8.10/protocol/PriceHelper.sol": {
+  "pairs": [
+   [
+    "timestamp_dependence",
+    "getTokenPrice"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinspect-Incognito Audit/bridge-eth-4879219669a38d601265582f815596b6775855b6/bridge/contracts/transparentUpgraded.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "claim"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Optimism/contracts-18e128343731b9bde23812ce932e24d81440b6b7/contracts/optimistic-ethereum/OVM/bridge/tokens/OVM_L1ERC20Gateway.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "_handleFinalizeWithdrawal"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_handleInitiateDeposit"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/New_Alchemy_Security_Audit-ICOVO Smart Contract Audit/DAICOVO-417b33a6159a21df73221dbdc942cbd73a9c2b06/IndividuallyCappedCrowdsale.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "getUserCap"
+   ],
+   [
+    "denial_of_service",
+    "setGroupCap"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Yearn Finance-Yearn Protocol V1/yearn-protocol-9ff0dc0ea73642c529383d0675930a41bf033295/contracts/vaults/yWETH.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "depositETH"
+   ],
+   [
+    "reentrancy",
+    "withdrawETH"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Recoverable_Wallet/recoverable-wallet-2207f5a7cc3b2607f7f97a769fbca7fe9235952b/contracts/source/recoverable-wallet.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "accept_ownership"
+   ],
+   [
+    "front_running",
+    "add_recovery_address"
+   ],
+   [
+    "front_running",
+    "cancel_ownership_transfer"
+   ],
+   [
+    "front_running",
+    "cancel_recovery"
+   ],
+   [
+    "front_running",
+    "finish_recovery"
+   ],
+   [
+    "front_running",
+    "remove_recovery_address"
+   ],
+   [
+    "front_running",
+    "start_ownership_transfer"
+   ],
+   [
+    "front_running",
+    "start_recovery"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-BitSliced Smart Contract/SLICED-Smart-Contract-d243190125c15dbe9628a844f764a5d0e484f3a0/Sliced.sol": {
+  "pairs": [
+   [
+    "timestamp_dependence",
+    "sendTokens"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinfabrik-Worldbit Token Sale Smart Contract Audit/ico-445cc0c28894a85cb58f54631666deafdd35d859/contracts/TokenTranchePricing.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "TokenTranchePricing"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinfabrik-Beluga Pay (BBI) Security Audit/contractBBIT-master/bbi.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "fallback"
+   ],
+   [
+    "integer_overflow",
+    "buyBBITokens"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Tenderize/tender-core-1fd606141625171fe792045ae9233890262d2d62/contracts/tenderizer/integrations/livepeer/Livepeer.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "_claimSecondaryRewards"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_withdraw"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinbae-Barnbridge_YieldFarming/YieldFarm0xB3F7abF8FA1Df0fF61C5AC38d35e20490419f4bb/contracts/YieldFarm.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "massHarvest"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-PoolTogether_Sushi_and_Yearn_V2_Yield_Sources/pooltogether-yearnv2-yield-source-a34857f1555908a6263d2ebd189f0cb40e1858da/contracts/yield-source/YearnV2YieldSource.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "supplyTokenTo"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Pickle Finance-Strategy-Curve-scrv-v4_1/protocol-master/strategy-curve-scrv-v4_1.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "harvest"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-iExec_RLC_Token/rlc-token-3d9aa99ba33bb035c59740a621b1f21cd45cbac5/Crowdsale.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "Crowdsale"
+   ],
+   [
+    "integer_overflow",
+    "closeCrowdsaleForRefund"
+   ],
+   [
+    "integer_overflow",
+    "fallback"
+   ],
+   [
+    "integer_overflow",
+    "finalizeTEST"
+   ],
+   [
+    "integer_overflow",
+    "receiveBTC"
+   ],
+   [
+    "integer_overflow",
+    "receiveETH"
+   ],
+   [
+    "timestamp_dependence",
+    "Crowdsale"
+   ],
+   [
+    "timestamp_dependence",
+    "finalize"
+   ],
+   [
+    "timestamp_dependence",
+    "minCapNotReached"
+   ],
+   [
+    "timestamp_dependence",
+    "receiveETH"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/BlockSec-blocksec_stnd_v1.7_signed/standard-evm-d7c016ca098a4e5a554583c499fc0cead4db7088/contracts/pools/liquidation/Liquidator.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "distribute"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Callisto_Network-MaxiMine Token (MXM) Security Audit/code/code.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "transfer"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-AirSwap/airswap-protocols-b87d292aaf6e28ede564b7ea28ece39219994607/source/swap/contracts/Swap.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "cancel"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-ampleforth/market-oracle-888fccaf05786f3f7f49e18ff040f911d44906f4/contracts/MarketOracle.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "removeSourceAtIndex"
+   ],
+   [
+    "reentrancy",
+    "getPriceAnd24HourVolume"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Amplify Smart Contract/contracts-d8af5f11f3b6ab59d09a56ebc229012900dc1cc8/protocol/contracts/ERC20/ERC20.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "approve"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-EtherCamp_ProjectKudos_public_code/virtual-accelerator-6665fdd4b71088443a74d1ed9fda52c6a8c8b975/ProjectKudos.sol": {
+  "pairs": [
+   [
+    "timestamp_dependence",
+    "onlyOwner"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-KOK Token Smart Contract Audit/ERC-20-55a501fde12e782b99fe9d5756388c0de82f45ba/contract.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "start"
+   ],
+   [
+    "access_control",
+    "stop"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Fei_Protocol/fei-protocol-core-29aeefddd97f31c7f2a598fb3dca3ef24dc0beb4/Pool.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "burnFrom"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_deposit"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_withdraw"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-StudentCoin/stc-erc20-v2-412905ffa414c34b75fa4c52e5993318b2a5f067/STCERC20.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "batchTransfer"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/BlockSec-blocksec_impossible_finance_swap_v1.2/impossible-swap-core-29aaef89f996acdbee92b67c4d95fb608dc8b876/contracts/ImpossibleWrappedToken.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "deposit"
+   ],
+   [
+    "reentrancy",
+    "deposit"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Lido-WstETH/lido-dao-ea6fa222004b88e6a24b566a51e5b56b0079272d/contracts/0.6.12/WstETH.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "unwrap"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "wrap"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-MetaGameStarter Smart Contract/Tokenomics-Contracts-f3899d0a31dbb7386eacb7efefbff2ac32ce7cbb/contracts/Staking/LockedStakingRewards.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "constructor"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PeckShield-Duet/duet-collateral-contracts-92452dad092d6b5f76713484e30159b5fa75ea80/contracts/DYTokenERC20.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "depositTo"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Zer0_zBanc/zBanc-48da0ac1eebbe31a74742f1ae4281b156f03a4bc/solidity/contracts/converter/types/liquid-token/DynamicLiquidTokenConverter.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "reduceWeight"
+   ],
+   [
+    "reentrancy",
+    "reduceWeight"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-Timvi Governance Token and Distribution DAO Smart Contract Audit/Timvi-Governance-a6e5929701b5da5ef9980b668216410245da59b7/Distribution.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "notifyRewardAmount"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Blockchain Labs NZ-SynchroLife/synchrocoin-contracts-master/contracts/Migrations.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "Migrations"
+   ],
+   [
+    "access_control",
+    "setCompleted"
+   ],
+   [
+    "access_control",
+    "upgrade"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Fuel_Token/FUEL-Contracts-3717b751bb2fa57ae300776a93ee4d7d7beb2c07/FuelCrowdfund.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "closeCrowdfund"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Solidified-2Key [14.10.2019]/contracts-de171eb80e9ce1c6566a5d782f0a0549ab0151ad/contracts/2key/singleton-contracts/TwoKeyMaintainersRegistry.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "addMaintainers"
+   ],
+   [
+    "denial_of_service",
+    "removeMaintainers"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-1inch Exchange Staking Rewards Smart Contract Audit/liquidity-protocol-c9c8bc600e8e7897f70f84b006de601d4f4bcbe3/BaseRewards.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "notifyRewardAmount"
+   ],
+   [
+    "reentrancy",
+    "getReward"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Callisto_Network-Monsta Infinite Token Security Audit/moni-smart-contracts-3303268d5456d51a5f7412be8cfca7e3caf73ed5/contracts/presale/MonstaPresale.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "reclaimBNB"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/openzeppelin-Celo_Contracts_Audit_Release_4/celo-monorepo-f64b4c5b5228ecbf41e3e7cfdbb8c0e9a983eea2/packages/protocol/contracts/identity/IdentityProxy.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "makeCall"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Inspex-Otoro/Otoro-Audit-441f0995a86a421d7062f30abcdf654d86d0013c/contracts/lib/Revealable.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "getShuffledId"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-1inch-token/1inch-token-99fd056f91005ca521a02a005f7bcd8f77e06afc/contracts/ERC20Permit.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "permit"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Runtime_V\u0435rification-ElementFinance/elf-contracts-637c6f959315cbb11a164555e588520c7d89122b/contracts/YVaultAssetProxy.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "reserveDeposit"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Iosiro-Thales Airdrop and Staking Smart Contract Audit/contracts-a7a15db435b70be959f36c64f4367d54d68f3848/VestingEscrow.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "fund"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Blockchain Labs NZ-BitHero/BitHeroToken-master/AllocatedCrowdsaleMixin.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "isBreakingCap"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Trail_of_Bits-88mph/88mph-contracts-76cd9d1fc45e65f5d0f686621fe6af85c40aa140/contracts/rewards/xMPH.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "_deposit"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_distributeReward"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "_withdraw"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Inspex-YES contracts/YuemmaiRental_YES-contracts-de7684e0f771acefabe4d5f6f3648b81e75e83ff/MarketImpl.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "marketBuy"
+   ],
+   [
+    "front_running",
+    "merketSell"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/PepperSec-POA-Network-Bridge/tokenbridge-contracts-2bf70c7e9fd42968aec2dc352017618907834401/contracts/upgradeable_contracts/native_to_erc20/HomeBridgeNativeToErc.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "onExecuteAffirmation"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-coalichain/CoaliSC-3f0920d650467279f7ceee08776bd74ecadd3237/Main.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "createBallot"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Balancer_Finance/balancer-core-5d70da92b1bebaa515254d00a9e064ecac9bd18e/contracts/BNum.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "bmul"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Crodex/contracts-33725cd8d7aa018022a54aaa0e7fa29a89a4c2a4/staking/StakingRewardsFactory.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "notifyRewardAmounts"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Dare Smart Contract/code/ERC20.sol": {
+  "pairs": [
+   [
+    "unchecked_low_level_calls",
+    "_transfer"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-Burst Token Smart Contract/BURST-Token-33b0e2e7ec14828e000ae95e7d4cef77e0796acd/burst.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "approve"
+   ],
+   [
+    "integer_overflow",
+    "totalSupply"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/QuillAudits-PieDAO-ExperiPie/PieVaults-facf3c246d9c43f5b1e0bad7dc2b0a9a2a2393c5/contracts/facets/Call/CallFacet.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "call"
+   ],
+   [
+    "denial_of_service",
+    "callNoValue"
+   ],
+   [
+    "denial_of_service",
+    "removeCaller"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-Ground Zero/code/IDO.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "claim"
+   ],
+   [
+    "access_control",
+    "claimTheInvestments"
+   ],
+   [
+    "reentrancy",
+    "claim"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claim"
+   ],
+   [
+    "unchecked_low_level_calls",
+    "claimTheInvestments"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Growth_Defi_V1/growthdefi-v1-core-761f0a7af73a082ac64498061749db4466673542/contracts/modules/DydxFlashLoanAbstraction.sol": {
+  "pairs": [
+   [
+    "denial_of_service",
+    "_requestFlashLoan"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Runtime_V\u0435rification-Stakefish_BatchDeposit/eth2-batch-deposit-a4912b2d839305da8447b7cec6b2f09238b90e37/contracts/BatchDeposits.sol": {
+  "pairs": [
+   [
+    "front_running",
+    "batchDeposit"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Coinbae-Barnbridge_Vault/CommunityVault0xA3C299eEE1998F45c20010276684921EBE6423D9/contracts/CommunityVault.sol": {
+  "pairs": [
+   [
+    "reentrancy",
+    "setAllowance"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/consensys-Skale_Token/skale-manager-50c8f4e037f6bf578d62bd752516b17237b55811/contracts/delegation/DelegationRequestManager.sol": {
+  "pairs": [
+   [
+    "integer_overflow",
+    "createRequest"
+   ]
+  ],
+  "from": "dappscan-audit-report"
+ },
+ "datasets/dappscan/DAppSCAN-source/contracts/Hacken-CGU/CGUToken0x747D74dB20cc422F39ab54EDB2A3Ce21f3C98AF1/contracts/CGUToken.sol": {
+  "pairs": [
+   [
+    "access_control",
+    "getLockedAmount"
+   ],
+   [
+    "access_control",
+    "transferAndCall"
+   ]
+  ],
+  "from": "dappscan-audit-report"
  }
 }

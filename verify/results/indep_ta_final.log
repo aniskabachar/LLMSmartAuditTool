@@ -1,0 +1,20 @@
+TA mode: 135/150 contracts complete; ~14,772 tokens per contract; ~0.22M tokens to go
+      nvidia does not serve openai/gpt-oss-120b any more; skipping it
+      daily limit on nvidia key 14, switching to cloudflare key 16
+      daily limit on cloudflare key 15, switching to cloudflare key 17
+[136/150] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: 15,302 tokens
+[137/150] indep__oz__utils_structs_BitMaps: 10,029 tokens
+[138/150] indep__oz__utils_Base64: 12,508 tokens
+[139/150] indep__oz__proxy_utils_UUPSUpgradeable: 11,074 tokens
+[140/150] indep__oz__token_ERC721_utils_ERC721Holder: 8,198 tokens
+[141/150] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: 14,645 tokens
+[142/150] indep__oz__token_ERC721_extensions_ERC721URIStorage: 10,752 tokens
+[143/150] indep__dapp__QuillAudits_Lido_WstETH__WstETH: 13,368 tokens
+[144/150] indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: 14,380 tokens
+[145/150] indep__oz__utils_Address: 13,750 tokens
+[146/150] indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: 14,253 tokens
+[147/150] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: 18,702 tokens
+[148/150] indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: 19,122 tokens
+[149/150] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: 15,717 tokens
+[150/150] indep__dapp__PeckShield_AirSwap__Swap: 21,018 tokens
+TA mode: 150/150 contracts complete -> datasets\tool_results\llm_ta.json

@@ -1,0 +1,117 @@
+Slither 0.11.6: 35/150 done, 115 to go
+[1/115] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper: FAILED solc 0.8.10 0 findings 6.2s  ''
+[2/115] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken: FAILED solc 0.7.6 0 findings 8.68s  ''
+[3/115] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator: FAILED solc 0.8.26 0 findings 9.23s  ''
+[4/115] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin: FAILED solc 0.4.26 0 findings 7.73s  ''
+[5/115] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale: FAILED solc 0.6.0 0 findings 5.1s  ''
+[6/115] indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken: FAILED solc 0.4.24 0 findings 7.48s  ''
+[7/115] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault: FAILED solc 0.6.12 0 findings 8.25s  ''
+[8/115] indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm: FAILED solc 0.6.12 0 findings 6.94s  ''
+[9/115] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi: FAILED solc 0.4.19 0 findings 5.05s  ''
+[10/115] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded: FAILED solc 0.6.6 0 findings 5.49s  ''
+[11/115] indep__dapp__Hacken_Crodex__StakingRewardsFactory: FAILED solc 0.5.17 0 findings 8.76s  ''
+[12/115] indep__dapp__Hacken_Ground_Zero__IDO: FAILED solc 0.8.26 0 findings 8.03s  ''
+[13/115] indep__dapp__Hacken_Kingdom_Raids__Hero: FAILED solc 0.8.26 0 findings 6.94s  ''
+[14/115] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy: FAILED solc 0.7.6 0 findings 8.01s  ''
+[15/115] indep__dapp__Hacken_Mate__UniswapHandler: FAILED solc 0.8.26 0 findings 10.12s  ''
+[16/115] indep__dapp__Hacken_Retreeb__StakingPlatform: FAILED solc 0.8.9 0 findings 10.54s  ''
+[17/115] indep__dapp__Hacken_StudentCoin__STCERC20: FAILED solc 0.8.26 0 findings 19.98s  ''
+[18/115] indep__dapp__Hacken_Tenderize__Livepeer: FAILED solc 0.8.4 0 findings 11.0s  ''
+[19/115] indep__dapp__Inspex_Otoro__Revealable: FAILED solc 0.8.13 0 findings 7.47s  ''
+[20/115] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly: FAILED solc 0.6.6 0 findings 6.84s  ''
+[21/115] indep__dapp__Inspex_YES_contracts__MarketImpl: FAILED solc 0.8.26 0 findings 8.75s  ''
+[22/115] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards: FAILED solc 0.6.12 0 findings 8.52s  ''
+[23/115] indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool: FAILED solc 0.7.6 0 findings 10.79s  ''
+[24/115] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow: FAILED solc 0.5.17 0 findings 8.57s  ''
+[25/115] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution: FAILED solc 0.6.12 0 findings 7.86s  ''
+[26/115] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale: FAILED solc 0.4.26 0 findings 10.86s  ''
+[27/115] indep__dapp__PeckShield_AaveV3__UserConfiguration: FAILED solc 0.8.7 0 findings 6.82s  ''
+[28/115] indep__dapp__PeckShield_AirSwap__Swap: FAILED solc 0.5.12 0 findings 5.66s  ''
+[29/115] indep__dapp__PeckShield_DSG__Random: FAILED solc 0.6.12 0 findings 7.28s  ''
+[30/115] indep__dapp__PeckShield_Duet__DYTokenERC20: FAILED solc 0.8.9 0 findings 5.4s  ''
+[31/115] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig: FAILED solc 0.5.16 0 findings 5.34s  ''
+[32/115] indep__dapp__PeckShield_Pandora__Random: FAILED solc 0.8.4 0 findings 6.33s  ''
+[33/115] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: FAILED solc 0.4.24 0 findings 7.1s  ''
+[34/115] indep__dapp__QuillAudits_1inch_token__ERC20Permit: FAILED solc 0.6.12 0 findings 7.37s  ''
+[35/115] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: FAILED solc 0.6.12 0 findings 6.76s  ''
+[36/115] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken: FAILED solc 0.5.17 0 findings 9.88s  ''
+[37/115] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced: FAILED solc 0.8.12 0 findings 6.14s  ''
+[38/115] indep__dapp__QuillAudits_Bond_Appetit_Bond_Appetit__Investment: FAILED solc 0.6.12 0 findings 10.92s  ''
+[39/115] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: FAILED solc 0.8.26 0 findings 10.63s  ''
+[40/115] indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory: FAILED solc 0.6.12 0 findings 10.82s  ''
+[41/115] indep__dapp__QuillAudits_Lido_WstETH__WstETH: FAILED solc 0.6.12 0 findings 8.11s  ''
+[42/115] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: FAILED solc 0.8.0 0 findings 6.6s  ''
+[43/115] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1: FAILED solc 0.6.12 0 findings 11.75s  ''
+[44/115] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet: FAILED solc 0.7.6 0 findings 9.06s  ''
+[45/115] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase: FAILED solc 0.6.12 0 findings 14.02s  ''
+[46/115] indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH: FAILED solc 0.5.17 0 findings 8.34s  ''
+[47/115] indep__dapp__QuillAudits_coalichain__Main: FAILED solc 0.4.26 0 findings 8.75s  ''
+[48/115] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy: FAILED solc 0.8.26 0 findings 9.37s  ''
+[49/115] indep__dapp__Runtime_Vеrification_GnosisSafe__OwnerManager: FAILED solc 0.5.17 0 findings 11.09s  ''
+[50/115] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits: FAILED solc 0.6.11 0 findings 6.93s  ''
+[51/115] indep__dapp__SlowMist_Booster_Protocol_智能安全审计报告__BuybackBooToken: FAILED solc 0.6.12 0 findings 11.1s  ''
+[52/115] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry: FAILED solc 0.4.26 0 findings 11.01s  ''
+[53/115] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge: FAILED solc 0.8.26 0 findings 9.65s  ''
+[54/115] indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap: FAILED solc 0.8.26 0 findings 11.03s  ''
+[55/115] indep__dapp__Trail_of_Bits_88mph__xMPH: FAILED solc 0.8.3 0 findings 7.16s  ''
+[56/115] indep__dapp__Trail_of_Bits_OriginDollar__AaveStrategy: FAILED solc 0.5.11 0 findings 7.36s  ''
+[57/115] indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit: FAILED solc 0.6.12 0 findings 11.93s  ''
+[58/115] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle: FAILED solc 0.4.24 0 findings 11.26s  ''
+[59/115] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1: FAILED solc 0.5.11 0 findings 8.14s  ''
+[60/115] indep__dapp__consensys_0x_v3_Staking__MixinScheduler: FAILED solc 0.5.17 0 findings 10.18s  ''
+[61/115] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership: FAILED solc 0.6.12 0 findings 9.64s  ''
+[62/115] indep__dapp__consensys_Balancer_Finance__BNum: FAILED solc 0.5.12 0 findings 6.37s  ''
+[63/115] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: FAILED solc 0.6.12 0 findings 9.97s  ''
+[64/115] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction: FAILED solc 0.6.12 0 findings 8.66s  ''
+[65/115] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox: FAILED solc 0.6.12 0 findings 9.75s  ''
+[66/115] indep__dapp__consensys_PoolTogether_Pods__TokenDrop: FAILED solc 0.7.6 0 findings 9.91s  ''
+[67/115] indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource: FAILED solc 0.6.12 0 findings 9.46s  ''
+[68/115] indep__dapp__consensys_Rocketpool__RocketTokenRETH: FAILED solc 0.7.6 0 findings 8.62s  ''
+[69/115] indep__dapp__consensys_Skale_Token__DelegationRequestManager: FAILED solc 0.5.17 0 findings 8.91s  ''
+[70/115] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: FAILED solc 0.4.26 0 findings 9.87s  ''
+[71/115] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy: FAILED solc 0.5.17 0 findings 11.26s  ''
+[72/115] indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale: FAILED solc 0.4.26 0 findings 8.97s  ''
+[73/115] indep__dapp__openzeppelin_Endaoment__Fund: FAILED solc 0.6.12 0 findings 8.89s  ''
+[74/115] indep__dapp__openzeppelin_Fei_Protocol__Pool: FAILED solc 0.6.12 0 findings 8.16s  ''
+[75/115] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund: FAILED solc 0.4.26 0 findings 6.89s  ''
+[76/115] indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: FAILED solc 0.4.26 0 findings 7.54s  ''
+[77/115] indep__dapp__openzeppelin_Notional__EscrowStorage: FAILED solc 0.6.12 0 findings 7.74s  ''
+[78/115] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway: FAILED solc 0.7.6 0 findings 9.07s  ''
+[79/115] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet: FAILED solc 0.5.8 0 findings 5.35s  ''
+[80/115] indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale: FAILED solc 0.4.26 0 findings 6.56s  ''
+[81/115] indep__oz__access_AccessControlEnumerable: ok solc 0.8.26 21 findings 8.83s
+[82/115] indep__oz__access_Ownable: ok solc 0.8.26 3 findings 8.13s
+[83/115] indep__oz__access_Ownable2Step: ok solc 0.8.26 4 findings 7.4s
+[84/115] indep__oz__crosschain_amb_LibAMB: ok solc 0.8.26 3 findings 7.89s
+[85/115] indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2: ok solc 0.8.26 5 findings 6.97s
+[86/115] indep__oz__crosschain_arbitrum_LibArbitrumL2: ok solc 0.8.26 3 findings 8.28s
+[87/115] indep__oz__crosschain_optimism_LibOptimism: ok solc 0.8.26 3 findings 7.35s
+[88/115] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild: ok solc 0.8.26 14 findings 7.98s
+[89/115] indep__oz__finance_VestingWallet: ok solc 0.8.26 14 findings 8.2s
+[90/115] indep__oz__governance_IGovernor: ok solc 0.8.26 5 findings 7.46s
+[91/115] indep__oz__governance_extensions_GovernorPreventLateQuorum: ok solc 0.8.26 52 findings 10.99s
+[92/115] indep__oz__governance_extensions_GovernorTimelockCompound: ok solc 0.8.26 68 findings 11.62s
+[93/115] indep__oz__governance_extensions_GovernorTimelockControl: ok solc 0.8.26 64 findings 12.33s
+[94/115] indep__oz__governance_extensions_GovernorVotes: ok solc 0.8.26 54 findings 10.86s
+[95/115] indep__oz__governance_extensions_GovernorVotesComp: ok solc 0.8.26 72 findings 14.57s
+[96/115] indep__oz__governance_utils_Votes: ok solc 0.8.26 45 findings 12.35s
+[97/115] indep__oz__metatx_ERC2771Context: ok solc 0.8.26 6 findings 9.12s
+[98/115] indep__oz__proxy_ERC1967_ERC1967Proxy: ok solc 0.8.26 28 findings 11.35s
+[99/115] indep__oz__proxy_utils_UUPSUpgradeable: ok solc 0.8.26 28 findings 11.11s
+[100/115] indep__oz__security_PullPayment: ok solc 0.8.26 12 findings 10.7s
+[101/115] indep__oz__token_ERC1155_extensions_ERC1155Pausable: ok solc 0.8.26 20 findings 9.55s
+[102/115] indep__oz__token_ERC1155_extensions_ERC1155Supply: ok solc 0.8.26 14 findings 8.84s
+[103/115] indep__oz__token_ERC20_extensions_ERC20Burnable: ok solc 0.8.26 4 findings 8.53s
+[104/115] indep__oz__token_ERC20_extensions_ERC20Pausable: ok solc 0.8.26 11 findings 9.23s
+[105/115] indep__oz__token_ERC20_extensions_ERC20Permit: ok solc 0.8.26 40 findings 8.88s
+[106/115] indep__oz__token_ERC20_extensions_ERC20Snapshot: ok solc 0.8.26 27 findings 8.58s
+[107/115] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply: ok solc 0.8.26 5 findings 9.07s
+[108/115] indep__oz__token_ERC721_extensions_ERC721Burnable: ok solc 0.8.26 27 findings 9.02s
+[109/115] indep__oz__token_ERC721_extensions_ERC721Enumerable: ok solc 0.8.26 28 findings 8.57s
+[110/115] indep__oz__token_ERC721_extensions_ERC721URIStorage: ok solc 0.8.26 29 findings 12.71s
+[111/115] indep__oz__token_ERC721_utils_ERC721Holder: ok solc 0.8.26 1 findings 7.87s
+[112/115] indep__oz__utils_cryptography_EIP712: ok solc 0.8.26 32 findings 8.44s
+[113/115] indep__oz__utils_escrow_Escrow: ok solc 0.8.26 11 findings 7.11s
+[114/115] indep__oz__utils_escrow_RefundEscrow: ok solc 0.8.26 11 findings 9.63s
+[115/115] indep__oz__utils_structs_DoubleEndedQueue: ok solc 0.8.26 3 findings 8.48s
+done: 517/654 compiled and analysed -> datasets\tool_results\slither_local.json

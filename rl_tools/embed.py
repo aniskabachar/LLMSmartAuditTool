@@ -30,7 +30,7 @@ MODELS = {"unixcoder": "microsoft/unixcoder-base", "codebert": "microsoft/codebe
 CACHE = TR / "embeddings.json"
 MODEL = MODELS["unixcoder"]
 FIT_ON = "agents_live_qwen_tools.json"                      # PCA fitted on these 269 only
-DATASETS = ["agents_live_qwen_tools.json", "union_tools.json", "paper_agents_tools.json"]
+DATASETS = ["agents_live_qwen_tools.json", "union_tools.json", "paper_agents_tools.json", "indep_agents_tools.json"]
 N_BASE = 28
 
 

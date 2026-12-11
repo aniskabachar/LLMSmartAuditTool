@@ -1,0 +1,700 @@
+=== Thu Dec 10 12:21:32 IST 2026 qwen pass 1 ===
+490 done, 150 to go
+[491/150] indep__dapp__Trail_of_Bits_OriginDollar__AaveStrategy: stop 1659 tok 13.61s
+[492/150] indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory: stop 1806 tok 13.63s
+[493/150] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox: stop 1577 tok 14.03s
+[494/150] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stop 2050 tok 14.12s
+[495/150] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership: stop 1493 tok 14.17s
+[496/150] indep__dapp__Coinbae_Pud_Fi_Strategy_Bacdai__strategy_basis_farm_base: stop 1738 tok 14.22s
+[497/150] indep__dapp__SlowMist_Booster_Protocol_智能安全审计报告__BuybackBooToken: stop 1545 tok 14.37s
+[498/150] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase: stop 1047 tok 0.78s
+[499/150] indep__dapp__PeckShield_Pandora__Random: stop 1006 tok 0.66s
+[500/150] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1: stop 1114 tok 0.57s
+[501/150] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stop 1925 tok 15.18s
+[502/150] indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stop 1267 tok 1.22s
+[503/150] indep__dapp__QuillAudits_Bond_Appetit_Bond_Appetit__Investment: stop 2831 tok 15.5s
+[504/150] indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool: stop 2027 tok 1.43s
+[505/150] indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract: stop 1959 tok 1.71s
+[506/150] indep__dapp__Hacken_Arkania_Protocol__AniaStake: stop 3017 tok 16.22s
+[507/150] indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit: stop 3397 tok 5.67s
+[508/150] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly: stop 1469 tok 6.91s
+[509/150] indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser: stop 1318 tok 7.14s
+      rate limit (groq), waiting 41s
+[510/150] indep__dapp__consensys_0x_v3_Staking__MixinScheduler: stop 673 tok 42.84s
+[511/150] indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper: stop 390 tok 0.15s
+[512/150] indep__dapp__Trail_of_Bits_Primitive__Transfers: stop 397 tok 0.18s
+[513/150] indep__dapp__Runtime_Vеrification_GnosisSafe__OwnerManager: stop 1428 tok 0.64s
+[514/150] indep__dapp__Trail_of_Bits_golem__ERC20: stop 385 tok 0.14s
+[515/150] indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20: stop 1332 tok 0.84s
+[516/150] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge: stop 2306 tok 1.38s
+      rate limit (groq), waiting 11s
+[517/150] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig: stop 1525 tok 0.95s
+[518/150] indep__dapp__Hacken_Kingdom_Raids__Hero: stop 1486 tok 1.22s
+[519/150] indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken: stop 971 tok 0.78s
+[520/150] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stop 1707 tok 1.59s
+[521/150] indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap: stop 2070 tok 1.3s
+[522/150] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken: stop 1429 tok 2.01s
+[523/150] indep__dapp__Hacken_Retreeb__StakingPlatform: stop 2849 tok 2.94s
+      rate limit (groq), waiting 11s
+[524/150] indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin: stop 2270 tok 3.41s
+[525/150] indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA: stop 1392 tok 1.25s
+[526/150] indep__dapp__Hacken_Mate__UniswapHandler: stop 963 tok 18.1s
+[527/150] indep__dapp__PeckShield_DSG__Random: stop 602 tok 11.56s
+[528/150] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded: stop 3309 tok 5.78s
+      rate limit (groq), waiting 11s
+[529/150] indep__dapp__consensys_DeFi_Saver__CompHelper: stop 711 tok 52.48s
+[530/150] indep__dapp__PeckShield_AaveV3__UserConfiguration: stop 1485 tok 0.27s
+[531/150] indep__dapp__consensys_Rocketpool__RocketTokenRETH: stop 1523 tok 0.56s
+      rate limit (groq), waiting 11s
+[532/150] indep__dapp__consensys_PoolTogether_Pods__TokenDrop: stop 1989 tok 1.54s
+      rate limit (groq), waiting 11s
+[533/150] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet: stop 2268 tok 1.26s
+[534/150] indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH: stop 2389 tok 1.85s
+[535/150] indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale: stop 1501 tok 2.41s
+[536/150] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy: stop 1513 tok 1.16s
+      rate limit (groq), waiting 11s
+[537/150] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale: stop 758 tok 8.61s
+[538/150] indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource: stop 2353 tok 1.33s
+[539/150] indep__dapp__openzeppelin_Notional__EscrowStorage: stop 1218 tok 0.24s
+[540/150] indep__dapp__openzeppelin_Endaoment__Fund: stop 1127 tok 0.65s
+      rate limit (groq), waiting 21s
+[541/150] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced: stop 1940 tok 22.54s
+      rate limit (groq), waiting 11s
+[542/150] indep__dapp__Hacken_Tenderize__Livepeer: stop 2056 tok 33.72s
+[543/150] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway: stop 858 tok 0.65s
+      rate limit (groq), waiting 31s
+      rate limit (groq), waiting 11s
+[544/150] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator: stop 633 tok 0.55s
+[545/150] indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing: stop 1096 tok 2.59s
+[546/150] indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code: stop 1451 tok 1.5s
+[547/150] indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20: stop 1378 tok 0.7s
+[548/150] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi: stop 2409 tok 1.25s
+[549/150] indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos: stop 2390 tok 1.94s
+[550/150] indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm: stop 2134 tok 1.28s
+      rate limit (groq), waiting 11s
+[551/150] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1: stop 2280 tok 1.33s
+[552/150] indep__dapp__openzeppelin_Fei_Protocol__Pool: stop 2399 tok 1.73s
+[553/150] indep__dapp__Hacken_StudentCoin__STCERC20: stop 581 tok 14.48s
+      rate limit (groq), waiting 41s
+[554/150] indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stop 2011 tok 1.4s
+[555/150] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle: stop 1202 tok 0.65s
+[556/150] indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: stop 538 tok 0.42s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+[557/150] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken: stop 1671 tok 1.17s
+[558/150] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper: stop 1211 tok 0.62s
+[559/150] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution: stop 1973 tok 1.29s
+[560/150] indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter: stop 1438 tok 0.88s
+[561/150] indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale: stop 2911 tok 4.07s
+[562/150] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry: stop 1293 tok 1.93s
+      rate limit (groq), waiting 21s
+[563/150] indep__dapp__QuillAudits_1inch_token__ERC20Permit: stop 693 tok 5.33s
+[564/150] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: stop 3006 tok 2.75s
+[565/150] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy: stop 523 tok 8.48s
+[566/150] indep__dapp__PeckShield_Duet__DYTokenERC20: stop 1449 tok 1.04s
+[567/150] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin: stop 3813 tok 7.03s
+[568/150] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards: stop 1611 tok 0.93s
+[569/150] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: stop 975 tok 0.54s
+[570/150] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale: stop 2051 tok 2.28s
+      rate limit (groq), waiting 31s
+      rate limit (groq), waiting 21s
+[571/150] indep__dapp__PeckShield_AirSwap__Swap: stop 2538 tok 1.71s
+      rate limit (groq), waiting 31s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+[572/150] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy: stop 2202 tok 1.46s
+[573/150] indep__dapp__QuillAudits_coalichain__Main: stop 1345 tok 1.26s
+[574/150] indep__dapp__Inspex_Otoro__Revealable: stop 1610 tok 1.06s
+      rate limit (groq), waiting 11s
+[575/150] indep__dapp__QuillAudits_Lido_WstETH__WstETH: stop 1052 tok 0.89s
+[576/150] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow: stop 1792 tok 1.78s
+      rate limit (groq), waiting 11s
+[577/150] indep__dapp__Inspex_YES_contracts__MarketImpl: stop 1562 tok 1.07s
+[578/150] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits: stop 1709 tok 1.33s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+[579/150] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: stop 1511 tok 16.94s
+[580/150] indep__dapp__consensys_Balancer_Finance__BNum: stop 1446 tok 0.95s
+[581/150] indep__dapp__Hacken_Ground_Zero__IDO: stop 2290 tok 1.57s
+[582/150] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction: stop 1549 tok 18.85s
+      rate limit (groq), waiting 11s
+[583/150] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund: stop 1365 tok 1.11s
+[584/150] indep__dapp__Hacken_Crodex__StakingRewardsFactory: stop 1557 tok 1.64s
+[585/150] indep__oz__access_Ownable2Step: stop 476 tok 0.2s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+[586/150] indep__dapp__Trail_of_Bits_88mph__xMPH: stop 2314 tok 1.59s
+      rate limit (groq), waiting 21s
+[587/150] indep__dapp__consensys_Skale_Token__DelegationRequestManager: stop 1337 tok 0.89s
+[588/150] indep__oz__access_AccessControlEnumerable: stop 569 tok 0.19s
+[589/150] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild: stop 735 tok 0.46s
+[590/150] indep__oz__crosschain_optimism_LibOptimism: stop 404 tok 3.22s
+[591/150] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet: stop 3396 tok 4.9s
+[592/150] indep__oz__crosschain_arbitrum_LibArbitrumL2: stop 483 tok 13.21s
+[593/150] indep__oz__crosschain_amb_LibAMB: stop 394 tok 0.46s
+      rate limit (groq), waiting 21s
+[594/150] indep__oz__governance_extensions_GovernorVotes: stop 531 tok 3.22s
+[595/150] indep__oz__governance_extensions_GovernorVotesComp: stop 529 tok 0.16s
+[596/150] indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: stop 1260 tok 0.71s
+[597/150] indep__oz__governance_extensions_GovernorPreventLateQuorum: stop 748 tok 0.22s
+[598/150] indep__oz__metatx_ERC2771Context: stop 612 tok 0.22s
+[599/150] indep__oz__proxy_Clones: stop 993 tok 0.2s
+[600/150] indep__oz__finance_VestingWallet: stop 1132 tok 0.67s
+[601/150] indep__oz__proxy_Proxy: stop 494 tok 0.29s
+[602/150] indep__oz__proxy_utils_UUPSUpgradeable: stop 587 tok 0.16s
+      rate limit (groq), waiting 21s
+[603/150] indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2: stop 412 tok 0.63s
+[604/150] indep__oz__security_ReentrancyGuard: stop 482 tok 0.21s
+[605/150] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault: stop 530 tok 0.65s
+[606/150] indep__oz__token_ERC1155_extensions_ERC1155Supply: stop 646 tok 0.19s
+[607/150] indep__oz__token_ERC20_extensions_ERC20Burnable: stop 388 tok 0.15s
+[608/150] indep__oz__governance_IGovernor: stop 1304 tok 0.41s
+[609/150] indep__oz__token_ERC20_extensions_ERC20Permit: stop 751 tok 0.19s
+[610/150] indep__oz__access_Ownable: stop 535 tok 0.18s
+[611/150] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply: stop 357 tok 0.13s
+[612/150] indep__oz__token_ERC721_extensions_ERC721Burnable: stop 373 tok 0.57s
+[613/150] indep__oz__token_ERC1155_extensions_ERC1155Pausable: stop 427 tok 0.6s
+[614/150] indep__oz__token_ERC721_extensions_ERC721URIStorage: stop 670 tok 0.17s
+[615/150] indep__oz__token_ERC721_utils_ERC721Holder: stop 359 tok 0.15s
+[616/150] indep__oz__utils_Address: stop 1121 tok 0.2s
+[617/150] indep__oz__governance_extensions_GovernorTimelockControl: stop 1251 tok 0.25s
+[618/150] indep__oz__utils_Create2: stop 578 tok 0.17s
+[619/150] indep__oz__utils_cryptography_EIP712: stop 886 tok 0.19s
+[620/150] indep__oz__governance_utils_Votes: stop 1628 tok 0.6s
+[621/150] indep__oz__proxy_ERC1967_ERC1967Proxy: stop 387 tok 0.23s
+[622/150] indep__oz__utils_escrow_Escrow: stop 656 tok 0.43s
+[623/150] indep__dapp__Hacken_CGU__CGUToken: stop 1958 tok 1.87s
+[624/150] indep__oz__security_PullPayment: stop 428 tok 0.18s
+[625/150] indep__oz__utils_introspection_ERC1820Implementer: stop 473 tok 0.16s
+[626/150] indep__oz__utils_escrow_RefundEscrow: stop 823 tok 0.46s
+[627/150] indep__oz__governance_extensions_GovernorTimelockCompound: stop 1564 tok 0.58s
+[628/150] indep__oz__utils_structs_BitMaps: stop 567 tok 0.16s
+      rate limit (groq), waiting 11s
+[629/150] indep__oz__token_ERC20_extensions_ERC20Pausable: stop 381 tok 0.19s
+      rate limit (groq), waiting 11s
+[630/150] indep__oz__utils_introspection_ERC165Storage: stop 413 tok 17.23s
+[631/150] indep__oz__token_ERC20_extensions_ERC20Snapshot: stop 1086 tok 0.23s
+[632/150] indep__oz__utils_Timers: stop 737 tok 1.19s
+[633/150] indep__oz__utils_introspection_ERC165Checker: stop 815 tok 0.2s
+[634/150] indep__oz__utils_StorageSlot: stop 690 tok 0.29s
+[635/150] indep__oz__utils_ShortStrings: stop 859 tok 0.2s
+      rate limit (groq), waiting 11s
+[636/150] indep__oz__utils_Base64: stop 772 tok 0.21s
+[637/150] indep__oz__utils_cryptography_MerkleProof: stop 1555 tok 0.8s
+[638/150] indep__oz__utils_structs_DoubleEndedQueue: stop 1016 tok 0.39s
+[639/150] indep__oz__utils_structs_EnumerableSet: stop 1521 tok 0.63s
+[640/150] indep__oz__token_ERC721_extensions_ERC721Enumerable: stop 1187 tok 0.3s
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_qwen_ba.json
+490 done, 150 to go
+      rate limit (groq), waiting 11s
+[491/150] indep__dapp__QuillAudits_Bond_Appetit_Bond_Appetit__Investment: stop 2111 tok 13.12s
+[492/150] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership: stop 1221 tok 12.84s
+[493/150] indep__dapp__Coinbae_Pud_Fi_Strategy_Bacdai__strategy_basis_farm_base: stop 1685 tok 13.24s
+[494/150] indep__dapp__Trail_of_Bits_OriginDollar__AaveStrategy: stop 1589 tok 13.69s
+[495/150] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase: stop 1031 tok 0.68s
+      rate limit (groq), waiting 11s
+[496/150] indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory: stop 1847 tok 13.9s
+[497/150] indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit: stop 1403 tok 1.59s
+[498/150] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stop 2008 tok 14.82s
+[499/150] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stop 2834 tok 14.98s
+[500/150] indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stop 1489 tok 1.55s
+[501/150] indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract: stop 1955 tok 1.26s
+[502/150] indep__dapp__SlowMist_Booster_Protocol_智能安全审计报告__BuybackBooToken: stop 1679 tok 15.67s
+[503/150] indep__dapp__Hacken_Arkania_Protocol__AniaStake: stop 3094 tok 15.79s
+[504/150] indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool: stop 2068 tok 10.62s
+[505/150] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox: stop 1526 tok 0.85s
+[506/150] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1: stop 1269 tok 28.9s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+[507/150] indep__dapp__Runtime_Vеrification_GnosisSafe__OwnerManager: stop 1429 tok 0.6s
+[508/150] indep__dapp__Trail_of_Bits_Primitive__Transfers: stop 397 tok 0.53s
+[509/150] indep__dapp__PeckShield_Pandora__Random: stop 907 tok 0.48s
+      rate limit (groq), waiting 11s
+[510/150] indep__dapp__consensys_0x_v3_Staking__MixinScheduler: stop 673 tok 0.21s
+[511/150] indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA: stop 1595 tok 1.54s
+[512/150] indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper: stop 390 tok 0.3s
+      rate limit (groq), waiting 21s
+[513/150] indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser: stop 1507 tok 1.54s
+      rate limit (groq), waiting 11s
+[514/150] indep__dapp__PeckShield_DSG__Random: stop 602 tok 0.41s
+      rate limit (groq), waiting 11s
+[515/150] indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap: stop 2050 tok 1.34s
+[516/150] indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken: stop 923 tok 0.77s
+[517/150] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken: stop 745 tok 3.66s
+[518/150] indep__dapp__Hacken_Retreeb__StakingPlatform: stop 3336 tok 4.62s
+[519/150] indep__dapp__Hacken_Kingdom_Raids__Hero: stop 1598 tok 1.44s
+[520/150] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy: length 5357 tok 8.94s
+[521/150] indep__dapp__Trail_of_Bits_golem__ERC20: stop 385 tok 18.3s
+[522/150] indep__dapp__PeckShield_AaveV3__UserConfiguration: stop 1485 tok 0.55s
+[523/150] indep__dapp__consensys_DeFi_Saver__CompHelper: stop 723 tok 2.58s
+[524/150] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig: stop 2264 tok 2.69s
+[525/150] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stop 1703 tok 12.66s
+      rate limit (groq), waiting 31s
+      rate limit (groq), waiting 21s
+      rate limit (groq), waiting 21s
+[526/150] indep__dapp__openzeppelin_Endaoment__Fund: stop 1365 tok 1.13s
+[527/150] indep__dapp__consensys_Rocketpool__RocketTokenRETH: stop 1523 tok 0.54s
+[528/150] indep__dapp__consensys_PoolTogether_Pods__TokenDrop: stop 1723 tok 1.04s
+      rate limit (groq), waiting 11s
+[529/150] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway: stop 867 tok 0.64s
+[530/150] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale: stop 998 tok 0.89s
+      rate limit (groq), waiting 41s
+      rate limit (groq), waiting 11s
+[531/150] indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin: stop 1227 tok 1.47s
+[532/150] indep__dapp__Hacken_Mate__UniswapHandler: stop 955 tok 0.45s
+      rate limit (groq), waiting 11s
+[533/150] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper: stop 1193 tok 0.68s
+      rate limit (groq), waiting 11s
+[534/150] indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale: stop 1206 tok 22.6s
+[535/150] indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing: stop 1076 tok 0.82s
+      rate limit (groq), waiting 21s
+      rate limit (groq), waiting 51s
+[536/150] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi: stop 2466 tok 14.31s
+[537/150] indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20: stop 1309 tok 0.62s
+      rate limit (groq), waiting 31s
+[538/150] indep__dapp__consensys_PoolTogether_Sushi_and_Yearn_V2_Yield_Sources__YearnV2YieldSource: stop 2126 tok 0.69s
+[539/150] indep__dapp__Hacken_Tenderize__Livepeer: stop 1855 tok 1.1s
+[540/150] indep__dapp__openzeppelin_Notional__EscrowStorage: stop 1218 tok 0.54s
+Exception in thread Thread-8 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 130, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 108, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_think.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_think.json'
+[542/150] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded: stop 2083 tok 1.23s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 21s
+      rate limit (groq), waiting 21s
+[543/150] indep__dapp__openzeppelin_iExec_RLC_Token__Crowdsale: stop 2940 tok 1.65s
+      rate limit (groq), waiting 11s
+[544/150] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly: stop 1462 tok 0.85s
+[545/150] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle: stop 1210 tok 1.27s
+[546/150] indep__dapp__Coinbae_Barnbridge_YieldFarming__YieldFarm: stop 2148 tok 1.44s
+      rate limit (groq), waiting 41s
+[547/150] indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos: stop 2779 tok 3.88s
+[548/150] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1: stop 2301 tok 0.68s
+[549/150] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator: stop 643 tok 0.53s
+      rate limit (groq), waiting 11s
+[550/150] indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code: stop 1493 tok 1.12s
+[551/150] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced: stop 1991 tok 1.29s
+[552/150] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken: stop 1731 tok 1.05s
+      rate limit (groq), waiting 31s
+[553/150] indep__dapp__PeckShield_AirSwap__Swap: stop 2504 tok 1.59s
+[554/150] indep__dapp__QuillAudits_Lido_WstETH__WstETH: stop 1054 tok 6.99s
+[555/150] indep__dapp__Hacken_StudentCoin__STCERC20: stop 576 tok 0.44s
+[556/150] indep__dapp__PeckShield_Duet__DYTokenERC20: stop 1457 tok 18.04s
+      rate limit (groq), waiting 11s
+[557/150] indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stop 1915 tok 1.25s
+[558/150] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge: stop 2255 tok 2.12s
+      rate limit (groq), waiting 11s
+[559/150] indep__dapp__openzeppelin_Fei_Protocol__Pool: stop 3409 tok 3.64s
+[560/150] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution: stop 1917 tok 3.49s
+[561/150] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale: stop 4172 tok 7.29s
+[562/150] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: stop 2221 tok 1.47s
+[563/150] indep__dapp__Inspex_Otoro__Revealable: stop 1516 tok 0.94s
+[564/150] indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter: stop 1451 tok 1.92s
+[565/150] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund: stop 1407 tok 20.46s
+[566/150] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet: stop 2322 tok 2.01s
+[567/150] indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: stop 498 tok 0.39s
+      rate limit (groq), waiting 11s
+[568/150] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin: stop 1353 tok 8.95s
+[569/150] indep__dapp__Trail_of_Bits_88mph__xMPH: stop 2195 tok 1.16s
+      rate limit (groq), waiting 21s
+[570/150] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: stop 1127 tok 4.88s
+[571/150] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow: stop 1589 tok 0.63s
+[572/150] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry: stop 1243 tok 0.75s
+[573/150] indep__dapp__Hacken_Crodex__StakingRewardsFactory: stop 1122 tok 0.7s
+[574/150] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards: stop 1608 tok 0.85s
+[575/150] indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: stop 1222 tok 0.98s
+[576/150] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy: stop 629 tok 0.64s
+      rate limit (groq), waiting 11s
+[577/150] indep__dapp__consensys_Balancer_Finance__BNum: stop 1511 tok 1.1s
+[578/150] indep__dapp__Inspex_YES_contracts__MarketImpl: stop 1714 tok 1.39s
+[579/150] indep__dapp__QuillAudits_1inch_token__ERC20Permit: stop 693 tok 5.23s
+[580/150] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault: stop 525 tok 0.34s
+[581/150] indep__dapp__consensys_Skale_Token__DelegationRequestManager: stop 1229 tok 0.43s
+[582/150] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy: stop 1882 tok 0.73s
+[583/150] indep__oz__access_AccessControlEnumerable: stop 569 tok 0.2s
+[584/150] indep__oz__access_Ownable: stop 535 tok 0.26s
+[585/150] indep__oz__access_Ownable2Step: stop 476 tok 0.22s
+[586/150] indep__oz__crosschain_amb_LibAMB: stop 394 tok 0.18s
+[587/150] indep__dapp__Hacken_CGU__CGUToken: length 5158 tok 8.15s
+[588/150] indep__dapp__QuillAudits_coalichain__Main: stop 2473 tok 3.5s
+      rate limit (groq), waiting 11s
+[589/150] indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20: stop 4118 tok 6.47s
+[590/150] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits: stop 1493 tok 25.63s
+[591/150] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction: stop 1596 tok 0.88s
+[592/150] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet: stop 2122 tok 2.24s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 21s
+[593/150] indep__oz__governance_extensions_GovernorPreventLateQuorum: stop 748 tok 0.21s
+[594/150] indep__oz__governance_extensions_GovernorTimelockControl: stop 1251 tok 0.21s
+[595/150] indep__oz__finance_VestingWallet: stop 2908 tok 4.06s
+[596/150] indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2: stop 412 tok 0.19s
+[597/150] indep__oz__governance_IGovernor: stop 1303 tok 0.2s
+[598/150] indep__oz__governance_utils_Votes: stop 1628 tok 0.27s
+[599/150] indep__oz__crosschain_arbitrum_LibArbitrumL2: stop 483 tok 0.22s
+[600/150] indep__oz__proxy_Clones: stop 993 tok 0.23s
+[601/150] indep__oz__proxy_ERC1967_ERC1967Proxy: stop 387 tok 0.16s
+[602/150] indep__oz__proxy_Proxy: stop 494 tok 0.16s
+[603/150] indep__oz__proxy_utils_UUPSUpgradeable: stop 587 tok 0.2s
+[604/150] indep__oz__security_PullPayment: stop 428 tok 0.18s
+[605/150] indep__oz__security_ReentrancyGuard: stop 482 tok 0.16s
+[606/150] indep__oz__crosschain_optimism_LibOptimism: stop 404 tok 0.2s
+Exception in thread Thread-1 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 130, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 108, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_think.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_think.json'
+[608/150] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild: stop 1268 tok 1.56s
+      rate limit (groq), waiting 11s
+[609/150] indep__oz__governance_extensions_GovernorVotes: stop 531 tok 0.23s
+[610/150] indep__oz__token_ERC20_extensions_ERC20Pausable: stop 381 tok 0.14s
+[611/150] indep__oz__token_ERC20_extensions_ERC20Permit: stop 751 tok 0.17s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 21s
+      rate limit (groq), waiting 21s
+[612/150] indep__dapp__Hacken_Ground_Zero__IDO: stop 2316 tok 1.52s
+[613/150] indep__oz__token_ERC20_extensions_ERC20Burnable: stop 388 tok 12.38s
+      rate limit (groq), waiting 11s
+[614/150] indep__oz__token_ERC20_extensions_ERC20Snapshot: stop 1086 tok 1.12s
+[615/150] indep__oz__governance_extensions_GovernorVotesComp: stop 529 tok 0.22s
+      rate limit (groq), waiting 11s
+[616/150] indep__oz__metatx_ERC2771Context: stop 612 tok 0.48s
+[617/150] indep__oz__token_ERC721_utils_ERC721Holder: stop 359 tok 0.17s
+[618/150] indep__oz__utils_Address: stop 1121 tok 0.21s
+[619/150] indep__oz__utils_Base64: stop 772 tok 0.2s
+[620/150] indep__oz__utils_Create2: stop 578 tok 0.19s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 21s
+      rate limit (groq), waiting 11s
+[621/150] indep__oz__token_ERC721_extensions_ERC721Enumerable: stop 1187 tok 0.44s
+[622/150] indep__oz__utils_cryptography_MerkleProof: stop 1555 tok 0.4s
+      rate limit (groq), waiting 21s
+[623/150] indep__oz__token_ERC721_extensions_ERC721URIStorage: stop 670 tok 0.2s
+      rate limit (groq), waiting 31s
+[624/150] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: stop 1482 tok 0.51s
+[625/150] indep__oz__utils_introspection_ERC165Checker: stop 815 tok 0.63s
+[626/150] indep__oz__utils_introspection_ERC165Storage: stop 413 tok 0.16s
+[627/150] indep__oz__utils_introspection_ERC1820Implementer: stop 473 tok 0.17s
+[628/150] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply: stop 357 tok 0.2s
+[629/150] indep__oz__utils_StorageSlot: stop 690 tok 0.34s
+      rate limit (groq), waiting 11s
+[630/150] indep__oz__utils_escrow_Escrow: stop 763 tok 0.93s
+[631/150] indep__oz__utils_escrow_RefundEscrow: stop 831 tok 0.64s
+[632/150] indep__oz__utils_cryptography_EIP712: stop 886 tok 0.24s
+[633/150] indep__oz__utils_structs_EnumerableSet: stop 1521 tok 0.23s
+[634/150] indep__oz__utils_structs_BitMaps: stop 567 tok 0.23s
+[635/150] indep__oz__utils_Timers: stop 738 tok 0.17s
+[636/150] indep__oz__token_ERC1155_extensions_ERC1155Pausable: stop 427 tok 0.23s
+      rate limit (groq), waiting 31s
+[637/150] indep__oz__utils_structs_DoubleEndedQueue: stop 1016 tok 0.33s
+      rate limit (groq), waiting 41s
+[638/150] indep__oz__utils_ShortStrings: stop 859 tok 0.22s
+[639/150] indep__oz__token_ERC721_extensions_ERC721Burnable: stop 373 tok 0.31s
+[640/150] indep__oz__governance_extensions_GovernorTimelockCompound: stop 1550 tok 0.55s
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_qwen_think.json
+490 done, 150 to go
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+[491/150] indep__dapp__consensys_1inch_Liquidity_Protocol__GovernanceMothership: stop 1484 tok 11.23s
+[492/150] indep__dapp__QuillAudits_Dfyn_Smart_Contract__StakingRewardsFactory: stop 1974 tok 11.17s
+[493/150] indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stop 2052 tok 11.82s
+[494/150] indep__dapp__Trail_of_Bits_YieldProtocol__ERC20Permit: stop 1214 tok 0.59s
+[495/150] indep__dapp__QuillAudits_Yearn_Finance_Generic_Lender__GenericLenderBase: stop 1338 tok 0.87s
+[496/150] indep__dapp__consensys_PoolTogether_LootBox_and_MultipleWinners_Strategy__LootBox: stop 1824 tok 12.39s
+[497/150] indep__dapp__SlowMist_Booster_Protocol_智能安全审计报告__BuybackBooToken: stop 1713 tok 13.06s
+[498/150] indep__dapp__Trail_of_Bits_dharma_smartwallet__DharmaSmartWalletFactoryV1: stop 1381 tok 0.43s
+[499/150] indep__dapp__Iosiro_TMC_Token_Smart_Contract_Audit__ERC20_Contract: stop 2060 tok 0.89s
+[500/150] indep__dapp__Coinbae_Pud_Fi_Strategy_Bacdai__strategy_basis_farm_base: stop 5204 tok 18.73s
+[501/150] indep__dapp__QuillAudits_Bond_Appetit_Bond_Appetit__Investment: stop 5234 tok 20.72s
+[502/150] indep__dapp__Trail_of_Bits_OriginDollar__AaveStrategy: stop 1765 tok 0.58s
+[503/150] indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stop 1729 tok 1.15s
+[504/150] indep__dapp__PeckShield_Pandora__Random: stop 1199 tok 0.48s
+[505/150] indep__dapp__PeckShield_DSG__Random: stop 887 tok 0.48s
+[506/150] indep__dapp__Trail_of_Bits_Primitive__Transfers: stop 681 tok 0.2s
+[507/150] indep__dapp__Hacken_Kingdom_Raids__Hero: stop 1353 tok 0.52s
+[508/150] indep__dapp__SlowMist_ForTube2_0_Smart_Contract_Security_Audit_Report__PRA: stop 1551 tok 0.72s
+[509/150] indep__dapp__Iosiro_SNX_FlashBurn_Smart_Contract_Audit__SNXFlashLoanTool: stop 2161 tok 1.62s
+[510/150] indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stop 2009 tok 2.19s
+[511/150] indep__dapp__Hacken_Arkania_Protocol__AniaStake: stop 3995 tok 4.91s
+[512/150] indep__dapp__Inspex_SpookySwap_Integration_Fantom_Expansion__SpookySwapStrategyAddBaseTokenOnly: stop 2826 tok 3.08s
+[513/150] indep__dapp__Solidified_Aztec_Lido_Bridge__LidoBridge: stop 3483 tok 3.26s
+      rate limit (groq), waiting 11s
+[514/150] indep__dapp__consensys_0x_v3_Staking__MixinScheduler: stop 957 tok 0.93s
+[515/150] indep__dapp__Chainsulting_DSLA_Protocol_project1__LockupToken: stop 1297 tok 0.89s
+[516/150] indep__dapp__QuillAudits_Backed_Smart_Contract__BackedToken: stop 940 tok 0.77s
+[517/150] indep__dapp__Trail_of_Bits_UniswapV3Core__TransferHelper: stop 673 tok 10.24s
+[518/150] indep__dapp__Hacken_Kyber_Network_V1__EpochVotingPowerStrategy: stop 1663 tok 0.27s
+Exception in thread Thread-1 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 130, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 108, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.json'
+[520/150] indep__dapp__Coinfabrik_Avalaunch_Audit_Allocation_Staking_and_Sales__Admin: stop 1048 tok 0.55s
+[521/150] indep__dapp__Hacken_Retreeb__StakingPlatform: stop 2332 tok 1.07s
+[522/150] indep__dapp__Hacken_Mate__UniswapHandler: stop 1263 tok 0.76s
+[523/150] indep__dapp__ImmuneBytes_LeadWallet_Final_Audit_Report__ERC20: stop 1616 tok 0.7s
+[524/150] indep__dapp__consensys_PoolTogether_Pods__TokenDrop: stop 1996 tok 1.21s
+      rate limit (groq), waiting 11s
+[525/150] indep__dapp__consensys_DeFi_Saver__CompHelper: stop 859 tok 2.59s
+      rate limit (groq), waiting 11s
+[526/150] indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stop 2397 tok 2.65s
+      rate limit (groq), waiting 11s
+[527/150] indep__dapp__openzeppelin_COSMOS_Fundraiser__Fundraiser: stop 1441 tok 0.8s
+[528/150] indep__dapp__BlockSec_blocksec_alpaca_v1_0_signed__PriceHelper: stop 1600 tok 0.76s
+[529/150] indep__dapp__PeckShield_Kalmar__MasterChefGoblinConfig: stop 1896 tok 1.26s
+      rate limit (groq), waiting 11s
+[530/150] indep__dapp__Trail_of_Bits_golem__ERC20: stop 669 tok 0.2s
+[531/150] indep__dapp__openzeppelin_Endaoment__Fund: stop 1391 tok 7.73s
+[532/150] indep__dapp__consensys_Rocketpool__RocketTokenRETH: stop 1971 tok 1.14s
+[533/150] indep__dapp__PeckShield_AaveV3__UserConfiguration: stop 1769 tok 0.49s
+[534/150] indep__dapp__openzeppelin_Notional__EscrowStorage: stop 1502 tok 0.29s
+[535/150] indep__dapp__Coinfabrik_Worldbit_Token_Sale_Smart_Contract_Audit__TokenTranchePricing: stop 1202 tok 0.46s
+[536/150] indep__dapp__QuillAudits_Yearn_Finance_Yearn_Protocol_V1__yWETH: stop 2394 tok 1.45s
+[537/150] indep__dapp__New_Alchemy_Security_Audit_ICOVO_Smart_Contract_Audit__IndividuallyCappedCrowdsale: stop 1039 tok 0.56s
+      rate limit (groq), waiting 11s
+[538/150] indep__dapp__Solidity_Finance_OKLG_Smart_Contract__OKLGAtomicSwap: stop 2339 tok 1.78s
+[539/150] indep__dapp__openzeppelin_Decentraland_MANA_Token__ContinuousCrowdsale: stop 1313 tok 0.91s
+[540/150] indep__dapp__QuillAudits_BitSliced_Smart_Contract__Sliced: stop 4562 tok 6.04s
+[541/150] indep__dapp__Coinspect_Incognito_Audit__transparentUpgraded: stop 2925 tok 2.39s
+[542/150] indep__dapp__QuillAudits_Pickle_Finance_Strategy_Curve_scrv_v4_1__strategy_curve_scrv_v4_1: stop 3582 tok 3.1s
+[543/150] indep__dapp__openzeppelin_Optimism__OVM_L1ERC20Gateway: stop 1111 tok 0.64s
+      rate limit (groq), waiting 11s
+      rate limit (groq), waiting 11s
+[544/150] indep__dapp__openzeppelin_Recoverable_Wallet__recoverable_wallet: stop 3090 tok 2.34s
+[545/150] indep__dapp__Hacken_Tenderize__Livepeer: stop 2318 tok 1.52s
+Exception in thread Thread-9 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 130, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 108, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.json'
+Exception in thread Thread-3 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 130, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 108, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.json'
+      rate limit (groq), waiting 11s
+[548/150] indep__dapp__BlockSec_blocksec_stnd_v1_7_signed__Liquidator: stop 920 tok 0.43s
+[549/150] indep__dapp__Callisto_Network_MaxiMine_Token_MXM_Security_Audit__code: stop 1826 tok 1.08s
+      rate limit (groq), waiting 11s
+[550/150] indep__dapp__PeckShield_AirSwap__Swap: stop 2331 tok 0.76s
+[551/150] indep__dapp__openzeppelin_EtherCamp_ProjectKudos_public_code__ProjectKudos: stop 2335 tok 1.17s
+[552/150] indep__dapp__Coinfabrik_Beluga_Pay_BBI_Security_Audit__bbi: stop 2551 tok 56.93s
+[553/150] indep__dapp__QuillAudits_Amplify_Smart_Contract__ERC20: stop 1419 tok 0.35s
+[554/150] indep__dapp__QuillAudits_Lido_WstETH__WstETH: stop 1571 tok 1.13s
+Exception in thread Thread-7 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 130, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 108, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.json'
+[556/150] indep__dapp__Hacken_StudentCoin__STCERC20: stop 892 tok 0.49s
+      rate limit (groq), waiting 11s
+[557/150] indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stop 2064 tok 1.13s
+[558/150] indep__dapp__Trail_of_Bits_ampleforth__MarketOracle: stop 1477 tok 10.76s
+[559/150] indep__dapp__Iosiro_Timvi_Governance_Token_and_Distribution_DAO_Smart_Contract_Audit__Distribution: stop 1882 tok 0.49s
+      rate limit (groq), waiting 11s
+[560/150] indep__dapp__PeckShield_Duet__DYTokenERC20: stop 2152 tok 2.36s
+[561/150] indep__dapp__BlockSec_blocksec_impossible_finance_swap_v1_2__ImpossibleWrappedToken: stop 3691 tok 4.25s
+[562/150] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: stop 2485 tok 1.3s
+[563/150] indep__dapp__openzeppelin_Fuel_Token__FuelCrowdfund: stop 1532 tok 1.6s
+[564/150] indep__dapp__openzeppelin_Fei_Protocol__Pool: stop 2581 tok 1.38s
+[565/150] indep__dapp__openzeppelin_Celo_Contracts_Audit_Release_4__IdentityProxy: stop 805 tok 0.44s
+      rate limit (groq), waiting 21s
+[566/150] indep__dapp__Callisto_Network_Monsta_Infinite_Token_Security_Audit__MonstaPresale: stop 1546 tok 4.79s
+      rate limit (groq), waiting 11s
+[567/150] indep__dapp__Solidified_2Key_14_10_2019___TwoKeyMaintainersRegistry: stop 1417 tok 0.55s
+      rate limit (groq), waiting 11s
+[568/150] indep__dapp__Iosiro_1inch_Exchange_Staking_Rewards_Smart_Contract_Audit__BaseRewards: stop 1753 tok 0.55s
+      rate limit (groq), waiting 21s
+[569/150] indep__dapp__Iosiro_Thales_Airdrop_and_Staking_Smart_Contract_Audit__VestingEscrow: stop 1846 tok 0.56s
+[570/150] indep__dapp__QuillAudits_1inch_token__ERC20Permit: stop 977 tok 0.29s
+[571/150] indep__dapp__Inspex_Otoro__Revealable: stop 1607 tok 0.57s
+Exception in thread Thread-2 (worker):
+Traceback (most recent call last):
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 130, in worker
+    save()
+    ~~~~^^
+  File "C:\Users\anisk\OneDrive\Desktop\LLMSmartAuditTool-Multiagent\rl_tools\collect_llm.py", line 108, in save
+    tmp.replace(OUT)
+    ~~~~~~~~~~~^^^^^
+  File "C:\Users\anisk\AppData\Local\Python\pythoncore-3.14-64\Lib\pathlib\__init__.py", line 1091, in replace
+    os.replace(self, target)
+    ~~~~~~~~~~^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied: 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.tmp' -> 'C:\\Users\\anisk\\OneDrive\\Desktop\\LLMSmartAuditTool-Multiagent\\datasets\\tool_results\\llm_qwen_dasp.json'
+[573/150] indep__dapp__consensys_Zer0_zBanc__DynamicLiquidTokenConverter: stop 1641 tok 0.67s
+[574/150] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: stop 1330 tok 0.71s
+[575/150] indep__dapp__Trail_of_Bits_88mph__xMPH: stop 3150 tok 2.55s
+[576/150] indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: stop 785 tok 0.57s
+      rate limit (groq), waiting 21s
+[577/150] indep__dapp__Hacken_Crodex__StakingRewardsFactory: stop 1578 tok 1.17s
+[578/150] indep__dapp__Blockchain_Labs_NZ_BitHero__AllocatedCrowdsaleMixin: stop 2799 tok 4.39s
+[579/150] indep__dapp__QuillAudits_coalichain__Main: length 5150 tok 8.38s
+[580/150] indep__dapp__consensys_Balancer_Finance__BNum: stop 1695 tok 0.58s
+      rate limit (groq), waiting 11s
+[581/150] indep__dapp__Runtime_Vеrification_ElementFinance__YVaultAssetProxy: stop 2642 tok 1.69s
+[582/150] indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: stop 1401 tok 0.48s
+      rate limit (groq), waiting 11s
+[583/150] indep__dapp__QuillAudits_PieDAO_ExperiPie__CallFacet: stop 1533 tok 0.51s
+      rate limit (groq), waiting 11s
+[584/150] indep__dapp__Hacken_Ground_Zero__IDO: stop 2356 tok 1.0s
+[585/150] indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: stop 1656 tok 0.34s
+[586/150] indep__dapp__Hacken_CGU__CGUToken: stop 2849 tok 3.25s
+      rate limit (groq), waiting 11s
+[587/150] indep__dapp__Runtime_Vеrification_Stakefish_BatchDeposit__BatchDeposits: stop 1751 tok 0.59s
+[588/150] indep__oz__access_Ownable: stop 819 tok 2.23s
+[589/150] indep__oz__access_Ownable2Step: stop 760 tok 0.18s
+[590/150] indep__dapp__Coinbae_Barnbridge_Vault__CommunityVault: stop 851 tok 0.51s
+[591/150] indep__oz__crosschain_arbitrum_CrossChainEnabledArbitrumL2: stop 696 tok 0.2s
+[592/150] indep__oz__crosschain_arbitrum_LibArbitrumL2: stop 767 tok 1.22s
+      rate limit (groq), waiting 11s
+[593/150] indep__dapp__consensys_Skale_Token__DelegationRequestManager: stop 1493 tok 3.76s
+      rate limit (groq), waiting 11s
+[594/150] indep__dapp__consensys_Growth_Defi_V1__DydxFlashLoanAbstraction: stop 1721 tok 0.58s
+[595/150] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild: length 4852 tok 8.35s
+[596/150] indep__oz__finance_VestingWallet: stop 1279 tok 0.22s
+      rate limit (groq), waiting 21s
+[597/150] indep__oz__crosschain_amb_LibAMB: stop 678 tok 0.23s
+[598/150] indep__oz__governance_extensions_GovernorTimelockControl: stop 1535 tok 0.25s
+[599/150] indep__oz__governance_extensions_GovernorVotes: stop 815 tok 2.7s
+      rate limit (groq), waiting 21s
+[600/150] indep__oz__crosschain_optimism_LibOptimism: stop 688 tok 0.26s
+      rate limit (groq), waiting 31s
+      rate limit (groq), waiting 11s
+[601/150] indep__oz__governance_extensions_GovernorPreventLateQuorum: stop 1032 tok 5.36s
+[602/150] indep__oz__governance_utils_Votes: stop 1912 tok 0.51s
+[603/150] indep__oz__governance_extensions_GovernorVotesComp: stop 813 tok 0.21s
+[604/150] indep__oz__proxy_Clones: stop 1277 tok 0.35s
+[605/150] indep__oz__proxy_ERC1967_ERC1967Proxy: stop 671 tok 1.5s
+[606/150] indep__oz__proxy_Proxy: stop 778 tok 0.19s
+[607/150] indep__oz__access_AccessControlEnumerable: stop 853 tok 0.28s
+[608/150] indep__oz__governance_IGovernor: stop 1587 tok 0.28s
+      rate limit (groq), waiting 11s
+[609/150] indep__oz__security_PullPayment: stop 712 tok 0.2s
+[610/150] indep__oz__token_ERC1155_extensions_ERC1155Pausable: stop 711 tok 0.17s
+      rate limit (groq), waiting 11s
+[611/150] indep__oz__governance_extensions_GovernorTimelockCompound: stop 1828 tok 0.57s
+[612/150] indep__oz__token_ERC20_extensions_ERC20Burnable: stop 672 tok 0.47s
+[613/150] indep__oz__token_ERC20_extensions_ERC20Pausable: stop 665 tok 0.17s
+[614/150] indep__oz__metatx_ERC2771Context: stop 896 tok 0.25s
+      rate limit (groq), waiting 11s
+[615/150] indep__oz__proxy_utils_UUPSUpgradeable: stop 871 tok 0.22s
+      rate limit (groq), waiting 11s
+[616/150] indep__oz__security_ReentrancyGuard: stop 766 tok 0.24s
+[617/150] indep__oz__token_ERC721_extensions_ERC721Burnable: stop 657 tok 0.17s
+      rate limit (groq), waiting 11s
+[618/150] indep__oz__token_ERC1155_extensions_ERC1155Supply: stop 930 tok 0.37s
+[619/150] indep__oz__token_ERC721_extensions_ERC721URIStorage: stop 954 tok 0.19s
+[620/150] indep__oz__token_ERC721_utils_ERC721Holder: stop 642 tok 0.17s
+      rate limit (groq), waiting 11s
+[621/150] indep__oz__token_ERC20_extensions_ERC20Snapshot: stop 1370 tok 0.28s
+[622/150] indep__oz__utils_Base64: stop 1056 tok 0.5s
+      rate limit (groq), waiting 11s
+[623/150] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply: stop 640 tok 0.26s
+[624/150] indep__oz__utils_cryptography_EIP712: stop 1170 tok 0.21s
+[625/150] indep__oz__utils_cryptography_MerkleProof: stop 1839 tok 0.25s
+[626/150] indep__oz__token_ERC20_extensions_ERC20Permit: stop 1035 tok 0.22s
+[627/150] indep__oz__token_ERC721_extensions_ERC721Enumerable: stop 1471 tok 0.36s
+[628/150] indep__oz__utils_introspection_ERC165Checker: stop 1099 tok 0.38s
+[629/150] indep__oz__utils_introspection_ERC165Storage: stop 696 tok 0.17s
+      rate limit (groq), waiting 11s
+[630/150] indep__oz__utils_escrow_RefundEscrow: stop 1145 tok 0.99s
+[631/150] indep__oz__utils_ShortStrings: stop 1143 tok 0.21s
+      rate limit (groq), waiting 21s
+[632/150] indep__oz__utils_escrow_Escrow: stop 804 tok 0.22s
+[633/150] indep__oz__utils_structs_BitMaps: stop 851 tok 0.3s
+[634/150] indep__oz__utils_structs_DoubleEndedQueue: stop 1300 tok 0.44s
+[635/150] indep__oz__utils_StorageSlot: stop 973 tok 0.22s
+[636/150] indep__oz__utils_introspection_ERC1820Implementer: stop 756 tok 0.38s
+[637/150] indep__oz__utils_Create2: stop 862 tok 0.3s
+[638/150] indep__oz__utils_Address: stop 1405 tok 1.01s
+[639/150] indep__oz__utils_Timers: stop 1021 tok 0.25s
+[640/150] indep__oz__utils_structs_EnumerableSet: stop 1805 tok 0.31s
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_qwen_dasp.json
+=== Thu Dec 10 12:59:06 IST 2026 qwen: 0 replies missing ===

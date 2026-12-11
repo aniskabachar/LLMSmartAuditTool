@@ -1,0 +1,38 @@
+=== Fri Dec 11 10:23:34 IST 2026 assemble
+Wrote 150 contracts x 13 analysers -> datasets\tool_results\indep_agents_tools.json
+PCA on 269 training contracts: 16 components explain 71% of the embedding variance
+  -> datasets\tool_results\agents_live_qwen_emb_tools.json (269 contracts, 44 features)
+  -> datasets\tool_results\union_emb_tools.json (365 contracts, 44 features)
+  -> datasets\tool_results\paper_agents_emb_tools.json (125 contracts, 44 features)
+  -> datasets\tool_results\indep_agents_emb_tools.json (150 contracts, 44 features)
+=== Fri Dec 11 10:23:44 IST 2026 experiments
+[indep] 269 contracts x 13 analysers; 5 jobs to run
+  seed4 done (388s)
+  seed2 done (389s)
+  seed3 done (392s)
+  seed0 done (395s)
+  seed1 done (397s)
+[indep] finished: 5 jobs -> verify\results\exp\indep
+[indep_emb] 269 contracts x 13 analysers; 5 jobs to run
+  seed0 done (422s)
+  seed1 done (426s)
+  seed3 done (426s)
+  seed4 done (427s)
+  seed2 done (430s)
+[indep_emb] finished: 5 jobs -> verify\results\exp\indep_emb
+=== Fri Dec 11 10:37:57 IST 2026 localisation
+function-level ground truth added for 99 DAppSCAN contracts
+Slither with locations: 150 contracts to run
+  20/150
+  40/150
+  60/150
+  80/150
+  100/150
+  120/150
+  140/150
+  150/150
+Slither compiled: 70 / 150
+findings with locations for 547 contracts
+statement-level findings for 292 contracts
+=== Fri Dec 11 10:47:04 IST 2026 analysis
+=== Fri Dec 11 10:49:21 IST 2026 done

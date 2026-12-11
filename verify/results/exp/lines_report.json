@@ -1,0 +1,2261 @@
+{
+ "K": 3,
+ "per_tool": {
+  "markers": {
+   "spec_0": {
+    "text": {
+     "recall": 0.5,
+     "precision": 0.17314487632508835,
+     "found": 98,
+     "labelled": 196,
+     "reported": 566,
+     "contracts_hit": 0.6065573770491803,
+     "contracts": 122
+    },
+    "text+-1": {
+     "recall": 0.5102040816326531,
+     "precision": 0.17667844522968199,
+     "found": 100,
+     "labelled": 196,
+     "reported": 566,
+     "contracts_hit": 0.6065573770491803,
+     "contracts": 122
+    },
+    "first": {
+     "recall": 0.44387755102040816,
+     "precision": 0.15371024734982333,
+     "found": 87,
+     "labelled": 196,
+     "reported": 566,
+     "contracts_hit": 0.5163934426229508,
+     "contracts": 122
+    },
+    "random": {
+     "recall": 0.413265306122449,
+     "precision": 0.1431095406360424,
+     "found": 81,
+     "labelled": 196,
+     "reported": 566,
+     "contracts_hit": 0.5327868852459017,
+     "contracts": 122
+    },
+    "function": {
+     "recall": 0.5408163265306123,
+     "precision": 0.06527093596059114,
+     "found": 106,
+     "labelled": 196,
+     "reported": 1624,
+     "contracts_hit": 0.6229508196721312,
+     "contracts": 122
+    }
+   },
+   "spec_1": {
+    "text": {
+     "recall": 0.3826530612244898,
+     "precision": 0.15991471215351813,
+     "found": 75,
+     "labelled": 196,
+     "reported": 469,
+     "contracts_hit": 0.48360655737704916,
+     "contracts": 122
+    },
+    "text+-1": {
+     "recall": 0.3826530612244898,
+     "precision": 0.15991471215351813,
+     "found": 75,
+     "labelled": 196,
+     "reported": 469,
+     "contracts_hit": 0.48360655737704916,
+     "contracts": 122
+    },
+    "first": {
+     "recall": 0.3469387755102041,
+     "precision": 0.14498933901918976,
+     "found": 68,
+     "labelled": 196,
+     "reported": 469,
+     "contracts_hit": 0.4262295081967213,
+     "contracts": 122
+    },
+    "random": {
+     "recall": 0.33163265306122447,
+     "precision": 0.13859275053304904,
+     "found": 65,
+     "labelled": 196,
+     "reported": 469,
+     "contracts_hit": 0.4344262295081967,
+     "contracts": 122
+    },
+    "function": {
+     "recall": 0.40816326530612246,
+     "precision": 0.08403361344537816,
+     "found": 80,
+     "labelled": 196,
+     "reported": 952,
+     "contracts_hit": 0.4918032786885246,
+     "contracts": 122
+    }
+   },
+   "spec_2": {
+    "text": {
+     "recall": 0.11734693877551021,
+     "precision": 0.1564625850340136,
+     "found": 23,
+     "labelled": 196,
+     "reported": 147,
+     "contracts_hit": 0.1557377049180328,
+     "contracts": 122
+    },
+    "text+-1": {
+     "recall": 0.11734693877551021,
+     "precision": 0.1564625850340136,
+     "found": 23,
+     "labelled": 196,
+     "reported": 147,
+     "contracts_hit": 0.1557377049180328,
+     "contracts": 122
+    },
+    "first": {
+     "recall": 0.09693877551020408,
+     "precision": 0.1292517006802721,
+     "found": 19,
+     "labelled": 196,
+     "reported": 147,
+     "contracts_hit": 0.12295081967213115,
+     "contracts": 122
+    },
+    "random": {
+     "recall": 0.10714285714285714,
+     "precision": 0.14285714285714285,
+     "found": 21,
+     "labelled": 196,
+     "reported": 147,
+     "contracts_hit": 0.1557377049180328,
+     "contracts": 122
+    },
+    "function": {
+     "recall": 0.11734693877551021,
+     "precision": 0.1013215859030837,
+     "found": 23,
+     "labelled": 196,
+     "reported": 227,
+     "contracts_hit": 0.1557377049180328,
+     "contracts": 122
+    }
+   },
+   "spec_3": {
+    "text": {
+     "recall": 0.2653061224489796,
+     "precision": 0.16300940438871472,
+     "found": 52,
+     "labelled": 196,
+     "reported": 319,
+     "contracts_hit": 0.32786885245901637,
+     "contracts": 122
+    },
+    "text+-1": {
+     "recall": 0.2653061224489796,
+     "precision": 0.16300940438871472,
+     "found": 52,
+     "labelled": 196,
+     "reported": 319,
+     "contracts_hit": 0.32786885245901637,
+     "contracts": 122
+    },
+    "first": {
+     "recall": 0.22959183673469388,
+     "precision": 0.14106583072100312,
+     "found": 45,
+     "labelled": 196,
+     "reported": 319,
+     "contracts_hit": 0.27049180327868855,
+     "contracts": 122
+    },
+    "random": {
+     "recall": 0.24489795918367346,
+     "precision": 0.15047021943573669,
+     "found": 48,
+     "labelled": 196,
+     "reported": 319,
+     "contracts_hit": 0.30327868852459017,
+     "contracts": 122
+    },
+    "function": {
+     "recall": 0.2653061224489796,
+     "precision": 0.10655737704918032,
+     "found": 52,
+     "labelled": 196,
+     "reported": 488,
+     "contracts_hit": 0.32786885245901637,
+     "contracts": 122
+    }
+   },
+   "spec_4": {
+    "text": {
+     "recall": 0.41836734693877553,
+     "precision": 0.22969187675070027,
+     "found": 82,
+     "labelled": 196,
+     "reported": 357,
+     "contracts_hit": 0.5,
+     "contracts": 122
+    },
+    "text+-1": {
+     "recall": 0.4489795918367347,
+     "precision": 0.24649859943977592,
+     "found": 88,
+     "labelled": 196,
+     "reported": 357,
+     "contracts_hit": 0.5081967213114754,
+     "contracts": 122
+    },
+    "first": {
+     "recall": 0.3826530612244898,
+     "precision": 0.21008403361344538,
+     "found": 75,
+     "labelled": 196,
+     "reported": 357,
+     "contracts_hit": 0.4344262295081967,
+     "contracts": 122
+    },
+    "random": {
+     "recall": 0.34183673469387754,
+     "precision": 0.1876750700280112,
+     "found": 67,
+     "labelled": 196,
+     "reported": 357,
+     "contracts_hit": 0.4262295081967213,
+     "contracts": 122
+    },
+    "function": {
+     "recall": 0.4489795918367347,
+     "precision": 0.13559322033898305,
+     "found": 88,
+     "labelled": 196,
+     "reported": 649,
+     "contracts_hit": 0.5081967213114754,
+     "contracts": 122
+    }
+   },
+   "spec_5": {
+    "text": {
+     "recall": 0.05102040816326531,
+     "precision": 0.050505050505050504,
+     "found": 10,
+     "labelled": 196,
+     "reported": 198,
+     "contracts_hit": 0.05737704918032787,
+     "contracts": 122
+    },
+    "text+-1": {
+     "recall": 0.05102040816326531,
+     "precision": 0.050505050505050504,
+     "found": 10,
+     "labelled": 196,
+     "reported": 198,
+     "contracts_hit": 0.05737704918032787,
+     "contracts": 122
+    },
+    "first": {
+     "recall": 0.030612244897959183,
+     "precision": 0.030303030303030304,
+     "found": 6,
+     "labelled": 196,
+     "reported": 198,
+     "contracts_hit": 0.02459016393442623,
+     "contracts": 122
+    },
+    "random": {
+     "recall": 0.02040816326530612,
+     "precision": 0.020202020202020204,
+     "found": 4,
+     "labelled": 196,
+     "reported": 198,
+     "contracts_hit": 0.02459016393442623,
+     "contracts": 122
+    },
+    "function": {
+     "recall": 0.05102040816326531,
+     "precision": 0.024390243902439025,
+     "found": 10,
+     "labelled": 196,
+     "reported": 410,
+     "contracts_hit": 0.05737704918032787,
+     "contracts": 122
+    }
+   },
+   "llm_ba": {
+    "text": {
+     "recall": 0.6507936507936508,
+     "precision": 0.1611635220125786,
+     "found": 205,
+     "labelled": 315,
+     "reported": 1272,
+     "contracts_hit": 0.7548076923076923,
+     "contracts": 208
+    },
+    "text+-1": {
+     "recall": 0.6730158730158731,
+     "precision": 0.16666666666666666,
+     "found": 212,
+     "labelled": 315,
+     "reported": 1272,
+     "contracts_hit": 0.7644230769230769,
+     "contracts": 208
+    },
+    "first": {
+     "recall": 0.5587301587301587,
+     "precision": 0.13836477987421383,
+     "found": 176,
+     "labelled": 315,
+     "reported": 1272,
+     "contracts_hit": 0.6586538461538461,
+     "contracts": 208
+    },
+    "random": {
+     "recall": 0.5396825396825397,
+     "precision": 0.13364779874213836,
+     "found": 170,
+     "labelled": 315,
+     "reported": 1272,
+     "contracts_hit": 0.6682692307692307,
+     "contracts": 208
+    },
+    "function": {
+     "recall": 0.692063492063492,
+     "precision": 0.08439798683701123,
+     "found": 218,
+     "labelled": 315,
+     "reported": 2583,
+     "contracts_hit": 0.7740384615384616,
+     "contracts": 208
+    }
+   },
+   "llm_ba_med": {
+    "text": {
+     "recall": 0.6476190476190476,
+     "precision": 0.14457831325301204,
+     "found": 204,
+     "labelled": 315,
+     "reported": 1411,
+     "contracts_hit": 0.7548076923076923,
+     "contracts": 208
+    },
+    "text+-1": {
+     "recall": 0.6857142857142857,
+     "precision": 0.15308291991495393,
+     "found": 216,
+     "labelled": 315,
+     "reported": 1411,
+     "contracts_hit": 0.7692307692307693,
+     "contracts": 208
+    },
+    "first": {
+     "recall": 0.5650793650793651,
+     "precision": 0.1261516654854713,
+     "found": 178,
+     "labelled": 315,
+     "reported": 1411,
+     "contracts_hit": 0.6682692307692307,
+     "contracts": 208
+    },
+    "random": {
+     "recall": 0.5079365079365079,
+     "precision": 0.11339475549255847,
+     "found": 160,
+     "labelled": 315,
+     "reported": 1411,
+     "contracts_hit": 0.6346153846153846,
+     "contracts": 208
+    },
+    "function": {
+     "recall": 0.726984126984127,
+     "precision": 0.07567746199603437,
+     "found": 229,
+     "labelled": 315,
+     "reported": 3026,
+     "contracts_hit": 0.7980769230769231,
+     "contracts": 208
+    }
+   },
+   "llm_ba_dasp": {
+    "text": {
+     "recall": 0.6285714285714286,
+     "precision": 0.14787154592979837,
+     "found": 198,
+     "labelled": 315,
+     "reported": 1339,
+     "contracts_hit": 0.7211538461538461,
+     "contracts": 208
+    },
+    "text+-1": {
+     "recall": 0.6634920634920635,
+     "precision": 0.15608663181478716,
+     "found": 209,
+     "labelled": 315,
+     "reported": 1339,
+     "contracts_hit": 0.7307692307692307,
+     "contracts": 208
+    },
+    "first": {
+     "recall": 0.526984126984127,
+     "precision": 0.1239731142643764,
+     "found": 166,
+     "labelled": 315,
+     "reported": 1339,
+     "contracts_hit": 0.6057692307692307,
+     "contracts": 208
+    },
+    "random": {
+     "recall": 0.49523809523809526,
+     "precision": 0.11650485436893204,
+     "found": 156,
+     "labelled": 315,
+     "reported": 1339,
+     "contracts_hit": 0.6057692307692307,
+     "contracts": 208
+    },
+    "function": {
+     "recall": 0.6825396825396826,
+     "precision": 0.07634943181818182,
+     "found": 215,
+     "labelled": 315,
+     "reported": 2816,
+     "contracts_hit": 0.7307692307692307,
+     "contracts": 208
+    }
+   },
+   "llm_qwen_ba": {
+    "text": {
+     "recall": 0.4793650793650794,
+     "precision": 0.095088161209068,
+     "found": 151,
+     "labelled": 315,
+     "reported": 1588,
+     "contracts_hit": 0.6057692307692307,
+     "contracts": 208
+    },
+    "text+-1": {
+     "recall": 0.526984126984127,
+     "precision": 0.10453400503778337,
+     "found": 166,
+     "labelled": 315,
+     "reported": 1588,
+     "contracts_hit": 0.6153846153846154,
+     "contracts": 208
+    },
+    "first": {
+     "recall": 0.4126984126984127,
+     "precision": 0.0818639798488665,
+     "found": 130,
+     "labelled": 315,
+     "reported": 1588,
+     "contracts_hit": 0.5048076923076923,
+     "contracts": 208
+    },
+    "random": {
+     "recall": 0.3904761904761905,
+     "precision": 0.07745591939546599,
+     "found": 123,
+     "labelled": 315,
+     "reported": 1588,
+     "contracts_hit": 0.5240384615384616,
+     "contracts": 208
+    },
+    "function": {
+     "recall": 0.546031746031746,
+     "precision": 0.05277692543725069,
+     "found": 172,
+     "labelled": 315,
+     "reported": 3259,
+     "contracts_hit": 0.6298076923076923,
+     "contracts": 208
+    }
+   },
+   "llm_qwen_think": {
+    "text": {
+     "recall": 0.4634920634920635,
+     "precision": 0.09752839011356046,
+     "found": 146,
+     "labelled": 315,
+     "reported": 1497,
+     "contracts_hit": 0.5913461538461539,
+     "contracts": 208
+    },
+    "text+-1": {
+     "recall": 0.4984126984126984,
+     "precision": 0.10487641950567803,
+     "found": 157,
+     "labelled": 315,
+     "reported": 1497,
+     "contracts_hit": 0.6105769230769231,
+     "contracts": 208
+    },
+    "first": {
+     "recall": 0.4095238095238095,
+     "precision": 0.08617234468937876,
+     "found": 129,
+     "labelled": 315,
+     "reported": 1497,
+     "contracts_hit": 0.5144230769230769,
+     "contracts": 208
+    },
+    "random": {
+     "recall": 0.3904761904761905,
+     "precision": 0.08216432865731463,
+     "found": 123,
+     "labelled": 315,
+     "reported": 1497,
+     "contracts_hit": 0.5288461538461539,
+     "contracts": 208
+    },
+    "function": {
+     "recall": 0.5174603174603175,
+     "precision": 0.050636843740292016,
+     "found": 163,
+     "labelled": 315,
+     "reported": 3219,
+     "contracts_hit": 0.6201923076923077,
+     "contracts": 208
+    }
+   },
+   "llm_qwen_dasp": {
+    "text": {
+     "recall": 0.5841269841269842,
+     "precision": 0.12551159618008187,
+     "found": 184,
+     "labelled": 315,
+     "reported": 1466,
+     "contracts_hit": 0.6923076923076923,
+     "contracts": 208
+    },
+    "text+-1": {
+     "recall": 0.6126984126984127,
+     "precision": 0.13165075034106413,
+     "found": 193,
+     "labelled": 315,
+     "reported": 1466,
+     "contracts_hit": 0.7067307692307693,
+     "contracts": 208
+    },
+    "first": {
+     "recall": 0.4857142857142857,
+     "precision": 0.1043656207366985,
+     "found": 153,
+     "labelled": 315,
+     "reported": 1466,
+     "contracts_hit": 0.5817307692307693,
+     "contracts": 208
+    },
+    "random": {
+     "recall": 0.48253968253968255,
+     "precision": 0.10368349249658936,
+     "found": 152,
+     "labelled": 315,
+     "reported": 1466,
+     "contracts_hit": 0.6105769230769231,
+     "contracts": 208
+    },
+    "function": {
+     "recall": 0.6285714285714286,
+     "precision": 0.06420233463035019,
+     "found": 198,
+     "labelled": 315,
+     "reported": 3084,
+     "contracts_hit": 0.7163461538461539,
+     "contracts": 208
+    }
+   },
+   "slither": {
+    "text": {
+     "recall": 0.32063492063492066,
+     "precision": 0.06328320802005012,
+     "found": 101,
+     "labelled": 315,
+     "reported": 1596,
+     "contracts_hit": 0.41346153846153844,
+     "contracts": 208
+    },
+    "text+-1": {
+     "recall": 0.4,
+     "precision": 0.07894736842105263,
+     "found": 126,
+     "labelled": 315,
+     "reported": 1596,
+     "contracts_hit": 0.5048076923076923,
+     "contracts": 208
+    },
+    "first": {
+     "recall": 0.32063492063492066,
+     "precision": 0.06328320802005012,
+     "found": 101,
+     "labelled": 315,
+     "reported": 1596,
+     "contracts_hit": 0.41346153846153844,
+     "contracts": 208
+    },
+    "random": {
+     "recall": 0.32063492063492066,
+     "precision": 0.06328320802005012,
+     "found": 101,
+     "labelled": 315,
+     "reported": 1596,
+     "contracts_hit": 0.41346153846153844,
+     "contracts": 208
+    },
+    "function": {
+     "recall": 0.41904761904761906,
+     "precision": 0.019960683502192652,
+     "found": 132,
+     "labelled": 315,
+     "reported": 6613,
+     "contracts_hit": 0.5144230769230769,
+     "contracts": 208
+    }
+   },
+   "gptlens": {
+    "text": {
+     "recall": 0.4909090909090909,
+     "precision": 0.19636363636363635,
+     "found": 54,
+     "labelled": 110,
+     "reported": 275,
+     "contracts_hit": 0.6764705882352942,
+     "contracts": 68
+    },
+    "text+-1": {
+     "recall": 0.5272727272727272,
+     "precision": 0.2109090909090909,
+     "found": 58,
+     "labelled": 110,
+     "reported": 275,
+     "contracts_hit": 0.6764705882352942,
+     "contracts": 68
+    },
+    "first": {
+     "recall": 0.41818181818181815,
+     "precision": 0.16727272727272727,
+     "found": 46,
+     "labelled": 110,
+     "reported": 275,
+     "contracts_hit": 0.5441176470588235,
+     "contracts": 68
+    },
+    "random": {
+     "recall": 0.39090909090909093,
+     "precision": 0.15636363636363637,
+     "found": 43,
+     "labelled": 110,
+     "reported": 275,
+     "contracts_hit": 0.5588235294117647,
+     "contracts": 68
+    },
+    "function": {
+     "recall": 0.5545454545454546,
+     "precision": 0.09270516717325228,
+     "found": 61,
+     "labelled": 110,
+     "reported": 658,
+     "contracts_hit": 0.6764705882352942,
+     "contracts": 68
+    }
+   }
+  },
+  "dappscan": {
+   "spec_0": {
+    "text": {
+     "recall": 0.0733652312599681,
+     "precision": 0.1498371335504886,
+     "found": 46,
+     "labelled": 627,
+     "reported": 307,
+     "contracts_hit": 0.23809523809523808,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.11164274322169059,
+     "precision": 0.2280130293159609,
+     "found": 70,
+     "labelled": 627,
+     "reported": 307,
+     "contracts_hit": 0.25,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.05901116427432217,
+     "precision": 0.12052117263843648,
+     "found": 37,
+     "labelled": 627,
+     "reported": 307,
+     "contracts_hit": 0.17857142857142858,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.06220095693779904,
+     "precision": 0.1270358306188925,
+     "found": 39,
+     "labelled": 627,
+     "reported": 307,
+     "contracts_hit": 0.21428571428571427,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.16108452950558214,
+     "precision": 0.10802139037433155,
+     "found": 101,
+     "labelled": 627,
+     "reported": 935,
+     "contracts_hit": 0.2619047619047619,
+     "contracts": 84
+    }
+   },
+   "spec_1": {
+    "text": {
+     "recall": 0.03508771929824561,
+     "precision": 0.11282051282051282,
+     "found": 22,
+     "labelled": 627,
+     "reported": 195,
+     "contracts_hit": 0.14285714285714285,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.07017543859649122,
+     "precision": 0.22564102564102564,
+     "found": 44,
+     "labelled": 627,
+     "reported": 195,
+     "contracts_hit": 0.15476190476190477,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.028708133971291867,
+     "precision": 0.09230769230769231,
+     "found": 18,
+     "labelled": 627,
+     "reported": 195,
+     "contracts_hit": 0.10714285714285714,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.044657097288676235,
+     "precision": 0.14358974358974358,
+     "found": 28,
+     "labelled": 627,
+     "reported": 195,
+     "contracts_hit": 0.14285714285714285,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.11164274322169059,
+     "precision": 0.11965811965811966,
+     "found": 70,
+     "labelled": 627,
+     "reported": 585,
+     "contracts_hit": 0.15476190476190477,
+     "contracts": 84
+    }
+   },
+   "spec_2": {
+    "text": {
+     "recall": 0.001594896331738437,
+     "precision": 0.010101010101010102,
+     "found": 1,
+     "labelled": 627,
+     "reported": 99,
+     "contracts_hit": 0.011904761904761904,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.001594896331738437,
+     "precision": 0.010101010101010102,
+     "found": 1,
+     "labelled": 627,
+     "reported": 99,
+     "contracts_hit": 0.011904761904761904,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.001594896331738437,
+     "precision": 0.010101010101010102,
+     "found": 1,
+     "labelled": 627,
+     "reported": 99,
+     "contracts_hit": 0.011904761904761904,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.001594896331738437,
+     "precision": 0.010101010101010102,
+     "found": 1,
+     "labelled": 627,
+     "reported": 99,
+     "contracts_hit": 0.011904761904761904,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.001594896331738437,
+     "precision": 0.0029069767441860465,
+     "found": 1,
+     "labelled": 627,
+     "reported": 344,
+     "contracts_hit": 0.011904761904761904,
+     "contracts": 84
+    }
+   },
+   "spec_3": {
+    "text": {
+     "recall": 0.012759170653907496,
+     "precision": 0.023529411764705882,
+     "found": 8,
+     "labelled": 627,
+     "reported": 340,
+     "contracts_hit": 0.047619047619047616,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.014354066985645933,
+     "precision": 0.026470588235294117,
+     "found": 9,
+     "labelled": 627,
+     "reported": 340,
+     "contracts_hit": 0.05952380952380952,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.012759170653907496,
+     "precision": 0.023529411764705882,
+     "found": 8,
+     "labelled": 627,
+     "reported": 340,
+     "contracts_hit": 0.047619047619047616,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.012759170653907496,
+     "precision": 0.023529411764705882,
+     "found": 8,
+     "labelled": 627,
+     "reported": 340,
+     "contracts_hit": 0.047619047619047616,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.014354066985645933,
+     "precision": 0.015734265734265736,
+     "found": 9,
+     "labelled": 627,
+     "reported": 572,
+     "contracts_hit": 0.05952380952380952,
+     "contracts": 84
+    }
+   },
+   "spec_4": {
+    "text": {
+     "recall": 0.006379585326953748,
+     "precision": 0.014134275618374558,
+     "found": 4,
+     "labelled": 627,
+     "reported": 283,
+     "contracts_hit": 0.023809523809523808,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.007974481658692184,
+     "precision": 0.0176678445229682,
+     "found": 5,
+     "labelled": 627,
+     "reported": 283,
+     "contracts_hit": 0.023809523809523808,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.006379585326953748,
+     "precision": 0.014134275618374558,
+     "found": 4,
+     "labelled": 627,
+     "reported": 283,
+     "contracts_hit": 0.023809523809523808,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.006379585326953748,
+     "precision": 0.014134275618374558,
+     "found": 4,
+     "labelled": 627,
+     "reported": 283,
+     "contracts_hit": 0.023809523809523808,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.012759170653907496,
+     "precision": 0.010624169986719787,
+     "found": 8,
+     "labelled": 627,
+     "reported": 753,
+     "contracts_hit": 0.023809523809523808,
+     "contracts": 84
+    }
+   },
+   "spec_5": {
+    "text": {
+     "recall": 0.046251993620414676,
+     "precision": 0.13942307692307693,
+     "found": 29,
+     "labelled": 627,
+     "reported": 208,
+     "contracts_hit": 0.15476190476190477,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.10207336523125997,
+     "precision": 0.3076923076923077,
+     "found": 64,
+     "labelled": 627,
+     "reported": 208,
+     "contracts_hit": 0.15476190476190477,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.03508771929824561,
+     "precision": 0.10576923076923077,
+     "found": 22,
+     "labelled": 627,
+     "reported": 208,
+     "contracts_hit": 0.10714285714285714,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.049441786283891544,
+     "precision": 0.14903846153846154,
+     "found": 31,
+     "labelled": 627,
+     "reported": 208,
+     "contracts_hit": 0.13095238095238096,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.1339712918660287,
+     "precision": 0.14457831325301204,
+     "found": 84,
+     "labelled": 627,
+     "reported": 581,
+     "contracts_hit": 0.15476190476190477,
+     "contracts": 84
+    }
+   },
+   "llm_ba": {
+    "text": {
+     "recall": 0.06539074960127592,
+     "precision": 0.14909090909090908,
+     "found": 41,
+     "labelled": 627,
+     "reported": 275,
+     "contracts_hit": 0.25,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.10207336523125997,
+     "precision": 0.23272727272727273,
+     "found": 64,
+     "labelled": 627,
+     "reported": 275,
+     "contracts_hit": 0.27380952380952384,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.051036682615629984,
+     "precision": 0.11636363636363636,
+     "found": 32,
+     "labelled": 627,
+     "reported": 275,
+     "contracts_hit": 0.17857142857142858,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.06060606060606061,
+     "precision": 0.13818181818181818,
+     "found": 38,
+     "labelled": 627,
+     "reported": 275,
+     "contracts_hit": 0.2261904761904762,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.13237639553429026,
+     "precision": 0.10121951219512196,
+     "found": 83,
+     "labelled": 627,
+     "reported": 820,
+     "contracts_hit": 0.27380952380952384,
+     "contracts": 84
+    }
+   },
+   "llm_ba_med": {
+    "text": {
+     "recall": 0.11164274322169059,
+     "precision": 0.1425661914460285,
+     "found": 70,
+     "labelled": 627,
+     "reported": 491,
+     "contracts_hit": 0.35714285714285715,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.20574162679425836,
+     "precision": 0.26272912423625255,
+     "found": 129,
+     "labelled": 627,
+     "reported": 491,
+     "contracts_hit": 0.36904761904761907,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.09409888357256778,
+     "precision": 0.12016293279022404,
+     "found": 59,
+     "labelled": 627,
+     "reported": 491,
+     "contracts_hit": 0.2857142857142857,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.10526315789473684,
+     "precision": 0.13441955193482688,
+     "found": 66,
+     "labelled": 627,
+     "reported": 491,
+     "contracts_hit": 0.3333333333333333,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.3333333333333333,
+     "precision": 0.14055144586415602,
+     "found": 209,
+     "labelled": 627,
+     "reported": 1487,
+     "contracts_hit": 0.39285714285714285,
+     "contracts": 84
+    }
+   },
+   "llm_ba_dasp": {
+    "text": {
+     "recall": 0.10685805422647528,
+     "precision": 0.23843416370106763,
+     "found": 67,
+     "labelled": 627,
+     "reported": 281,
+     "contracts_hit": 0.2976190476190476,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.1850079744816587,
+     "precision": 0.4128113879003559,
+     "found": 116,
+     "labelled": 627,
+     "reported": 281,
+     "contracts_hit": 0.32142857142857145,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.09250398724082935,
+     "precision": 0.20640569395017794,
+     "found": 58,
+     "labelled": 627,
+     "reported": 281,
+     "contracts_hit": 0.25,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.11004784688995216,
+     "precision": 0.24555160142348753,
+     "found": 69,
+     "labelled": 627,
+     "reported": 281,
+     "contracts_hit": 0.2857142857142857,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.2982456140350877,
+     "precision": 0.22130177514792898,
+     "found": 187,
+     "labelled": 627,
+     "reported": 845,
+     "contracts_hit": 0.3333333333333333,
+     "contracts": 84
+    }
+   },
+   "llm_qwen_ba": {
+    "text": {
+     "recall": 0.05422647527910686,
+     "precision": 0.06415094339622641,
+     "found": 34,
+     "labelled": 627,
+     "reported": 530,
+     "contracts_hit": 0.19047619047619047,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.09728867623604466,
+     "precision": 0.11509433962264151,
+     "found": 61,
+     "labelled": 627,
+     "reported": 530,
+     "contracts_hit": 0.20238095238095238,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.0430622009569378,
+     "precision": 0.0509433962264151,
+     "found": 27,
+     "labelled": 627,
+     "reported": 530,
+     "contracts_hit": 0.11904761904761904,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.05582137161084529,
+     "precision": 0.0660377358490566,
+     "found": 35,
+     "labelled": 627,
+     "reported": 530,
+     "contracts_hit": 0.16666666666666666,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.1594896331738437,
+     "precision": 0.062266500622665005,
+     "found": 100,
+     "labelled": 627,
+     "reported": 1606,
+     "contracts_hit": 0.20238095238095238,
+     "contracts": 84
+    }
+   },
+   "llm_qwen_think": {
+    "text": {
+     "recall": 0.06379585326953748,
+     "precision": 0.0847457627118644,
+     "found": 40,
+     "labelled": 627,
+     "reported": 472,
+     "contracts_hit": 0.21428571428571427,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.11004784688995216,
+     "precision": 0.1461864406779661,
+     "found": 69,
+     "labelled": 627,
+     "reported": 472,
+     "contracts_hit": 0.2261904761904762,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.05582137161084529,
+     "precision": 0.07415254237288135,
+     "found": 35,
+     "labelled": 627,
+     "reported": 472,
+     "contracts_hit": 0.15476190476190477,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.07017543859649122,
+     "precision": 0.09322033898305085,
+     "found": 44,
+     "labelled": 627,
+     "reported": 472,
+     "contracts_hit": 0.21428571428571427,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.17384370015948963,
+     "precision": 0.077524893314367,
+     "found": 109,
+     "labelled": 627,
+     "reported": 1406,
+     "contracts_hit": 0.25,
+     "contracts": 84
+    }
+   },
+   "llm_qwen_dasp": {
+    "text": {
+     "recall": 0.10366826156299841,
+     "precision": 0.17060367454068243,
+     "found": 65,
+     "labelled": 627,
+     "reported": 381,
+     "contracts_hit": 0.30952380952380953,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.1850079744816587,
+     "precision": 0.30446194225721784,
+     "found": 116,
+     "labelled": 627,
+     "reported": 381,
+     "contracts_hit": 0.32142857142857145,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.08293460925039872,
+     "precision": 0.13648293963254593,
+     "found": 52,
+     "labelled": 627,
+     "reported": 381,
+     "contracts_hit": 0.21428571428571427,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.10047846889952153,
+     "precision": 0.16535433070866143,
+     "found": 63,
+     "labelled": 627,
+     "reported": 381,
+     "contracts_hit": 0.32142857142857145,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.2567783094098884,
+     "precision": 0.13472803347280335,
+     "found": 161,
+     "labelled": 627,
+     "reported": 1195,
+     "contracts_hit": 0.3333333333333333,
+     "contracts": 84
+    }
+   },
+   "slither": {
+    "text": {
+     "recall": 0.012759170653907496,
+     "precision": 0.09195402298850575,
+     "found": 8,
+     "labelled": 627,
+     "reported": 87,
+     "contracts_hit": 0.047619047619047616,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.02073365231259968,
+     "precision": 0.14942528735632185,
+     "found": 13,
+     "labelled": 627,
+     "reported": 87,
+     "contracts_hit": 0.05952380952380952,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.012759170653907496,
+     "precision": 0.09195402298850575,
+     "found": 8,
+     "labelled": 627,
+     "reported": 87,
+     "contracts_hit": 0.047619047619047616,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.012759170653907496,
+     "precision": 0.09195402298850575,
+     "found": 8,
+     "labelled": 627,
+     "reported": 87,
+     "contracts_hit": 0.047619047619047616,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.06698564593301436,
+     "precision": 0.1453287197231834,
+     "found": 42,
+     "labelled": 627,
+     "reported": 289,
+     "contracts_hit": 0.07142857142857142,
+     "contracts": 84
+    }
+   },
+   "gptlens": {
+    "text": {
+     "recall": 0.0733652312599681,
+     "precision": 0.34074074074074073,
+     "found": 46,
+     "labelled": 627,
+     "reported": 135,
+     "contracts_hit": 0.2261904761904762,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.13078149920255183,
+     "precision": 0.6074074074074074,
+     "found": 82,
+     "labelled": 627,
+     "reported": 135,
+     "contracts_hit": 0.23809523809523808,
+     "contracts": 84
+    },
+    "first": {
+     "recall": 0.06060606060606061,
+     "precision": 0.2814814814814815,
+     "found": 38,
+     "labelled": 627,
+     "reported": 135,
+     "contracts_hit": 0.17857142857142858,
+     "contracts": 84
+    },
+    "random": {
+     "recall": 0.0685805422647528,
+     "precision": 0.31851851851851853,
+     "found": 43,
+     "labelled": 627,
+     "reported": 135,
+     "contracts_hit": 0.20238095238095238,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.17543859649122806,
+     "precision": 0.3047091412742382,
+     "found": 110,
+     "labelled": 627,
+     "reported": 361,
+     "contracts_hit": 0.25,
+     "contracts": 84
+    }
+   }
+  }
+ },
+ "per_method": {
+  "main269": {
+   "PPO": {
+    "text": {
+     "recall": 0.6627906976744186,
+     "precision": 0.19999486308174225,
+     "found": 57.0,
+     "labelled": 86.0,
+     "reported": 285.4,
+     "contracts_hit": 0.7333333333333332,
+     "contracts": 54.0
+    },
+    "text+-1": {
+     "recall": 0.7069767441860464,
+     "precision": 0.21330985433939884,
+     "found": 60.8,
+     "labelled": 86.0,
+     "reported": 285.4,
+     "contracts_hit": 0.7518518518518519,
+     "contracts": 54.0
+    },
+    "function": {
+     "recall": 0.7209302325581395,
+     "precision": 0.08477781401018783,
+     "found": 62.0,
+     "labelled": 86.0,
+     "reported": 732.6,
+     "contracts_hit": 0.7592592592592593,
+     "contracts": 54.0
+    }
+   },
+   "PPO-static": {
+    "text": {
+     "recall": 0.6581395348837209,
+     "precision": 0.1955107808234858,
+     "found": 56.6,
+     "labelled": 86.0,
+     "reported": 292.6,
+     "contracts_hit": 0.7148148148148147,
+     "contracts": 54.0
+    },
+    "text+-1": {
+     "recall": 0.6883720930232557,
+     "precision": 0.20451005475969436,
+     "found": 59.2,
+     "labelled": 86.0,
+     "reported": 292.6,
+     "contracts_hit": 0.7222222222222223,
+     "contracts": 54.0
+    },
+    "function": {
+     "recall": 0.713953488372093,
+     "precision": 0.0771098860253498,
+     "found": 61.4,
+     "labelled": 86.0,
+     "reported": 836.0,
+     "contracts_hit": 0.7407407407407407,
+     "contracts": 54.0
+    }
+   },
+   "SL-subset": {
+    "text": {
+     "recall": 0.6930232558139535,
+     "precision": 0.16452306870259897,
+     "found": 59.6,
+     "labelled": 86.0,
+     "reported": 363.0,
+     "contracts_hit": 0.7481481481481481,
+     "contracts": 54.0
+    },
+    "text+-1": {
+     "recall": 0.7534883720930232,
+     "precision": 0.17884636600479192,
+     "found": 64.8,
+     "labelled": 86.0,
+     "reported": 363.0,
+     "contracts_hit": 0.7666666666666668,
+     "contracts": 54.0
+    },
+    "function": {
+     "recall": 0.7604651162790698,
+     "precision": 0.06680764738542891,
+     "found": 65.4,
+     "labelled": 86.0,
+     "reported": 982.2,
+     "contracts_hit": 0.7703703703703704,
+     "contracts": 54.0
+    }
+   },
+   "SL-subset-28f": {
+    "text": {
+     "recall": 0.6744186046511628,
+     "precision": 0.11708746930641252,
+     "found": 58.0,
+     "labelled": 86.0,
+     "reported": 498.6,
+     "contracts_hit": 0.7444444444444446,
+     "contracts": 54.0
+    },
+    "text+-1": {
+     "recall": 0.7232558139534884,
+     "precision": 0.12562641617140102,
+     "found": 62.2,
+     "labelled": 86.0,
+     "reported": 498.6,
+     "contracts_hit": 0.7703703703703703,
+     "contracts": 54.0
+    },
+    "function": {
+     "recall": 0.7534883720930232,
+     "precision": 0.04185432766698362,
+     "found": 64.8,
+     "labelled": 86.0,
+     "reported": 1580.2,
+     "contracts_hit": 0.8,
+     "contracts": 54.0
+    }
+   },
+   "best-fixed": {
+    "text": {
+     "recall": 0.6744186046511628,
+     "precision": 0.20788530465949823,
+     "found": 58.0,
+     "labelled": 86.0,
+     "reported": 279.0,
+     "contracts_hit": 0.7222222222222222,
+     "contracts": 54.0
+    },
+    "text+-1": {
+     "recall": 0.7093023255813954,
+     "precision": 0.21863799283154123,
+     "found": 61.0,
+     "labelled": 86.0,
+     "reported": 279.0,
+     "contracts_hit": 0.7407407407407407,
+     "contracts": 54.0
+    },
+    "function": {
+     "recall": 0.7325581395348837,
+     "precision": 0.07828406923866804,
+     "found": 63.0,
+     "labelled": 86.0,
+     "reported": 804.8,
+     "contracts_hit": 0.7592592592592593,
+     "contracts": 54.0
+    }
+   },
+   "LinUCB": {
+    "text": {
+     "recall": 0.6325581395348837,
+     "precision": 0.1382379998520667,
+     "found": 54.4,
+     "labelled": 86.0,
+     "reported": 397.0,
+     "contracts_hit": 0.6962962962962964,
+     "contracts": 54.0
+    },
+    "text+-1": {
+     "recall": 0.6674418604651163,
+     "precision": 0.14573821611272536,
+     "found": 57.4,
+     "labelled": 86.0,
+     "reported": 397.0,
+     "contracts_hit": 0.7074074074074075,
+     "contracts": 54.0
+    },
+    "function": {
+     "recall": 0.6767441860465115,
+     "precision": 0.05800921431837186,
+     "found": 58.2,
+     "labelled": 86.0,
+     "reported": 1024.0,
+     "contracts_hit": 0.7148148148148147,
+     "contracts": 54.0
+    }
+   },
+   "always llm_ba": {
+    "text": {
+     "recall": 0.6511627906976745,
+     "precision": 0.22672064777327935,
+     "found": 56,
+     "labelled": 86,
+     "reported": 247,
+     "contracts_hit": 0.6851851851851852,
+     "contracts": 54
+    },
+    "text+-1": {
+     "recall": 0.6627906976744186,
+     "precision": 0.23076923076923078,
+     "found": 57,
+     "labelled": 86,
+     "reported": 247,
+     "contracts_hit": 0.6851851851851852,
+     "contracts": 54
+    },
+    "function": {
+     "recall": 0.6627906976744186,
+     "precision": 0.08623298033282904,
+     "found": 57,
+     "labelled": 86,
+     "reported": 661,
+     "contracts_hit": 0.6851851851851852,
+     "contracts": 54
+    }
+   },
+   "always llm_ba_med": {
+    "text": {
+     "recall": 0.6744186046511628,
+     "precision": 0.2078853046594982,
+     "found": 58,
+     "labelled": 86,
+     "reported": 279,
+     "contracts_hit": 0.7222222222222222,
+     "contracts": 54
+    },
+    "text+-1": {
+     "recall": 0.7093023255813954,
+     "precision": 0.21863799283154123,
+     "found": 61,
+     "labelled": 86,
+     "reported": 279,
+     "contracts_hit": 0.7407407407407407,
+     "contracts": 54
+    },
+    "function": {
+     "recall": 0.7325581395348837,
+     "precision": 0.07855361596009976,
+     "found": 63,
+     "labelled": 86,
+     "reported": 802,
+     "contracts_hit": 0.7592592592592593,
+     "contracts": 54
+    }
+   },
+   "always llm_qwen_dasp": {
+    "text": {
+     "recall": 0.5465116279069767,
+     "precision": 0.17407407407407408,
+     "found": 47,
+     "labelled": 86,
+     "reported": 270,
+     "contracts_hit": 0.6481481481481481,
+     "contracts": 54
+    },
+    "text+-1": {
+     "recall": 0.6046511627906976,
+     "precision": 0.1925925925925926,
+     "found": 52,
+     "labelled": 86,
+     "reported": 270,
+     "contracts_hit": 0.6851851851851852,
+     "contracts": 54
+    },
+    "function": {
+     "recall": 0.6395348837209303,
+     "precision": 0.07217847769028872,
+     "found": 55,
+     "labelled": 86,
+     "reported": 762,
+     "contracts_hit": 0.6851851851851852,
+     "contracts": 54
+    }
+   },
+   "always slither": {
+    "text": {
+     "recall": 0.2441860465116279,
+     "precision": 0.0498812351543943,
+     "found": 21,
+     "labelled": 86,
+     "reported": 421,
+     "contracts_hit": 0.2962962962962963,
+     "contracts": 54
+    },
+    "text+-1": {
+     "recall": 0.313953488372093,
+     "precision": 0.06413301662707839,
+     "found": 27,
+     "labelled": 86,
+     "reported": 421,
+     "contracts_hit": 0.37037037037037035,
+     "contracts": 54
+    },
+    "function": {
+     "recall": 0.36046511627906974,
+     "precision": 0.015469061876247504,
+     "found": 31,
+     "labelled": 86,
+     "reported": 2004,
+     "contracts_hit": 0.4074074074074074,
+     "contracts": 54
+    }
+   }
+  },
+  "paper": {
+   "PPO": {
+    "text": {
+     "recall": 0.5890909090909091,
+     "precision": 0.12999124779801652,
+     "found": 64.8,
+     "labelled": 110.0,
+     "reported": 499.6,
+     "contracts_hit": 0.7147058823529413,
+     "contracts": 68.0
+    },
+    "text+-1": {
+     "recall": 0.6272727272727273,
+     "precision": 0.13839102365835534,
+     "found": 69.0,
+     "labelled": 110.0,
+     "reported": 499.6,
+     "contracts_hit": 0.7264705882352942,
+     "contracts": 68.0
+    },
+    "function": {
+     "recall": 0.6618181818181819,
+     "precision": 0.06639460644625657,
+     "found": 72.8,
+     "labelled": 110.0,
+     "reported": 1108.6,
+     "contracts_hit": 0.75,
+     "contracts": 68.0
+    }
+   },
+   "PPO-static": {
+    "text": {
+     "recall": 0.5909090909090908,
+     "precision": 0.11913123415298148,
+     "found": 65.0,
+     "labelled": 110.0,
+     "reported": 564.8,
+     "contracts_hit": 0.7058823529411766,
+     "contracts": 68.0
+    },
+    "text+-1": {
+     "recall": 0.6381818181818182,
+     "precision": 0.12861072197884943,
+     "found": 70.2,
+     "labelled": 110.0,
+     "reported": 564.8,
+     "contracts_hit": 0.7176470588235295,
+     "contracts": 68.0
+    },
+    "function": {
+     "recall": 0.6709090909090909,
+     "precision": 0.0647975016213296,
+     "found": 73.8,
+     "labelled": 110.0,
+     "reported": 1158.0,
+     "contracts_hit": 0.7470588235294118,
+     "contracts": 68.0
+    }
+   },
+   "SL-subset": {
+    "text": {
+     "recall": 0.6200000000000001,
+     "precision": 0.10052483924920078,
+     "found": 68.2,
+     "labelled": 110.0,
+     "reported": 679.8,
+     "contracts_hit": 0.7352941176470589,
+     "contracts": 68.0
+    },
+    "text+-1": {
+     "recall": 0.649090909090909,
+     "precision": 0.10522961970082545,
+     "found": 71.4,
+     "labelled": 110.0,
+     "reported": 679.8,
+     "contracts_hit": 0.7529411764705882,
+     "contracts": 68.0
+    },
+    "function": {
+     "recall": 0.6818181818181819,
+     "precision": 0.05286378421478678,
+     "found": 75.0,
+     "labelled": 110.0,
+     "reported": 1426.6,
+     "contracts_hit": 0.776470588235294,
+     "contracts": 68.0
+    }
+   },
+   "SL-subset-28f": {
+    "text": {
+     "recall": 0.6090909090909091,
+     "precision": 0.07699037832069011,
+     "found": 67.0,
+     "labelled": 110.0,
+     "reported": 870.8,
+     "contracts_hit": 0.7470588235294118,
+     "contracts": 68.0
+    },
+    "text+-1": {
+     "recall": 0.6272727272727272,
+     "precision": 0.07928908824809672,
+     "found": 69.0,
+     "labelled": 110.0,
+     "reported": 870.8,
+     "contracts_hit": 0.7470588235294118,
+     "contracts": 68.0
+    },
+    "function": {
+     "recall": 0.6363636363636365,
+     "precision": 0.029050205587025535,
+     "found": 70.0,
+     "labelled": 110.0,
+     "reported": 2409.8,
+     "contracts_hit": 0.7617647058823529,
+     "contracts": 68.0
+    }
+   },
+   "best-fixed": {
+    "text": {
+     "recall": 0.5909090909090909,
+     "precision": 0.15776699029126215,
+     "found": 65.0,
+     "labelled": 110.0,
+     "reported": 412.0,
+     "contracts_hit": 0.7058823529411765,
+     "contracts": 68.0
+    },
+    "text+-1": {
+     "recall": 0.6363636363636364,
+     "precision": 0.16990291262135923,
+     "found": 70.0,
+     "labelled": 110.0,
+     "reported": 412.0,
+     "contracts_hit": 0.7205882352941176,
+     "contracts": 68.0
+    },
+    "function": {
+     "recall": 0.6727272727272727,
+     "precision": 0.07636738906088751,
+     "found": 74.0,
+     "labelled": 110.0,
+     "reported": 969.0,
+     "contracts_hit": 0.75,
+     "contracts": 68.0
+    }
+   },
+   "LinUCB": {
+    "text": {
+     "recall": 0.5981818181818183,
+     "precision": 0.0905689252798459,
+     "found": 65.8,
+     "labelled": 110.0,
+     "reported": 730.8,
+     "contracts_hit": 0.711764705882353,
+     "contracts": 68.0
+    },
+    "text+-1": {
+     "recall": 0.629090909090909,
+     "precision": 0.09530809495663324,
+     "found": 69.2,
+     "labelled": 110.0,
+     "reported": 730.8,
+     "contracts_hit": 0.7235294117647059,
+     "contracts": 68.0
+    },
+    "function": {
+     "recall": 0.6418181818181818,
+     "precision": 0.04209208250302271,
+     "found": 70.6,
+     "labelled": 110.0,
+     "reported": 1691.0,
+     "contracts_hit": 0.7352941176470588,
+     "contracts": 68.0
+    }
+   },
+   "always llm_ba": {
+    "text": {
+     "recall": 0.6,
+     "precision": 0.1732283464566929,
+     "found": 66,
+     "labelled": 110,
+     "reported": 381,
+     "contracts_hit": 0.7205882352941176,
+     "contracts": 68
+    },
+    "text+-1": {
+     "recall": 0.6272727272727273,
+     "precision": 0.18110236220472442,
+     "found": 69,
+     "labelled": 110,
+     "reported": 381,
+     "contracts_hit": 0.7352941176470589,
+     "contracts": 68
+    },
+    "function": {
+     "recall": 0.6454545454545455,
+     "precision": 0.08669108669108669,
+     "found": 71,
+     "labelled": 110,
+     "reported": 819,
+     "contracts_hit": 0.75,
+     "contracts": 68
+    }
+   },
+   "always llm_ba_med": {
+    "text": {
+     "recall": 0.5909090909090909,
+     "precision": 0.15776699029126215,
+     "found": 65,
+     "labelled": 110,
+     "reported": 412,
+     "contracts_hit": 0.7058823529411765,
+     "contracts": 68
+    },
+    "text+-1": {
+     "recall": 0.6363636363636364,
+     "precision": 0.16990291262135923,
+     "found": 70,
+     "labelled": 110,
+     "reported": 412,
+     "contracts_hit": 0.7205882352941176,
+     "contracts": 68
+    },
+    "function": {
+     "recall": 0.6727272727272727,
+     "precision": 0.07636738906088751,
+     "found": 74,
+     "labelled": 110,
+     "reported": 969,
+     "contracts_hit": 0.75,
+     "contracts": 68
+    }
+   },
+   "always llm_qwen_dasp": {
+    "text": {
+     "recall": 0.5363636363636364,
+     "precision": 0.12139917695473251,
+     "found": 59,
+     "labelled": 110,
+     "reported": 486,
+     "contracts_hit": 0.6764705882352942,
+     "contracts": 68
+    },
+    "text+-1": {
+     "recall": 0.5545454545454546,
+     "precision": 0.12551440329218108,
+     "found": 61,
+     "labelled": 110,
+     "reported": 486,
+     "contracts_hit": 0.6764705882352942,
+     "contracts": 68
+    },
+    "function": {
+     "recall": 0.5636363636363636,
+     "precision": 0.05762081784386617,
+     "found": 62,
+     "labelled": 110,
+     "reported": 1076,
+     "contracts_hit": 0.6911764705882353,
+     "contracts": 68
+    }
+   },
+   "always slither": {
+    "text": {
+     "recall": 0.32727272727272727,
+     "precision": 0.07058823529411765,
+     "found": 36,
+     "labelled": 110,
+     "reported": 510,
+     "contracts_hit": 0.4264705882352941,
+     "contracts": 68
+    },
+    "text+-1": {
+     "recall": 0.37272727272727274,
+     "precision": 0.0803921568627451,
+     "found": 41,
+     "labelled": 110,
+     "reported": 510,
+     "contracts_hit": 0.47058823529411764,
+     "contracts": 68
+    },
+    "function": {
+     "recall": 0.39090909090909093,
+     "precision": 0.023626373626373626,
+     "found": 43,
+     "labelled": 110,
+     "reported": 1820,
+     "contracts_hit": 0.47058823529411764,
+     "contracts": 68
+    }
+   },
+   "always gptlens": {
+    "text": {
+     "recall": 0.4909090909090909,
+     "precision": 0.19636363636363635,
+     "found": 54,
+     "labelled": 110,
+     "reported": 275,
+     "contracts_hit": 0.6764705882352942,
+     "contracts": 68
+    },
+    "text+-1": {
+     "recall": 0.5272727272727272,
+     "precision": 0.2109090909090909,
+     "found": 58,
+     "labelled": 110,
+     "reported": 275,
+     "contracts_hit": 0.6764705882352942,
+     "contracts": 68
+    },
+    "function": {
+     "recall": 0.5545454545454546,
+     "precision": 0.09270516717325228,
+     "found": 61,
+     "labelled": 110,
+     "reported": 658,
+     "contracts_hit": 0.6764705882352942,
+     "contracts": 68
+    }
+   }
+  },
+  "indep": {
+   "PPO": {
+    "text": {
+     "recall": 0.11738437001594897,
+     "precision": 0.1479463963445657,
+     "found": 73.6,
+     "labelled": 627.0,
+     "reported": 497.6,
+     "contracts_hit": 0.37857142857142856,
+     "contracts": 84.0
+    },
+    "text+-1": {
+     "recall": 0.20287081339712917,
+     "precision": 0.25567905179706424,
+     "found": 127.2,
+     "labelled": 627.0,
+     "reported": 497.6,
+     "contracts_hit": 0.39047619047619053,
+     "contracts": 84.0
+    },
+    "function": {
+     "recall": 0.31674641148325355,
+     "precision": 0.13078670832097403,
+     "found": 198.6,
+     "labelled": 627.0,
+     "reported": 1519.0,
+     "contracts_hit": 0.41428571428571426,
+     "contracts": 84.0
+    }
+   },
+   "PPO-static": {
+    "text": {
+     "recall": 0.1059011164274322,
+     "precision": 0.18956089253003436,
+     "found": 66.4,
+     "labelled": 627.0,
+     "reported": 360.4,
+     "contracts_hit": 0.3214285714285714,
+     "contracts": 84.0
+    },
+    "text+-1": {
+     "recall": 0.18405103668261563,
+     "precision": 0.32829677781286537,
+     "found": 115.4,
+     "labelled": 627.0,
+     "reported": 360.4,
+     "contracts_hit": 0.33333333333333337,
+     "contracts": 84.0
+    },
+    "function": {
+     "recall": 0.28612440191387556,
+     "precision": 0.17824022593253366,
+     "found": 179.4,
+     "labelled": 627.0,
+     "reported": 1039.0,
+     "contracts_hit": 0.3476190476190476,
+     "contracts": 84.0
+    }
+   },
+   "SL-subset": {
+    "text": {
+     "recall": 0.10526315789473684,
+     "precision": 0.12610219586926585,
+     "found": 66.0,
+     "labelled": 627.0,
+     "reported": 524.4,
+     "contracts_hit": 0.30952380952380953,
+     "contracts": 84.0
+    },
+    "text+-1": {
+     "recall": 0.18022328548644337,
+     "precision": 0.21590224444283396,
+     "found": 113.0,
+     "labelled": 627.0,
+     "reported": 524.4,
+     "contracts_hit": 0.32142857142857145,
+     "contracts": 84.0
+    },
+    "function": {
+     "recall": 0.2488038277511962,
+     "precision": 0.09466342215506178,
+     "found": 156.0,
+     "labelled": 627.0,
+     "reported": 1649.0,
+     "contracts_hit": 0.34523809523809523,
+     "contracts": 84.0
+    }
+   },
+   "SL-subset-28f": {
+    "text": {
+     "recall": 0.10940988835725678,
+     "precision": 0.10739917001654695,
+     "found": 68.6,
+     "labelled": 627.0,
+     "reported": 638.0,
+     "contracts_hit": 0.35,
+     "contracts": 84.0
+    },
+    "text+-1": {
+     "recall": 0.18947368421052632,
+     "precision": 0.1860587870306754,
+     "found": 118.8,
+     "labelled": 627.0,
+     "reported": 638.0,
+     "contracts_hit": 0.3642857142857142,
+     "contracts": 84.0
+    },
+    "function": {
+     "recall": 0.31164274322169055,
+     "precision": 0.09853351463086887,
+     "found": 195.4,
+     "labelled": 627.0,
+     "reported": 1982.2,
+     "contracts_hit": 0.3880952380952381,
+     "contracts": 84.0
+    }
+   },
+   "best-fixed": {
+    "text": {
+     "recall": 0.11164274322169059,
+     "precision": 0.1425661914460285,
+     "found": 70.0,
+     "labelled": 627.0,
+     "reported": 491.0,
+     "contracts_hit": 0.35714285714285715,
+     "contracts": 84.0
+    },
+    "text+-1": {
+     "recall": 0.20574162679425836,
+     "precision": 0.26272912423625255,
+     "found": 129.0,
+     "labelled": 627.0,
+     "reported": 491.0,
+     "contracts_hit": 0.36904761904761907,
+     "contracts": 84.0
+    },
+    "function": {
+     "recall": 0.3333333333333333,
+     "precision": 0.14055144586415602,
+     "found": 209.0,
+     "labelled": 627.0,
+     "reported": 1487.0,
+     "contracts_hit": 0.39285714285714285,
+     "contracts": 84.0
+    }
+   },
+   "LinUCB": {
+    "text": {
+     "recall": 0.11802232854864432,
+     "precision": 0.10934969162066058,
+     "found": 74.0,
+     "labelled": 627.0,
+     "reported": 681.8,
+     "contracts_hit": 0.3761904761904762,
+     "contracts": 84.0
+    },
+    "text+-1": {
+     "recall": 0.20765550239234448,
+     "precision": 0.19270061230636337,
+     "found": 130.2,
+     "labelled": 627.0,
+     "reported": 681.8,
+     "contracts_hit": 0.3880952380952381,
+     "contracts": 84.0
+    },
+    "function": {
+     "recall": 0.3352472089314194,
+     "precision": 0.10327102215411435,
+     "found": 210.2,
+     "labelled": 627.0,
+     "reported": 2055.0,
+     "contracts_hit": 0.4095238095238095,
+     "contracts": 84.0
+    }
+   },
+   "always llm_ba": {
+    "text": {
+     "recall": 0.06539074960127592,
+     "precision": 0.14909090909090908,
+     "found": 41,
+     "labelled": 627,
+     "reported": 275,
+     "contracts_hit": 0.25,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.10207336523125997,
+     "precision": 0.23272727272727273,
+     "found": 64,
+     "labelled": 627,
+     "reported": 275,
+     "contracts_hit": 0.27380952380952384,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.13237639553429026,
+     "precision": 0.10121951219512196,
+     "found": 83,
+     "labelled": 627,
+     "reported": 820,
+     "contracts_hit": 0.27380952380952384,
+     "contracts": 84
+    }
+   },
+   "always llm_ba_med": {
+    "text": {
+     "recall": 0.11164274322169059,
+     "precision": 0.1425661914460285,
+     "found": 70,
+     "labelled": 627,
+     "reported": 491,
+     "contracts_hit": 0.35714285714285715,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.20574162679425836,
+     "precision": 0.26272912423625255,
+     "found": 129,
+     "labelled": 627,
+     "reported": 491,
+     "contracts_hit": 0.36904761904761907,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.3333333333333333,
+     "precision": 0.14055144586415602,
+     "found": 209,
+     "labelled": 627,
+     "reported": 1487,
+     "contracts_hit": 0.39285714285714285,
+     "contracts": 84
+    }
+   },
+   "always llm_qwen_dasp": {
+    "text": {
+     "recall": 0.10366826156299841,
+     "precision": 0.17060367454068243,
+     "found": 65,
+     "labelled": 627,
+     "reported": 381,
+     "contracts_hit": 0.30952380952380953,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.1850079744816587,
+     "precision": 0.30446194225721784,
+     "found": 116,
+     "labelled": 627,
+     "reported": 381,
+     "contracts_hit": 0.32142857142857145,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.2567783094098884,
+     "precision": 0.13472803347280335,
+     "found": 161,
+     "labelled": 627,
+     "reported": 1195,
+     "contracts_hit": 0.3333333333333333,
+     "contracts": 84
+    }
+   },
+   "always slither": {
+    "text": {
+     "recall": 0.012759170653907496,
+     "precision": 0.09195402298850575,
+     "found": 8,
+     "labelled": 627,
+     "reported": 87,
+     "contracts_hit": 0.047619047619047616,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.02073365231259968,
+     "precision": 0.14942528735632185,
+     "found": 13,
+     "labelled": 627,
+     "reported": 87,
+     "contracts_hit": 0.05952380952380952,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.06698564593301436,
+     "precision": 0.1453287197231834,
+     "found": 42,
+     "labelled": 627,
+     "reported": 289,
+     "contracts_hit": 0.07142857142857142,
+     "contracts": 84
+    }
+   },
+   "always gptlens": {
+    "text": {
+     "recall": 0.0733652312599681,
+     "precision": 0.34074074074074073,
+     "found": 46,
+     "labelled": 627,
+     "reported": 135,
+     "contracts_hit": 0.2261904761904762,
+     "contracts": 84
+    },
+    "text+-1": {
+     "recall": 0.13078149920255183,
+     "precision": 0.6074074074074074,
+     "found": 82,
+     "labelled": 627,
+     "reported": 135,
+     "contracts_hit": 0.23809523809523808,
+     "contracts": 84
+    },
+    "function": {
+     "recall": 0.17543859649122806,
+     "precision": 0.3047091412742382,
+     "found": 110,
+     "labelled": 627,
+     "reported": 361,
+     "contracts_hit": 0.25,
+     "contracts": 84
+    }
+   }
+  }
+ }
+}

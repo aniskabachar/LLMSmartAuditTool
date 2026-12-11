@@ -78,21 +78,30 @@ PROVIDERS = {
     "nvidia":   ("NVIDIA_API_KEY",   "openai/gpt-oss-120b", 60_000, 30,  None),
     # Cerebras free trial: 5 RPM, 30K uncached TPM, 1M TPD ($5 credit, expires after 30 days)
     "cerebras": ("CEREBRAS_API_KEY", "gpt-oss-120b",        30_000,  5,  1_000_000),
+    # Cloudflare Workers AI, free plan (no card): 10,000 neurons/day per account, reset 00:00 UTC.
+    # .env pairs CLOUDID<n> (account id) with CLOUDTOKEN<n> (API token, Workers AI permission).
+    # Without a payment method nothing is billed: past the allowance calls are refused.
+    "cloudflare": ("CLOUDTOKEN",     "@cf/openai/gpt-oss-120b", 60_000, 60, None),
 }
 # OpenAI-compatible chat-completions endpoints (Groq uses its own SDK)
 ENDPOINTS = {
     "nvidia":   "https://integrate.api.nvidia.com/v1/chat/completions",
     "cerebras": "https://api.cerebras.ai/v1/chat/completions",
+    "cloudflare": "https://api.cloudflare.com/client/v4/accounts/{account}/ai/v1/chat/completions",
 }
 
 
 def load_keys() -> list[tuple[str, str]]:
     """(provider, key) pairs, in PROVIDERS order (Groq, then NVIDIA, then Cerebras):
-    <PREFIX>, <PREFIX>_2 ... <PREFIX>_20 from the environment / .env."""
+    <PREFIX>, <PREFIX>_2 ... <PREFIX>_40 from the environment / .env."""
     import verify.real_evaluator  # noqa: F401  (loads .env)
     out = []
     for prov, (prefix, *_rest) in PROVIDERS.items():
-        names = [prefix] + [f"{prefix}_{i}" for i in range(2, 21)]
+        if prov == "cloudflare":                         # key = "<account id>|<token>"
+            pairs = [(os.getenv(f"CLOUDID{i}"), os.getenv(f"CLOUDTOKEN{i}")) for i in range(1, 41)]
+            out += [(prov, f"{a.strip()}|{t.strip()}") for a, t in pairs if a and t]
+            continue
+        names = [prefix] + [f"{prefix}_{i}" for i in range(2, 41)]
         out += [(prov, os.getenv(n)) for n in names if os.getenv(n)]
     return out
 
@@ -128,14 +137,19 @@ def model_params(model: str) -> dict:
 
 def _openai_compat_create(provider: str, key: str, model: str, system: str, user: str) -> dict:
     import httpx
-    r = httpx.post(ENDPOINTS[provider], timeout=180, headers={"Authorization": f"Bearer {key}"}, json={
+    url = ENDPOINTS[provider]
+    if provider == "cloudflare":
+        account, key = key.split("|", 1)
+        url = url.format(account=account)
+    r = httpx.post(url, timeout=180, headers={"Authorization": f"Bearer {key}"}, json={
         "model": model, "temperature": ME.TEMPERATURE, "max_completion_tokens": ME.MAX_TOKENS,
         **model_params(model),
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]})
     if r.status_code != 200:
         ra = r.headers.get("retry-after")
         hdr = " ".join(f"{k}={v}" for k, v in r.headers.items() if k.lower().startswith("x-ratelimit"))
-        raise _HTTPError(f"Error code: {r.status_code} - {r.text[:400]} retry-after={ra} {hdr}")
+        raise _HTTPError(f"Error code: {r.status_code} - {r.text[:400]} retry-after={ra} {hdr}"
+                         .replace(key, "<key>"))
     d = r.json()
     ch, u = d["choices"][0], d.get("usage") or {}
     return {"raw": (ch.get("message") or {}).get("content") or "", "finish_reason": ch.get("finish_reason"),
@@ -223,6 +237,12 @@ class GroqBackend:
                 last = msg
                 self.limiter.record(est // 2)
                 low = msg.lower()
+                if self.provider == "cloudflare" and ("4006" in msg or "allocation" in low
+                                                      or "neurons" in low):   # free daily neurons gone
+                    if self._next_key():
+                        attempt = minute_429s = 0
+                        continue
+                    raise DailyLimitReached(msg[:300])
                 if "403" in msg or "access denied" in low or "401" in msg or "invalid api key" in low:
                     raise AccessDenied(msg[:300])
                 if ("410" in msg or "no longer available" in low or "end of life" in low

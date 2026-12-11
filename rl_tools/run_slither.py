@@ -29,12 +29,23 @@ VENV = ROOT / ".venv-slither" / "Scripts"
 OUT = ROOT / "datasets" / "tool_results" / "slither_local.json"
 
 
+def slither_cwd(sol: Path) -> tuple[str, str]:
+    """(working directory, target): the nearest ancestor folder named "contracts" (else the file's
+    folder), so relative imports that climb above the file's folder resolve as in the project."""
+    for d in [sol.parent, *sol.parents]:
+        if d.name == "contracts":
+            return str(d), sol.relative_to(d).as_posix()
+    return str(sol.parent), str(sol)
+
+
 def run_one(sol: Path, version: str) -> dict:
     env = dict(os.environ, SOLC_VERSION=version, PATH=str(VENV) + os.pathsep + os.environ.get("PATH", ""))
     t0 = time.time()
-    p = subprocess.run([str(VENV / "slither.exe"), str(sol), "--json", "-", "--disable-color"],
+    cwd, target = slither_cwd(sol)
+    p = subprocess.run([str(VENV / "slither.exe"), target, "--json", "-", "--disable-color",
+                        "--compile-force-framework", "solc"],   # project configs (hardhat, foundry) need tools we do not run
                        capture_output=True, text=True, encoding="utf-8", errors="replace",
-                       env=env, cwd=str(sol.parent), timeout=600)
+                       env=env, cwd=cwd, timeout=600)
     secs = round(time.time() - t0, 2)
     try:
         d = json.loads(p.stdout)

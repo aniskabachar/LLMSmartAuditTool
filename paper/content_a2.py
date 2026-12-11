@@ -26,7 +26,7 @@ def introduction(P):
            "calls, and the cost grows with the number of agents and rounds.")
     P.para("Whether all of these calls are needed is an empirical question. In our reproduction on open-weight "
            "models, the TA mode used about 21,500 tokens per contract on a 269-contract benchmark and scored lower "
-           "than a single BA call that used about 2,000 tokens. Additional agents add findings of their own, so "
+           "than the BA mode, a single call, that used about 2,000 tokens. Additional agents add findings of their own, so "
            "recall rises a little while precision falls a lot. This points to a different design: instead of "
            "running everything, decide for each contract which analysers are worth their cost, look at what they "
            "found, and stop when further calls are unlikely to pay off. That is a sequential decision problem, "

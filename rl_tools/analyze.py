@@ -38,7 +38,9 @@ import rl_tools.run as R
 NCAT = len(R.TYPES)
 B = 2000
 ORDER = ["PPO", "PPO-static", "DQN", "LinUCB", "LinTS", "UCB", "cost-greedy", "greedy-cheapest", "best-fixed",
-         "SL-single", "SL-subset", "SL-subset-28f", "random"]
+         "SL-single", "SL-subset", "SL-subset-28f", "random", "PPO-hybrid", "PPO-ens", "PPO-rs"]
+REF = "PPO"          # reference method of the comparisons (rl_tools/v3_analysis.py sets a variant)
+LAST = {}            # per-contract arrays of the last analyse() call, for rl_tools/v3_analysis.py
 
 
 def load_run(tag):
@@ -155,6 +157,41 @@ def holm(ps):
 TA_MODES = (("base TA mode (n = 3)", 3), ("base TA mode, round 1", 1))
 
 
+GPTLENS = "GPTLens (2 auditors + critic)"
+
+
+def add_gptlens(items, tools, meta, fd, refs):
+    """GPTLens-style baseline (Hu et al., 2023; rl_tools/collect_gptlens.py) as a pseudo-analyser, from the
+    stored replies (datasets/tool_results/llm_gptlens.json), when every contract of the set has them."""
+    from rl_tools.collect_gptlens import final
+    from rl_tools.locations import functions, locate
+    from verify.real_evaluator import neutralize_identifiers as nz, strip_comments
+    f = ROOT / "datasets" / "tool_results" / "llm_gptlens.json"
+    gl = json.loads(f.read_text(encoding="utf-8"))["contracts"] if f.exists() else {}
+    if not all(it["name"] in gl and gl[it["name"]].get("critic") for it in items):
+        return []
+    j = len(tools)
+    tools.append(GPTLENS)
+    for it in items:
+        rec = gl[it["name"]]
+        rows = final(rec)
+        calls = list(rec["auditor"]) + [rec["critic"]]
+        sec = float(sum(c.get("seconds", 0.0) or 0.0 for c in calls))
+        tok = float(sum((c.get("prompt_tokens", 0) or 0) + (c.get("completion_tokens", 0) or 0) for c in calls))
+        cost = {"both": sec / 60 + tok / 1000, "minutes": sec / 60, "ktokens": tok / 1000,
+                "norm": meta["w_time"] * sec / refs["sec_ref"] + meta["w_tok"] * tok / refs["tok_ref"]}[meta["cost"]]
+        it["found"].append(frozenset(r[0] for r in rows))
+        it["sec"] = np.append(it["sec"], sec)
+        it["tok"] = np.append(it["tok"], tok)
+        it["cost"] = np.append(it["cost"], cost)
+        det = fd.get(it["name"]) if fd else None
+        if det is not None:
+            code = nz(strip_comments((ROOT / it["source"]).read_text(encoding="utf-8", errors="replace")))
+            vocab = {fn[0] for fn in functions(code)} | {p[1] for p in det["gt"] if p[1].startswith("var:")}
+            det["findings"][GPTLENS] = [[r[0], locate(str(r[1] or ""), vocab)] for r in rows]
+    return [(j, GPTLENS)]
+
+
 def add_base_modes(items, tools, meta, fd):
     """The base framework's TA mode (six specialists + consensus rounds) as pseudo-analysers, from the
     stored replies (datasets/tool_results/llm_ta.json), when every contract of the set has them.
@@ -164,10 +201,10 @@ def add_base_modes(items, tools, meta, fd):
     from rl_tools.locations import functions, locate
     from verify.real_evaluator import neutralize_identifiers as nz, strip_comments
     ta = json.loads((ROOT / "datasets" / "tool_results" / "llm_ta.json").read_text(encoding="utf-8"))["contracts"]
-    if not all(it["name"] in ta for it in items):
-        return []
     refs = meta.get("cost_refs", {"sec_ref": 1.0, "tok_ref": 1.0})
-    out = []
+    out = add_gptlens(items, tools, meta, fd, refs)
+    if not all(it["name"] in ta for it in items):
+        return out
     for name, k in TA_MODES:
         j = len(tools)
         tools.append(name)
@@ -240,9 +277,11 @@ def analyse(tag, fd):
         res[m] = r
     # PPO vs each method
     comps = {}
-    if "PPO" in A:
-        ref = np.nanmean(A["PPO"]["score"], 0)
-        names = [m for m in A if m != "PPO"]
+    LAST.clear()
+    LAST.update(A=A, gids=gids, vul=vul, safe=safe, items=items)
+    if REF in A:
+        ref = np.nanmean(A[REF]["score"], 0)
+        names = [m for m in A if m != REF]
         raw = []
         for m in names:
             d = ref - np.nanmean(A[m]["score"], 0)
@@ -254,7 +293,7 @@ def analyse(tag, fd):
     return meta, tools[:T], res, comps, len(vul), len(safe)
 
 
-KEY_METHODS = ["PPO", "PPO-static", "SL-subset-28f", "best-fixed", "LinUCB", "base TA mode (n = 3)", "always llm_ba",
+KEY_METHODS = ["PPO", "PPO-static", "SL-subset-28f", "best-fixed", "LinUCB", "base TA mode (n = 3)", GPTLENS, "always llm_ba",
                "always llm_ba_med", "always llm_qwen_dasp", "always slither", "all analysers", "oracle"]
 
 

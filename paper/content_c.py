@@ -5,7 +5,7 @@ in the paper matches verify/results/exp/<tag>/analysis.md. Sections whose runs a
 print a placeholder line, which must not remain in the final paper (build_paper.py checks this)."""
 
 from results_data import (load, have, res, score, comp, main_rows, cost_rows, loc_rows, ppo_summary_row,
-                          live, f3, pv, NAME)
+                          live, f3, pv, NAME, category_counts)
 
 PENDING = "[RESULTS PENDING]"
 
@@ -99,8 +99,7 @@ def main_comparison(P, FIG):
            f"but a much lower precision ({ta['precision']:.3f}), because every specialist adds findings of its "
            f"own, and it spent {ta['tokens']:,.0f} tokens per contract. The coordinator was better than TA by "
            f"{c['base TA mode (n = 3)'][0]:+.3f} (d_z = {c['base TA mode (n = 3)'][3]:.2f}, Holm *p* "
-           f"{pv(c['base TA mode (n = 3)'][4])}) with about one ninth of its tokens, and better than a single BA "
-           f"call by {c['always llm_ba'][0]:+.3f} (Holm *p* {pv(c['always llm_ba'][4])}).")
+           f"{pv(c['base TA mode (n = 3)'][4])}) with about one ninth of its tokens, and better than the BA mode (llm_ba) by {c['always llm_ba'][0]:+.3f} (Holm *p* {pv(c['always llm_ba'][4])}).")
     P.table(MAIN_HDR, main_rows(t, MAIN), MAIN_W, "Category-level detection results on the development set (269 "
             "contracts, 13 analysers, λ = 0.02; project-grouped 5-fold CV × 5 seeds)", size=7.5,
             align=["l"] + ["c"] * 8, note="Micro-averaged over 9 categories × contracts. Fixed methods have no "
@@ -112,7 +111,7 @@ def main_comparison(P, FIG):
            f"(PPO-static, {c['PPO-static'][0]:+.3f}, Holm *p* {pv(c['PPO-static'][4])}). Its lead over the best "
            f"fixed set ({c['best-fixed'][0]:+.3f}, unadjusted *p* = {c['best-fixed'][2]:.3f}) and over the best "
            f"single agent, llm_ba_med ({c['always llm_ba_med'][0]:+.3f}, *p* = {c['always llm_ba_med'][2]:.3f}), "
-           f"did not survive the Holm correction, and it tied the supervised router with all 28 features "
+           f"did not survive the Holm correction, and it tied SL-subset-28f "
            f"({c['SL-subset-28f'][0]:+.3f}, *p* = {c['SL-subset-28f'][2]:.3f}). The effect sizes tell the same "
            "story: small to medium (d_z between 0.2 and 0.5) against the TA mode, the bandits, DQN and "
            "PPO-static, small or negligible against the best single agents, and negligible against the "
@@ -126,7 +125,7 @@ def main_comparison(P, FIG):
             align=["l"] + ["c"] * 7, note="Latency = sum of analyser run times; TP = correctly detected "
             "vulnerability categories; d_z = Cohen's effect size; p two-sided, project-cluster bootstrap.")
     P.para(f"Figure {nf(P)} places the methods on the cost-accuracy plane. The practical methods form a Pareto "
-           "front that runs from the single BA call through the coordinator to the supervised router; every "
+           "front that runs from the BA mode through the coordinator to the supervised router; every "
            "multi-agent configuration that runs more agents (the TA mode, greedy selection, all analysers) lies "
            "far to the right at a lower score. In practical terms, the coordinator spends "
            f"{ppo['tokens_per_TP']:,.0f} tokens per correctly detected vulnerability against "
@@ -180,6 +179,31 @@ def location(P, FIG):
     P.figure(FIG / "fig9_confusion.png", "Categories reported by the coordinator for each labelled category "
              "(share of labelled contracts; a contract can receive several categories, so rows do not sum to one)",
              width=6.2)
+    C, ns = category_counts(t)
+    tot = [sum(v[i] for v in C.values()) for i in range(4)]
+    worst = max(C, key=lambda c: C[c][1])
+    P.para(f"Table {nt(P)} gives the same results as true and false positives and negatives for each category, "
+           "treating every (contract, category) pair as one binary decision. Missed vulnerabilities were rare: "
+           f"over all categories the coordinator had {tot[2]:.0f} false negatives against {tot[0]:.0f} true "
+           f"positives per run, but {tot[1]:.0f} false positives. Almost all the false positives came from "
+           f"categories that LLM agents report readily without a labelled bug in the contract, led by "
+           f"{worst.replace('_', ' ')} ({C[worst][1]:.0f}), denial of service and the residual 'other' "
+           "category, whereas reentrancy, timestamp dependence and unchecked calls combined high recall with "
+           "precision near or above two thirds. This is where a human reviewer's effort is best spent.")
+    rows = []
+    for c, (tp, fp, fn, tn) in C.items():
+        rows.append([c.replace("_", " "), f"{tp:.1f}", f"{fp:.1f}", f"{fn:.1f}", f"{tn:.1f}",
+                     f3(tp / (tp + fp)) if tp + fp else "–", f3(tp / (tp + fn)) if tp + fn else "–",
+                     f3(fp / (fp + tn))])
+    rows.append(["All categories"] + [f"{x:.1f}" for x in tot] + [f3(tot[0] / (tot[0] + tot[1])),
+                                                                   f3(tot[0] / (tot[0] + tot[2])),
+                                                                   f3(tot[1] / (tot[1] + tot[3]))])
+    P.table(["Category", "TP", "FP", "FN", "TN", "Precision", "Recall", "FPR"], rows,
+            [1.9, 0.55, 0.55, 0.55, 0.6, 0.75, 0.65, 0.6],
+            f"Confusion counts of the coordinator per category on the development set (269 contracts × 9 "
+            f"categories; mean over {ns} seeds)", size=9, align=["l"] + ["c"] * 7,
+            note="A (contract, category) pair is a TP if the category is labelled and reported, FP if reported "
+            "but not labelled, FN if labelled but not reported, and TN otherwise.")
 
 
 # 6.4 ─────────────────────────────────────────────────────────────────────────
@@ -276,6 +300,27 @@ HP = [("Learning rate 1 × 10⁻⁴", "hp_lr1e-4"), ("Learning rate 1 × 10⁻³
       ("γ = 0.99", "hp_g0.99"), ("Clip ε = 0.1", "hp_clip0.1"), ("Clip ε = 0.3", "hp_clip0.3")]
 SUM_HDR = ["Run", "Score ± sd", "Precision", "Recall", "F1 ± sd", "Tokens", "Latency (s)", "Loc. F1"]
 SUM_W = [2.2, 0.85, 0.65, 0.55, 0.85, 0.55, 0.65, 0.55]
+DSUM_W = [1.6, 0.85, 0.5, 0.72, 0.72, 0.72, 0.72, 0.6, 0.72]
+DSUM_HDR = ["Run", "Score ± sd", "Δ score", "Precision (Δ)", "Recall (Δ)", "F1 (Δ)", "Tokens (Δ)", "Latency, s (Δ)",
+            "Loc. F1 (Δ)"]
+
+
+def delta_row(label, r, ref):
+    """PPO summary with the change against a reference run in parentheses."""
+    a, sd = r["all"], r["seed_sd"]
+    def cell(key, fmt, d_fmt, extra=""):
+        v = fmt(a[key]) + extra
+        if ref is None or a.get(key) is None or ref["all"].get(key) is None:
+            return v
+        return f"{v} ({d_fmt(a[key] - ref['all'][key])})"
+    f3_ = lambda x: f"{x:.3f}"
+    m = lambda t: t.replace("-", "−")                 # true minus sign: Word does not break after it
+    d3 = lambda x: m(f"{x:+.3f}")
+    sc = f"{a['score']:.3f} ± {sd['score']:.3f}"
+    dsc = "–" if ref is None else d3(a["score"] - ref["all"]["score"])
+    return [label, sc, dsc, cell("precision", f3_, d3), cell("recall", f3_, d3), cell("F1", f3_, d3),
+            cell("tokens", lambda x: f"{x:,.0f}", lambda x: m(f"{x:+,.0f}")),
+            cell("latency_s", lambda x: f"{x:.1f}", lambda x: "0.0" if abs(x) < 0.05 else m(f"{x:+.1f}")), cell("loc_F1", f3_, d3)]
 
 
 def ablations(P, FIG):
@@ -283,23 +328,25 @@ def ablations(P, FIG):
     if not have(*[t for *_, t in ABL]):
         P.para(PENDING + " ablations")
         return
-    rows = [ppo_summary_row(f"{k}: {lab}", t) for k, lab, t in ABL]
-    st = res("main269", "PPO-static")
-    rows.insert(2, ["A3: No findings in the state (PPO-static)", f"{st['all']['score']:.3f} ± {st['seed_sd']['score']:.3f}",
-                    f3(st["all"]["precision"]), f3(st["all"]["recall"]),
-                    f"{st['all']['F1']:.3f} ± {st['seed_sd']['F1']:.3f}", f"{st['all']['tokens']:,.0f}",
-                    f"{st['all']['latency_s']:.1f}", f3(st["all"].get("loc_F1"))])
-    rows.append(["A8: Full 13-analyser pool", "= A2", "", "", "", "", "", ""])
+    ref = res("main269_emb", "PPO")
+    rows = []
+    for k, lab, t in ABL:
+        rows.append(delta_row(f"{k}: {lab}", res(t, "PPO"), None if t == "main269_emb" else
+                              (res("main269_emb", "PPO") if t != "main269" else ref)))
+    rows.insert(2, delta_row("A3: No findings in the state (PPO-static)", res("main269", "PPO-static"),
+                             res("main269", "PPO")))
+    rows.append(["A8: Full 13-analyser pool", "= A2", "", "", "", "", "", "", ""])
     P.para(ABL_TEXT(P))
-    P.table(SUM_HDR, rows, SUM_W, "Ablations of the coordinator (development set; A1 and A3 with 5 seeds, "
-            "others with 3; A4–A9 built on A2)", size=9, align=["l"] + ["c"] * 7)
+    P.table(DSUM_HDR, rows, DSUM_W, "Ablations of the coordinator on the development set: value (change against "
+            "the reference A2; A3 against A1)", size=8, align=["l"] + ["c"] * 8,
+            note="A1 and A3 with 5 seeds, others with 3; A4–A9 built on A2. Tokens and latency per contract.")
     P.figure(FIG / "fig10_ablation.png", "Detection score of the coordinator under each ablation and "
              "hyperparameter setting (± sd over seeds; dashed line: reference A2)", width=6.2)
     if have(*[t for _, t in HP]):
         P.para(HP_TEXT(P))
-        P.table(SUM_HDR, [ppo_summary_row(l, t) for l, t in HP], SUM_W, "Sensitivity of the coordinator to "
-                "PPO hyperparameters (reference A2: learning rate 3 × 10⁻⁴, γ = 1, ε = 0.2; 3 seeds)", size=9,
-                align=["l"] + ["c"] * 7)
+        P.table(DSUM_HDR, [delta_row(l, res(t, "PPO"), ref) for l, t in HP], DSUM_W, "Sensitivity of the "
+                "coordinator to PPO hyperparameters: value (change against the reference A2: learning rate "
+                "3 × 10⁻⁴, γ = 1, ε = 0.2; 3 seeds)", size=8, align=["l"] + ["c"] * 8)
     else:
         P.para(PENDING + " hyperparameters")
 
@@ -368,7 +415,7 @@ def embeddings(P, FIG):
     c = {m: comp("union_emb", m) for m in load("union_emb")["comparisons"]}
     c0 = {m: comp("union", m) for m in load("union")["comparisons"]}
     P.para("The live audits (Section 6.9) showed that a coordinator with four features rarely chose the Qwen "
-           "agents, although Qwen-DASP was the best single analyser on real bugs. This section asks whether a "
+           "agents, although llm_qwen_dasp was the best single analyser on real bugs. This section asks whether a "
            "summary of the code itself helps the coordinator decide when a second model family is worth "
            "calling. The union set of 365 contracts was used, so that real bugs appear in every training fold, "
            "with a pool of Slither, the three gpt-oss BA agents and the three Qwen agents (the TA specialists "
@@ -380,18 +427,18 @@ def embeddings(P, FIG):
     P.para(f"Table {nt(P)} compares the methods on the union set with and without 16 UniXcoder components. "
            f"Without embeddings the coordinator scored {u['PPO']['all']['score']:.3f} ± "
            f"{u['PPO']['seed_sd']['score']:.3f} and was not significantly better than the best fixed set "
-           f"({c0['best-fixed'][0]:+.3f}, Holm *p* {pv(c0['best-fixed'][4])}) or the single BA call "
+           f"({c0['best-fixed'][0]:+.3f}, Holm *p* {pv(c0['best-fixed'][4])}) or the BA mode "
            f"({c0['always llm_ba'][0]:+.3f}, Holm *p* {pv(c0['always llm_ba'][4])}). With the embeddings it rose "
            f"to {e['PPO']['all']['score']:.3f} ± {e['PPO']['seed_sd']['score']:.3f} at "
            f"{e['PPO']['all']['tokens']:,.0f} tokens per contract, and then it was significantly better than "
            f"the best fixed set ({c['best-fixed'][0]:+.3f} [{c['best-fixed'][1][0]:+.3f}, "
-           f"{c['best-fixed'][1][1]:+.3f}], Holm *p* {pv(c['best-fixed'][4])}), than the single BA call "
+           f"{c['best-fixed'][1][1]:+.3f}], Holm *p* {pv(c['best-fixed'][4])}), than the BA mode "
            f"({c['always llm_ba'][0]:+.3f}, Holm *p* {pv(c['always llm_ba'][4])}) and than always running "
-           f"Qwen-DASP ({c['always llm_qwen_dasp'][0]:+.3f}, Holm *p* {pv(c['always llm_qwen_dasp'][4])}). It "
-           f"still tied the supervised router with 28 features ({c['SL-subset-28f'][0]:+.3f}, Holm *p* "
+           f"llm_qwen_dasp ({c['always llm_qwen_dasp'][0]:+.3f}, Holm *p* {pv(c['always llm_qwen_dasp'][4])}). It "
+           f"still tied SL-subset-28f ({c['SL-subset-28f'][0]:+.3f}, Holm *p* "
            f"{pv(c['SL-subset-28f'][4])}) and was not significantly ahead of LinUCB after correction "
            f"({c['LinUCB'][0]:+.3f}, Holm *p* {pv(c['LinUCB'][4])}). The embeddings changed what the coordinator "
-           f"chose: it ran Qwen-DASP on {100 * load('union_emb')['breakdown']['usage']['PPO']['per_tool']['llm_qwen_dasp']:.0f}% "
+           f"chose: it ran llm_qwen_dasp on {100 * load('union_emb')['breakdown']['usage']['PPO']['per_tool']['llm_qwen_dasp']:.0f}% "
            f"of the contracts instead of {100 * load('union')['breakdown']['usage']['PPO']['per_tool']['llm_qwen_dasp']:.0f}%.")
     rows = []
     for m in UNI:
@@ -451,7 +498,7 @@ def embeddings(P, FIG):
            f"{bo['solidifi']['best-fixed']['score']:.3f} for the best fixed set), where the injected bug types "
            "are regular enough for the policy to learn which agent finds them. On the 43 real contracts from the "
            f"base paper's labelled set it scored {bo['paper_labeled']['PPO']['score']:.3f}, above the best fixed "
-           f"set ({bo['paper_labeled']['best-fixed']['score']:.3f}) but below always running Qwen-DASP "
+           f"set ({bo['paper_labeled']['best-fixed']['score']:.3f}) but below always running llm_qwen_dasp "
            f"({bo['paper_labeled']['always llm_qwen_dasp']['score']:.3f}); on the SmartBugs contracts it was "
            "level with the fixed methods. Real bugs from a source with few training contracts thus remain the "
            "hardest case, and the wide gap to the oracle on every source shows that the routing decision itself, "
@@ -498,7 +545,7 @@ def external(P, FIG):
            f"{ca['base TA mode (n = 3)'][2]:.3f}). It did so with {pp['tokens']:,.0f} instead of "
            f"{ta['tokens']:,.0f} tokens per contract, about one tenth, and with a higher precision "
            f"({pp['precision']:.3f} against {ta['precision']:.3f}), F1 ({pp['F1']:.3f} against {ta['F1']:.3f}) "
-           f"and MCC ({pp['MCC']:.3f} against {ta['MCC']:.3f}). A single BA call scored {ba['score']:.3f}, "
+           f"and MCC ({pp['MCC']:.3f} against {ta['MCC']:.3f}). The BA mode (llm_ba) scored {ba['score']:.3f}, "
            f"numerically above the coordinator (difference {cb['always llm_ba'][0]:+.3f}, *p* = "
            f"{cb['always llm_ba'][2]:.3f}), and no difference between the coordinator and any practical method "
            "was significant after the Holm correction. An earlier version of this study, with three seeds and "
@@ -528,13 +575,12 @@ def external(P, FIG):
            f"the TA mode ({pt['unsafe_suicide']['PPO']:.2f} against {pt['unsafe_suicide']['base TA mode (n = 3)']:.2f}), "
            "and the TA mode was ahead on unchecked send, time manipulation and unsafe delegatecall, where its "
            "six specialists add recall. Front running stayed almost undetected by every method. Figure "
-           f"{nf(P)}b shows that the coordinator adapted its choices to the new benchmark: it ran Qwen-DASP, "
-           "Qwen-think and llm_ba_dasp far more often than on the development set and rarely the plain BA "
-           "call. The main weakness is false alarms. The coordinator reported at least one vulnerability on "
+           f"{nf(P)}b shows that the coordinator adapted its choices to the new benchmark: it ran llm_qwen_dasp, "
+           "llm_qwen_think and llm_ba_dasp far more often than on the development set and rarely llm_ba. The main weakness is false alarms. The coordinator reported at least one vulnerability on "
            f"{100 * b['PPO']['safe_flagged']:.0f}% of the ten safe contracts, with "
            f"{b['PPO']['safe_categories']:.1f} wrong categories each, like the TA mode "
            f"({100 * b['base TA mode (n = 3)']['safe_flagged']:.0f}%, "
-           f"{b['base TA mode (n = 3)']['safe_categories']:.1f}) and unlike the single BA call "
+           f"{b['base TA mode (n = 3)']['safe_categories']:.1f}) and unlike the BA mode "
            f"({100 * b['always llm_ba']['safe_flagged']:.0f}%, {b['always llm_ba']['safe_categories']:.1f}). The "
            "development set contains no safe contracts, so the policy never learned that stopping without a "
            "finding can be right; adding safe contracts to training is the obvious remedy.")
@@ -559,9 +605,9 @@ def live_section(P):
     P.para(f"**In live audits of unseen contracts the coordinator did not beat the best single agent.** The "
            f"trained coordinator was packaged as an audit tool and run live on the 96 real-bug contracts that "
            f"were never used in training. It scored {lv['score']:.3f}, against {q['score']:.3f} for always "
-           f"running llm_qwen_dasp (live − Qwen-DASP = {q['live_minus'][0]:+.3f} [{q['live_minus'][1]:+.3f}, "
+           f"running llm_qwen_dasp (live − llm_qwen_dasp: {q['live_minus'][0]:+.3f} [{q['live_minus'][1]:+.3f}, "
            f"{q['live_minus'][2]:+.3f}], *p* = {q['live_minus'][3]:.3f}) and {L['always llm_ba']['score']:.3f} "
-           "for a single BA call. This coordinator used four features and rarely chose Qwen-DASP, which on "
+           "for the BA mode (llm_ba). This coordinator used four features and rarely chose llm_qwen_dasp, which on "
            "these real-bug contracts was the strongest analyser; Section 6.7 addresses this weakness with "
            "code embeddings.")
     P.para(f"Table {nt(P)} separates the live result from replay. All 96 audits completed, with no failed "
@@ -667,7 +713,7 @@ def conclusions(P):
     P.steps([
         "RO1. The TA and BA modes of LLM-SmartAudit were reproduced on gpt-oss-120b. On the development set "
         f"the TA mode scored {k['dev_ta']['score']:.3f} with {k['dev_ta']['tokens']:,.0f} tokens per contract and "
-        f"a single BA call {k['dev_ba']['score']:.3f} with {k['dev_ba']['tokens']:,.0f}: the extra agents and "
+        f"the BA mode (llm_ba) {k['dev_ba']['score']:.3f} with {k['dev_ba']['tokens']:,.0f}: the extra agents and "
         "rounds of the TA mode raised recall but lowered precision more.",
         "RO2. Analyser selection was formulated as an episodic decision process whose return equals detection "
         "score minus a weighted cost of time and tokens, and a PPO coordinator was trained for it. It "
@@ -681,18 +727,43 @@ def conclusions(P):
         f"{pv(cu['best-fixed'][4])}). On the base paper's benchmark it matched the TA mode "
         f"({k['ext']['score']:.3f} against {k['ext_ta']['score']:.3f}, *p* = {ce['base TA mode (n = 3)'][2]:.2f}) "
         f"with 1/{k['ext_ratio']:.0f} of the tokens. In live audits of 96 unseen contracts it scored "
-        f"{k['live']['score']:.3f}, the same as in replay, but it did not beat always running Qwen-DASP "
+        f"{k['live']['score']:.3f}, the same as in replay, but it did not beat always running llm_qwen_dasp "
         f"({k['live_q']['score']:.3f}).",
         "RO4. The findings in the state, the gpt-oss model family and the cost term matter most; Slither, the "
         "form of the category features and the PPO hyperparameters matter little. Code embeddings with 8 to 16 "
         "components helped the coordinator use the second model family, while larger embeddings and 28 "
         "hand-crafted features hurt it; UniXcoder and CodeBERT performed alike."])
-    P.para("In practical terms, the coordinator gives the accuracy of a multi-agent audit for about the cost of "
-           "one LLM call per contract, and a single price parameter sets the balance between cost and accuracy. "
-           "It should be used as an assistant that directs an auditor's attention, not as a replacement for a "
-           "human audit: its precision is moderate and it raised false alarms on almost every safe contract. "
-           "Its advantage over the best fixed configuration is small and, in most settings, not significant, "
-           "and a supervised router performs as well when complete training logs are available.")
+    L = live()
+    P.para("**When adaptive coordination helps.** Adaptive coordination is useful for security auditing because "
+           "contracts differ: some vulnerability types are found by almost every agent, while others are found by "
+           "only some of them (Section 6.8), and a fixed pipeline pays for every agent on every contract. "
+           "The PPO coordinator outperformed the fixed pipelines when its training data contained many contracts "
+           "like the test contracts (SolidiFI), when the pool offered genuinely different analysers (two model "
+           "families), and when its state described the code as well as the findings (code embeddings). It did "
+           "not when the test contracts came from a source with few training examples, as on the base paper's "
+           "benchmark and in the live audits, where a single well-chosen agent was as good. Supervised routing "
+           "achieved comparable results because, with the reply of every analyser on every training contract "
+           "available, choosing a subset becomes an ordinary prediction problem that a random forest solves well; "
+           "the advantage of the sequential policy lies in reacting to findings and in an explicit, adjustable "
+           "price on cost.")
+    P.para("**Whether the savings carry over to deployment.** In the live audits the cost savings held: the "
+           f"coordinator completed all 96 audits with {L['live']['failed_calls']} failed analyser calls, used "
+           f"{L['live']['tokens']:,.0f} LLM tokens and {L['live']['wall_s_mean']:.1f} s per contract, of the same order "
+           "as a single agent and about one tenth of what the TA mode used on the benchmarks, at zero monetary cost "
+           "on the free tier. The accuracy gain over the best single agent did not carry over: live, the "
+           f"coordinator scored {L['live']['score']:.3f} against {L['always llm_qwen_dasp']['score']:.3f} for "
+           "llm_qwen_dasp. The demonstrated deployment benefit is therefore lower cost at the accuracy of the "
+           "multi-agent pipeline, not higher accuracy than the best agent.")
+    P.para("**What production use would require.** Before the coordinator can support production audits, it "
+           "would need training data that includes verified safe contracts, so that it learns when to report "
+           "nothing; validation on a larger, independent set of professionally audited projects with more "
+           "vulnerability types than the nine used here; function- and line-level reporting checked against "
+           "expert annotations; monitoring of the LLM services, whose models, prices and latency change over time, "
+           "with periodic retraining; and a workflow in which every finding is reviewed by a human auditor. "
+           "Within that workflow the coordinator is best used as an intelligent auditing assistant that directs "
+           "an auditor's attention at low cost, not as a replacement for a human audit: its precision is moderate, "
+           "it raised false alarms on almost every safe contract, and a clean report does not prove a contract "
+           "safe.")
     P.para("Future work should add safe and real-world contracts to training so that the policy learns when to "
            "report nothing, evaluate the coordinator on a larger independent collection of audited projects, "
            "include function-level localisation in the reward, and study coordinators that also choose the "

@@ -252,6 +252,15 @@ def implementation(P):
             note="*On the 269-contract development set. All LLM calls: temperature 0.1, at most 4,000 output "
                  "tokens, base framework's JSON reply format, code truncated to 6,000 characters after comment "
                  "removal.")
+    P.para("**Naming.** The rest of the paper uses the following names consistently. *Analysers* are named by "
+           "their identifiers in Table 5 (slither, spec_0 to spec_5, llm_ba, llm_ba_med, llm_ba_dasp, llm_qwen_ba, "
+           "llm_qwen_think and llm_qwen_dasp). The *BA mode* is the base framework's broad-analysis mode, which is "
+           "one llm_ba call; the *TA mode* is its targeted-analysis mode, the six specialists followed by review "
+           "rounds, reported with three rounds (TA mode, n = 3) and after the first round only (TA mode, round "
+           "1). The *PPO coordinator* is the proposed method and *PPO-static* the same policy without findings "
+           "in its state. *SL-single*, *SL-subset* and *SL-subset-28f* are the supervised routers of Section 4.6, "
+           "the *best fixed set* is the subset of analysers with the highest training utility, run on every "
+           "contract, and the *oracle* is the best subset chosen per contract with knowledge of the labels.")
 
     P.heading("5.3 Data collection, leakage control and location labels", 2)
     P.para("Calls were spread over several free API keys, each worker resumed from a file of finished replies, "
@@ -294,9 +303,9 @@ def implementation(P):
            "and each finished fold was saved so that interrupted runs could resume.")
     P.table(["Component", "Setting"],
             [["Policy network", "MLP, two hidden layers of 64 units (PPO and DQN)"],
-             ["PPO", "40,000 steps per fold; n_steps 512; batch 128; 10 epochs; learning rate 3×10^{-4}; "
+             ["PPO", "40,000 steps per fold; n_steps 512; batch 128; 10 epochs; learning rate 3 × 10⁻⁴; "
                      "clip ε 0.2; γ 1.0; GAE λ 0.95; value coefficient 0.5; entropy coefficient 0.02"],
-             ["DQN", "40,000 steps; learning rate 10^{-3}; buffer 50,000; learning starts 1,000; batch 64; "
+             ["DQN", "40,000 steps; learning rate 10⁻³; buffer 50,000; learning starts 1,000; batch 64; "
                      "γ 0.99; target update every 500 steps; ε from 1 to 0.05 over 40% of training"],
              ["Bandits", "92 arms (empty set, singles, pairs); 5 passes; LinUCB α = 1; LinTS v = 0.5"],
              ["Cost price λ", "0.02 per (minute + 1,000 tokens); 0.05 per normalised unit; sweep 0 to 0.3"],
@@ -310,7 +319,12 @@ def implementation(P):
              ["Software", "Python 3, Stable-Baselines3 2.9 (Raffin et al., 2021), PyTorch 2.11 (Paszke et al., "
                           "2019), scikit-learn 1.8 (Pedregosa et al., 2011), Transformers 5.14"]],
             [1.6, 4.67], "Training and evaluation settings", size=10, align=["l", "l"])
-    P.para(f"**Code and data availability.** The code of the coordinator, the replay datasets with every stored "
-           f"analyser reply, the location labels, the trained models and the scripts that produce every table and "
-           f"figure of this paper are available at {REPO}. API keys are not included; the benchmark contracts "
-           f"come from their original public sources.")
+    P.para(f"**Code and data availability.** The following are available at {REPO}: the code of the coordinator "
+           "and of every baseline; the prompts of all twelve LLM agents (the base framework's BA and TA prompts "
+           "unchanged, and the DASP-augmented and Qwen variants); the replay datasets with every stored analyser "
+           "reply and its token count and run time; the function-level location labels; the project groups and "
+           "the exact fold assignment of every run (the test contracts of each fold and seed); the analysis "
+           "scripts with their outputs; and the scripts that produce every table and figure of this paper. "
+           "Model identifiers and inference settings are those of Tables 5 and 6. API keys are not included, "
+           "and the benchmark contracts come from their original public sources (SmartBugs curated as a pinned "
+           "Git submodule), under the licences of those sources.")

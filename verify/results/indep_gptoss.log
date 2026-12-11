@@ -1,0 +1,60 @@
+=== Thu Dec 10 17:59:55 IST 2026 gpt-oss pass 1 ===
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba.json
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba_med.json
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_ba_dasp.json
+[critic] indep__oz__crosschain_polygon_CrossChainEnabledPolygonChild done
+[critic] indep__oz__utils_structs_DoubleEndedQueue done
+[critic] indep__dapp__Hacken_Ground_Zero__IDO done
+GPTLens: 150/150 contracts complete -> datasets\tool_results\llm_gptlens.json
+GPTLens: 125/125 contracts complete -> datasets\tool_results\llm_gptlens.json
+TA mode: 106/150 contracts complete; ~15,485 tokens per contract; ~0.68M tokens to go
+      nvidia does not serve openai/gpt-oss-120b any more; skipping it
+indep__dapp__QuillAudits_Burst_Token_Smart_Contract__burst: stopping worker (DailyLimitReached: nvidia: model unavailable, no other keys left)
+indep__oz__proxy_utils_UUPSUpgradeable: stopping worker (DailyLimitReached: Error code: 429 - {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons)
+indep__dapp__PeckShield_AirSwap__Swap: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk4)
+indep__dapp__openzeppelin_Basic_Attention_Token__BAToken: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kn7ym)
+[107/150] indep__dapp__consensys_0x_v3_Staking__MixinScheduler: 11,088 tokens
+[108/150] indep__dapp__Hacken_Crodex__StakingRewardsFactory: 14,153 tokens
+[109/150] indep__dapp__QuillAudits_MetaGameStarter_Smart_Contract__LockedStakingRewards: 20,664 tokens
+[110/150] indep__dapp__Blockchain_Labs_NZ_SynchroLife__Migrations: 10,960 tokens
+[111/150] indep__oz__security_ReentrancyGuard: 9,148 tokens
+[112/150] indep__oz__token_ERC20_presets_ERC20PresetFixedSupply: 8,879 tokens
+[113/150] indep__oz__token_ERC20_extensions_ERC20Burnable: 8,889 tokens
+[114/150] indep__oz__token_ERC20_extensions_ERC20Pausable: 8,848 tokens
+[115/150] indep__oz__token_ERC1155_extensions_ERC1155Pausable: 9,140 tokens
+[116/150] indep__oz__token_ERC721_extensions_ERC721Burnable: 8,705 tokens
+[117/150] indep__oz__token_ERC20_extensions_ERC20Snapshot: 14,329 tokens
+[118/150] indep__oz__token_ERC1155_extensions_ERC1155Supply: 11,387 tokens
+[119/150] indep__oz__token_ERC721_extensions_ERC721Enumerable: 14,620 tokens
+[120/150] indep__oz__token_ERC20_extensions_ERC20Permit: 11,573 tokens
+indep__dapp__Iosiro_KOK_Token_Smart_Contract_Audit__contract: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk5)
+indep__oz__token_ERC721_extensions_ERC721URIStorage: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk1)
+indep__dapp__QuillAudits_Dare_Smart_Contract__ERC20: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gw)
+indep__oz__token_ERC721_utils_ERC721Holder: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knmtd)
+indep__dapp__openzeppelin_Golem_Network_Token__GNTAllocation: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk0)
+indep__oz__utils_Address: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pka)
+indep__dapp__QuillAudits_Lido_WstETH__WstETH: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk7)
+indep__dapp__consensys_GrowthDeFi_WHEAT__Exchange: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01knpjq)
+[121/150] indep__dapp__PepperSec_POA_Network_Bridge__HomeBridgeNativeToErc: 13,146 tokens
+[122/150] indep__oz__security_PullPayment: 11,287 tokens
+[123/150] indep__oz__utils_introspection_ERC165Storage: 8,874 tokens
+[124/150] indep__oz__utils_cryptography_EIP712: 12,664 tokens
+[125/150] indep__oz__utils_introspection_ERC1820Implementer: 9,279 tokens
+[126/150] indep__oz__utils_cryptography_MerkleProof: 17,705 tokens
+[127/150] indep__oz__utils_Create2: 11,463 tokens
+[128/150] indep__oz__utils_introspection_ERC165Checker: 12,925 tokens
+[130/150] indep__oz__utils_ShortStrings: 12,722 tokens
+[130/150] indep__oz__utils_StorageSlot: 10,791 tokens
+[131/150] indep__oz__utils_escrow_RefundEscrow: 13,231 tokens
+[132/150] indep__oz__utils_structs_DoubleEndedQueue: 14,657 tokens
+[133/150] indep__oz__utils_structs_EnumerableSet: 16,682 tokens
+indep__oz__utils_structs_BitMaps: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86gq)
+indep__dapp__QuillAudits_AAVE_ParaSwap_Adapter__BaseParaSwapAdapter: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pk4)
+[134/150] indep__oz__utils_Timers: 12,131 tokens
+[135/150] indep__oz__utils_escrow_Escrow: 12,941 tokens
+indep__oz__utils_Base64: stopping worker (DailyLimitReached: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7pkd)
+TA mode: 135/150 contracts complete -> datasets\tool_results\llm_ta.json
+=== Thu Dec 10 18:02:52 IST 2026 gpt-oss: 15 replies missing ===

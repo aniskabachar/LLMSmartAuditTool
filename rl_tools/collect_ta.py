@@ -79,6 +79,12 @@ def main():
     def save():
         tmp = OUT.with_suffix(".tmp")
         tmp.write_text(json.dumps(done, indent=1), encoding="utf-8")
+        for attempt in range(30):                        # OneDrive may hold the file while syncing
+            try:
+                tmp.replace(OUT)
+                return
+            except PermissionError:
+                time.sleep(2)
         tmp.replace(OUT)
 
     deadline = time.time() + args.max_minutes * 60 if args.max_minutes else None

@@ -4,3 +4,9 @@
 [submodule "datasets/smartbugs_curated_src"]
 	path = datasets/smartbugs_curated_src
 	url = https://github.com/smartbugs/smartbugs-curated.git
+[submodule "datasets/dappscan"]
+	path = datasets/dappscan
+	url = https://github.com/InPlusLab/DAppSCAN.git
+[submodule "datasets/openzeppelin"]
+	path = datasets/openzeppelin
+	url = https://github.com/OpenZeppelin/openzeppelin-contracts.git

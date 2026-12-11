@@ -180,6 +180,15 @@ class IEEEPaper(Paper):
                 if r_i == 0:
                     self._shade(cell, HEADER_FILL)
         self._repeat_header(t.rows[0])
+        # keep each table on one page: rows may not break, and every row stays with the next one
+        for r_i, row in enumerate(t.rows):
+            trPr = row._tr.get_or_add_trPr()
+            cs = OxmlElement("w:cantSplit")
+            trPr.append(cs)
+            if r_i < len(t.rows) - 1:
+                for cell in row.cells:
+                    for q in cell.paragraphs:
+                        q.paragraph_format.keep_with_next = True
         for c_i, w in enumerate(widths):
             t.columns[c_i].width = Inches(w)
         if note:

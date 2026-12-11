@@ -33,6 +33,7 @@ sys.path.insert(0, str(ROOT))
 
 TR = ROOT / "datasets" / "tool_results"
 DATASETS = ["agents_live_qwen_tools.json", "union_tools.json", "paper_agents_tools.json"]
+INDEP = "indep_agents_tools.json"           # revision 2: DAppSCAN + OpenZeppelin test set (added by add_indep)
 MARK = {"ACCESS_CONTROL": "access_control", "ARITHMETIC": "integer_overflow", "BAD_RANDOMNESS": "bad_randomness",
         "DENIAL_OF_SERVICE": "denial_of_service", "FRONT_RUNNING": "front_running", "TOD": "front_running",
         "OTHER": "other", "SHORT_ADDRESSES": "other", "REENTRANCY": "reentrancy", "TIME": "timestamp_dependence",
@@ -183,13 +184,15 @@ def build_gt():
 
 def slither_one(src: str) -> dict:
     import os, subprocess, time
-    from rl_tools.run_slither import VENV
+    from rl_tools.run_slither import VENV, slither_cwd
     from rl_tools.solc_version import pick_solc
     sol = ROOT / src
     env = dict(os.environ, SOLC_VERSION=pick_solc(sol.read_text(encoding="utf-8", errors="replace")),
                PATH=str(VENV) + os.pathsep + os.environ.get("PATH", ""))
-    p = subprocess.run([str(VENV / "slither.exe"), str(sol), "--json", "-", "--disable-color"], capture_output=True,
-                       text=True, encoding="utf-8", errors="replace", env=env, cwd=str(sol.parent), timeout=600)
+    cwd, target = slither_cwd(sol)           # nearest contracts/ folder, so project-relative imports resolve
+    p = subprocess.run([str(VENV / "slither.exe"), target, "--json", "-", "--disable-color",
+                        "--compile-force-framework", "solc"], capture_output=True,
+                       text=True, encoding="utf-8", errors="replace", env=env, cwd=cwd, timeout=600)
     try:
         d = json.loads(p.stdout)
     except Exception:
@@ -276,5 +279,39 @@ def build_findings():
     print(f"findings with locations for {len(out)} contracts")
 
 
+def add_indep():
+    """Revision 2: function-level ground truth of the DAppSCAN contracts (audit-report labels, functions
+    from build_indep_dataset.py) and Slither function locations for the whole independent set, merged
+    into locations_gt.json / slither_locations.json; then findings_detail.json is rebuilt with it."""
+    from concurrent.futures import ThreadPoolExecutor
+    from rl_offline.common import utf8_console
+    from verify.real_evaluator import neutralize_identifiers as nz
+    utf8_console()
+    global DATASETS
+    raw = json.loads((TR / "indep_tools.json").read_text(encoding="utf-8"))["contracts"]
+    gt_f, sl_f = TR / "locations_gt.json", TR / "slither_locations.json"
+    gt = json.loads(gt_f.read_text(encoding="utf-8"))
+    n = 0
+    for c in raw.values():
+        pairs = sorted({(p["category"], nz(f)) for p in c.get("gt_pairs", []) for f in p.get("functions", [])})
+        if c["origin"] == "dappscan" and pairs:
+            gt[c["source"]] = {"pairs": [list(p) for p in pairs], "from": "dappscan-audit-report"}
+            n += 1
+    gt_f.write_text(json.dumps(gt, indent=1), encoding="utf-8")
+    print(f"function-level ground truth added for {n} DAppSCAN contracts")
+    done = json.loads(sl_f.read_text(encoding="utf-8")) if sl_f.exists() else {}
+    srcs = sorted({c["source"] for c in raw.values()} - set(done))
+    print(f"Slither with locations: {len(srcs)} contracts to run", flush=True)
+    with ThreadPoolExecutor(max_workers=2) as ex:
+        for k, (s, r) in enumerate(zip(srcs, ex.map(slither_one, srcs)), 1):
+            done[s] = r
+            if k % 20 == 0 or k == len(srcs):
+                sl_f.write_text(json.dumps(done), encoding="utf-8")
+                print(f"  {k}/{len(srcs)}", flush=True)
+    print("Slither compiled:", sum(1 for c in raw.values() if done.get(c["source"], {}).get("ok")), "/", len(raw))
+    DATASETS = DATASETS + [INDEP]
+    build_findings()
+
+
 if __name__ == "__main__":
-    {"gt": build_gt, "slither": build_slither, "findings": build_findings}[sys.argv[1]]()
+    {"gt": build_gt, "slither": build_slither, "findings": build_findings, "indep": add_indep}[sys.argv[1]]()

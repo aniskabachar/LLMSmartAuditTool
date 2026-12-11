@@ -48,6 +48,8 @@ COARSE = {"access_control": 0, "other": 0, "front_running": 0,
           "reentrancy": 2, "unchecked_low_level_calls": 2, "denial_of_service": 2}
 ALL_METHODS = ["PPO", "PPO-static", "DQN", "LinUCB", "LinTS", "UCB", "cost-greedy", "greedy-cheapest",
                "best-fixed", "SL-single", "SL-subset", "SL-subset-28f", "random"]
+V3_METHODS = ["PPO-hybrid", "PPO-ens", "PPO-rs"]          # pre-declared variants (verify/results/exp/v3_protocol.md)
+SAFE_SILENCE = False                                      # --safe-reward silence: safe contract scores 1 if nothing found
 
 
 # ── data ──────────────────────────────────────────────────────────────────────
@@ -113,6 +115,8 @@ def group_folds(items, gids, k, seed):
 
 def safe_outcome(it, subset):
     found = frozenset().union(*[it["found"][i] for i in subset]) if subset else frozenset()
+    if SAFE_SILENCE and not it["labels"]:
+        return (0.0 if found else 1.0), 0.0, 0.0, float(sum(it["cost"][i] for i in subset))
     tp = len(found & it["labels"])
     p = tp / len(found) if found else 0.0
     r = tp / len(it["labels"]) if it["labels"] else 0.0
@@ -120,9 +124,12 @@ def safe_outcome(it, subset):
 
 
 class Env(R.ToolEnv):
-    def __init__(self, items, n_tools, lam, mu, sd, adaptive=True, seed=0, feat_idx=None, cat_repr="flags"):
+    def __init__(self, items, n_tools, lam, mu, sd, adaptive=True, seed=0, feat_idx=None, cat_repr="flags",
+                 probs=None, first=None):
         super().__init__(items, n_tools, lam, mu, sd, adaptive, seed, feat_idx)
         self.cat_repr = cat_repr
+        self.probs = probs          # episode sampling probabilities over items (PPO-rs: origin-balanced)
+        self.first = first          # name -> analyser run before the policy acts (PPO-hybrid)
         n_cat = {"flags": len(R.TYPES), "count": 1, "coarse": 3}[cat_repr]
         from gymnasium import spaces
         self.observation_space = spaces.Box(-10, 10, (len(self.feat_idx) + n_tools + n_cat + 1,), np.float32)
@@ -141,6 +148,17 @@ class Env(R.ToolEnv):
                 cat[COARSE.get(t, 0)] = 1.0
         x = np.clip((self.it["x"][self.feat_idx] - self.mu) / self.sd, -10, 10)
         return np.concatenate([x, used, cat, [min(self.minutes / 10.0, 1.0)]]).astype(np.float32)
+
+    def reset(self, *, seed=None, options=None, item=None):
+        if item is None and self.probs is not None:
+            item = self.items[int(self.rng.choice(len(self.items), p=self.probs))]
+        _, info = super().reset(seed=seed, options=options, item=item)
+        self.cur = safe_outcome(self.it, [])[0]          # 0, or 1 for a safe contract under SAFE_SILENCE
+        if self.first is not None:
+            a0 = int(self.first[self.it["name"]])
+            self.used = [a0]
+            self.cur, _, _, self.minutes = safe_outcome(self.it, self.used)
+        return self.obs(), info
 
     def step(self, a):
         a = int(a)
@@ -171,6 +189,50 @@ def greedy_rollout(model, env, it, dqn=False):
         if done or trunc:
             break
     return list(env.used)
+
+
+def ensemble_rollout(models, env, it):
+    """PPO-ens: average the masked action probabilities of several policies at every step."""
+    import torch
+    obs, _ = env.reset(item=it)
+    for _ in range(env.T + 1):
+        ps = []
+        with torch.no_grad():
+            for model in models:
+                o, _ = model.policy.obs_to_tensor(obs)
+                ps.append(model.policy.get_distribution(o).distribution.probs[0].cpu().numpy().astype(float))
+        v = np.mean(ps, 0)
+        v[list(env.used)] = -np.inf
+        obs, _, done, trunc, _ = env.step(int(np.argmax(v)))
+        if done or trunc:
+            break
+    return list(env.used)
+
+
+def first_router(tr, te, lam, T, fidx, seed):
+    """PPO-hybrid: random-forest router for the first analyser (label: best single analyser by utility, as
+    SL-single). Training contracts get out-of-fold predictions (inner 5-fold), test contracts the prediction
+    of the router fitted on the whole training fold."""
+    from sklearn.ensemble import RandomForestClassifier
+    from sklearn.model_selection import KFold
+    X = np.stack([it["x"][list(fidx)] for it in tr])
+    Xt = np.stack([it["x"][list(fidx)] for it in te])
+    y = np.array([max(range(T), key=lambda j: utility(it, (j,), lam)) for it in tr])
+    mk = lambda: RandomForestClassifier(n_estimators=300, min_samples_leaf=2, random_state=seed)
+    oof = np.empty(len(tr), dtype=int)
+    for a_, b_ in KFold(5, shuffle=True, random_state=seed).split(X):
+        oof[b_] = mk().fit(X[a_], y[a_]).predict(X[b_])
+    first = {it["name"]: int(k) for it, k in zip(tr, oof)}
+    first.update({it["name"]: int(k) for it, k in zip(te, mk().fit(X, y).predict(Xt))})
+    return first
+
+
+def balanced_probs(tr):
+    """PPO-rs: every contract origin equally frequent among training episodes."""
+    from collections import Counter
+    c = Counter(it["origin"] for it in tr)
+    w = np.array([1.0 / c[it["origin"]] for it in tr])
+    return w / w.sum()
 
 
 # ── non-RL selectors ──────────────────────────────────────────────────────────
@@ -259,8 +321,16 @@ def _job(job: dict) -> dict:
     from stable_baselines3.common.monitor import Monitor
     torch.set_num_threads(1)
     a = job["args"]
+    global SAFE_SILENCE
+    SAFE_SILENCE = a.get("safe_reward") == "silence"
+    if SAFE_SILENCE:                                    # supervised routers score with rl_tools.run.outcome
+        R.outcome = safe_outcome
     _, tools, items, _ = load_items(Path(a["data"]), a["cost"], a["w_time"], a["w_tok"], a["keep"])
     T = len(tools)
+    extra = []
+    if a.get("extra_train"):
+        _, tools_x, extra, _ = load_items(Path(a["extra_train"]), a["cost"], a["w_time"], a["w_tok"], a["keep"])
+        assert tools_x == tools, "extra training data must have the same analysers in the same order"
     if a.get("test_data"):
         _, _, test_items, _ = load_items(Path(a["test_data"]), a["cost"], a["w_time"], a["w_tok"], a["keep"])
         tr = [it for it in items if it["name"] not in set(a["exclude"])]
@@ -271,6 +341,7 @@ def _job(job: dict) -> dict:
         tr = [items[i] for i in range(len(items)) if i not in test]
         te_idx = job["test_idx"]
         te = [items[i] for i in te_idx]
+    tr = tr + extra                                     # --extra-train: added to every training set, never tested
     D = len(items[0]["x"])
     fidx = {"compact": tuple(R.COMPACT), "all": tuple(range(D)), "compact+emb": tuple(R.COMPACT) + tuple(range(28, D)),
             "emb": tuple(range(28, D))}[a["features"]]
@@ -310,6 +381,25 @@ def _job(job: dict) -> dict:
                 curves[m] = cb.rows
             ev = Env(tr, T, lam, mu, sd, adaptive=(m == "PPO"), feat_idx=fidx, cat_repr=a["cat_repr"])
             picks[m] = [greedy_rollout(model, ev, it) for it in te]
+        elif m in ("PPO-hybrid", "PPO-rs", "PPO-ens"):
+            kw = {}
+            if m == "PPO-hybrid":
+                kw["first"] = first_router(tr, te, lam, T, fidx, seed)
+            if m == "PPO-rs":
+                kw["probs"] = balanced_probs(tr)
+            models = []
+            for k in range(5 if m == "PPO-ens" else 1):
+                env = Monitor(Env(tr, T, lam, mu, sd, adaptive=True, seed=seed + 100_000 * k, feat_idx=fidx,
+                                  cat_repr=a["cat_repr"], **kw))
+                model = PPO("MlpPolicy", env, seed=seed + 100_000 * k, verbose=0, n_steps=512, batch_size=128,
+                            ent_coef=a["ent"], gamma=a["gamma"], learning_rate=a["lr"], clip_range=a["clip"],
+                            policy_kwargs={"net_arch": [64, 64]})
+                model.learn(a["steps"])
+                models.append(model)
+            ev = Env(tr, T, lam, mu, sd, adaptive=True, feat_idx=fidx, cat_repr=a["cat_repr"],
+                     first=kw.get("first"))
+            picks[m] = [ensemble_rollout(models, ev, it) if m == "PPO-ens" else greedy_rollout(models[0], ev, it)
+                        for it in te]
         elif m == "DQN":
             env = Monitor(Env(tr, T, lam, mu, sd, adaptive=True, seed=seed, feat_idx=fidx, cat_repr=a["cat_repr"]))
             model = DQN("MlpPolicy", env, seed=seed, verbose=0, learning_rate=1e-3, buffer_size=50_000,
@@ -370,6 +460,8 @@ def main():
     ap.add_argument("--ent", type=float, default=0.02)
     ap.add_argument("--exclude-overlap", action="store_true",
                     help="with --test-data: leave out training contracts that overlap the test set")
+    ap.add_argument("--extra-train", default=None, help="dataset added to every training set (never tested)")
+    ap.add_argument("--safe-reward", default=None, choices=(None, "silence"))
     ap.add_argument("--jobs", type=int, default=7)
     args = ap.parse_args()
 
@@ -398,7 +490,8 @@ def main():
     a = {"data": str(data), "test_data": str(ROOT / args.test_data) if args.test_data else None,
          "cost": args.cost, "w_time": args.w_time, "w_tok": args.w_tok, "keep": keep, "lam": args.lam,
          "cat_repr": args.cat_repr, "methods": args.methods.split(","), "steps": args.steps, "lr": args.lr,
-         "gamma": args.gamma, "clip": args.clip, "ent": args.ent, "features": args.features, "exclude": []}
+         "gamma": args.gamma, "clip": args.clip, "ent": args.ent, "features": args.features, "exclude": [],
+         "extra_train": str(ROOT / args.extra_train) if args.extra_train else None, "safe_reward": args.safe_reward}
     jobs = []
     if args.test_data:
         if args.exclude_overlap:

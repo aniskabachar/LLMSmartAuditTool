@@ -1,0 +1,8 @@
+=== Thu Dec 10 17:59:55 IST 2026 qwen pass 1 ===
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_qwen_ba.json
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_qwen_think.json
+640 done, 0 to go
+640/150 contracts have an LLM reply -> datasets\tool_results\llm_qwen_dasp.json
+=== Thu Dec 10 18:00:02 IST 2026 qwen: 0 replies missing ===
